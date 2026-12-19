@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech: formal address (vykání, "vy") in sentences, buttons as infinitives. -->
+<resources>
+    <string name="app_label">Bible</string>
+
+    <string name="common_cancel">Zrušit</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Hotovo</string>
+    <string name="common_save">Uložit</string>
+    <string name="common_remove">Odebrat</string>
+    <string name="common_back">Zpět</string>
+    <string name="common_search">Hledání</string>
+    <string name="common_settings">Nastavení</string>
+
+    <string name="common_add">Přidat</string>
+    <string name="common_added">Přidáno</string>
+    <string name="common_get">Stáhnout</string>
+    <string name="common_reading">Čtete</string>
+
+    <string name="common_try_again">Zkusit znovu</string>
+    <string name="common_previous_page">Předchozí stránka</string>
+    <string name="common_next_page">Další stránka</string>
+    <string name="common_no_internet">Chybí připojení k internetu.</string>
+    <string name="common_highlights_stay">Vaše zvýraznění a poznámky zůstanou.</string>
+</resources>

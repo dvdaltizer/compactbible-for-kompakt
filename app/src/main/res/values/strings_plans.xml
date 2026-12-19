@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reading plans (plans_), and what the reader has kept from the Bible: highlights, bookmarks and notes (saved_).
+  %1$s is filled in by the app; the comment above each says with what.
+-->
+<resources>
+    <!-- ==== Reading plans ==== -->
+
+    <!-- The title of the list of reading plans. -->
+    <string name="plans_title">Reading plans</string>
+    <!-- The title of a plan's screen when the plan itself can't be found. -->
+    <string name="plans_plan">Plan</string>
+    <!-- A heading over the plans not begun, when some are under way above it. -->
+    <string name="plans_more">More plans</string>
+
+    <!--
+      The plans: each one's name (a title, on one line of a row if it can be) and a line about it. The books are named
+      as the reader's own language names them.
+    -->
+    <string name="plans_bible_in_a_year">Bible in a Year</string>
+    <string name="plans_bible_in_a_year_about">Genesis to Revelation in order, about 3 chapters a day.</string>
+    <string name="plans_old_and_new_together">Old and New Together</string>
+    <string name="plans_old_and_new_together_about">A little of each Testament every day for a year.</string>
+    <string name="plans_new_testament_90_days">New Testament in 90 Days</string>
+    <string name="plans_new_testament_90_days_about">Matthew to Revelation, about 3 chapters a day.</string>
+    <string name="plans_gospels_30_days">The Gospels in 30 Days</string>
+    <string name="plans_gospels_30_days_about">Matthew, Mark, Luke and John, 3 chapters a day.</string>
+    <string name="plans_psalms_30_days">Psalms in 30 Days</string>
+    <string name="plans_psalms_30_days_about">All 150 Psalms, 5 a day.</string>
+    <string name="plans_proverbs_month">Proverbs in a Month</string>
+    <string name="plans_proverbs_month_about">One chapter of wisdom a day.</string>
+    <string name="plans_pauls_letters_30_days">Paul\'s Letters in 30 Days</string>
+    <string name="plans_pauls_letters_30_days_about">Romans to Philemon, about 3 chapters a day.</string>
+    <!-- The Bible Recap is the name of a podcast and stays as it is. -->
+    <string name="plans_chronological">Chronological</string>
+    <string name="plans_chronological_about">In the order things happened. The plan The Bible Recap follows.</string>
+    <string name="plans_bible_in_2_years">Bible in 2 Years</string>
+    <string name="plans_bible_in_2_years_about">Both Testaments woven together, 1 or 2 chapters a day.</string>
+    <string name="plans_bible_in_3_years">Bible in 3 Years</string>
+    <string name="plans_bible_in_3_years_about">About a chapter a day, from both Testaments.</string>
+    <!-- Robert Murray M’Cheyne, the Scottish minister who wrote this plan in 1842. -->
+    <string name="plans_mcheyne">M’Cheyne’s Plan</string>
+    <string name="plans_mcheyne_about">From 1842, about 4 chapters a day. The New Testament and Psalms twice, the rest once.</string>
+    <!-- The Navigators, the Christian ministry whose plan it is. Their name stays as it is. -->
+    <string name="plans_navigators">Navigators Plan</string>
+    <string name="plans_navigators_about">4 short readings a day from across the Bible. 25 days a month leaves time to catch up.</string>
+
+    <!--
+      How long a plan is: "365 days". %1$s is the number of days. It stands alone, or before a dot and the line about
+      the plan. No plan is one day long, so English never shows the "one" form.
+    -->
+    <plurals name="plans_days">
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s days</item>
+    </plurals>
+    <!--
+      Beside the big number of days read so far in a plan under way, as two short lines, one over the other: a large
+      "12", then "days" over "read". The number itself is not part of this. Keep the line break (\n), and keep each
+      line to a short word or two: they sit in a narrow column.
+    -->
+    <plurals name="plans_days_read">
+        <item quantity="one">day\nread</item>
+        <item quantity="other">days\nread</item>
+    </plurals>
+
+    <!-- Under a plan not yet begun. -->
+    <string name="plans_own_pace">Go at your own pace. The next day is always the first one not yet read.</string>
+    <!-- The button that begins a plan. -->
+    <string name="plans_start">Start</string>
+    <!-- A small button at the top of a plan under way: give the plan up. A tight fit. -->
+    <string name="plans_stop">Stop</string>
+
+    <!-- One day of a plan: a row's label, and the title of that day's screen. %1$s is the day's number: "Day 12". -->
+    <string name="plans_day">Day %1$s</string>
+    <!-- At the end of the row of a day that has been read: "read" as in done, not an order to read. A short word. -->
+    <string name="plans_day_read">Read</string>
+    <!-- At the top of a plan's days when every one is read. -->
+    <string name="plans_finished">Plan finished</string>
+    <!-- Under "Plan finished". %1$s is the number of days in the plan. No plan is one day long. -->
+    <plurals name="plans_all_days_read">
+        <item quantity="one">All %1$s days read.</item>
+        <item quantity="other">All %1$s days read.</item>
+    </plurals>
+
+    <!-- Asks before a plan is given up. %1$s is the plan's name: "Stop Bible in a Year?" -->
+    <string name="plans_stop_question">Stop %1$s?</string>
+    <string name="plans_stop_forgotten">What you\'ve read is forgotten.</string>
+    <!-- The button that gives the plan up. -->
+    <string name="plans_stop_plan">Stop plan</string>
+
+    <!-- The button under a day's chapters, and the one that takes its place once the day is marked. -->
+    <string name="plans_mark_read">Mark as read</string>
+    <string name="plans_mark_not_read">Mark as not read</string>
+
+    <!-- ==== Highlights, bookmarks and notes ==== -->
+
+    <!-- The title of the screen that holds what the reader has kept. -->
+    <string name="saved_title">Saved</string>
+    <!-- The three kinds of kept things: rows on that screen (a count at the end of each) and the titles of their lists. -->
+    <string name="saved_highlights">Highlights</string>
+    <string name="saved_bookmarks">Bookmarks</string>
+    <string name="saved_notes">Notes</string>
+    <!-- Date headings over the newest kept things. Earlier days show the date instead. -->
+    <string name="saved_today">Today</string>
+    <string name="saved_yesterday">Yesterday</string>
+
+    <!-- The headline of a list with nothing in it. -->
+    <string name="saved_no_highlights">No highlights yet</string>
+    <string name="saved_no_bookmarks">No bookmarks yet</string>
+    <string name="saved_no_notes">No notes yet</string>
+    <!--
+      Under that headline: how to make one, on two short centred lines. Each \n starts a new line; put it where the
+      sentence breaks best. The last word in English is the name of a button that appears when a verse is held in the
+      reader (Highlight, Bookmark, Note in strings_reader.xml): use that button's own word.
+    -->
+    <string name="saved_no_highlights_how">Hold a verse while reading,\nthen Highlight.</string>
+    <string name="saved_no_bookmarks_how">Hold a verse while reading,\nthen Bookmark.</string>
+    <string name="saved_no_notes_how">Hold a verse while reading,\nthen Note.</string>
+
+    <!-- Deletes a highlight or a note: a button, and what holding a row does (read out by the screen reader). -->
+    <string name="saved_delete">Delete</string>
+    <!-- Asks before a highlight or a note is deleted from its list. %1$s is its verses: "Delete John 3:16?" -->
+    <string name="saved_delete_question">Delete %1$s?</string>
+    <!-- Asks the same on the note's own screen. -->
+    <string name="saved_delete_note_question">Delete this note?</string>
+    <!-- At the foot of the screen for a few seconds after a bookmark is taken off, beside Undo. One line. -->
+    <string name="saved_bookmark_removed">Bookmark removed</string>
+    <!-- Read out by the screen reader for the ribbon at the end of a bookmark's row, which takes the bookmark off. -->
+    <string name="saved_remove_bookmark">Remove bookmark</string>
+
+    <!-- The title of the screen where a note is written. -->
+    <string name="saved_note">Note</string>
+    <!-- In grey in the empty box where the note is typed. -->
+    <string name="saved_your_note">Your note</string>
+    <!-- In place of a note that is no longer there. -->
+    <string name="saved_note_deleted">This note was deleted.</string>
+</resources>

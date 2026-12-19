@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plans_title">Plany czytania</string>
+    <string name="plans_plan">Plan</string>
+    <string name="plans_more">Więcej planów</string>
+
+    <string name="plans_bible_in_a_year">Biblia w rok</string>
+    <string name="plans_bible_in_a_year_about">Od Rodzaju do Apokalipsy, po kolei, około 3 rozdziałów dziennie.</string>
+    <string name="plans_old_and_new_together">Stary i Nowy razem</string>
+    <string name="plans_old_and_new_together_about">Codziennie po trochu z każdego Testamentu, przez rok.</string>
+    <string name="plans_new_testament_90_days">Nowy Testament w 90 dni</string>
+    <string name="plans_new_testament_90_days_about">Od Mateusza do Apokalipsy, około 3 rozdziałów dziennie.</string>
+    <string name="plans_gospels_30_days">Ewangelie w 30 dni</string>
+    <string name="plans_gospels_30_days_about">Mateusz, Marek, Łukasz i Jan, 3 rozdziały dziennie.</string>
+    <string name="plans_psalms_30_days">Psalmy w 30 dni</string>
+    <string name="plans_psalms_30_days_about">Wszystkie 150 psalmów, po 5 dziennie.</string>
+    <string name="plans_proverbs_month">Księga Przysłów w miesiąc</string>
+    <string name="plans_proverbs_month_about">Jeden rozdział mądrości dziennie.</string>
+    <string name="plans_pauls_letters_30_days">Listy Pawła w 30 dni</string>
+    <string name="plans_pauls_letters_30_days_about">Od Rzymian do Filemona, około 3 rozdziałów dziennie.</string>
+    <string name="plans_chronological">Chronologicznie</string>
+    <string name="plans_chronological_about">W kolejności wydarzeń. Plan, którego trzyma się The Bible Recap.</string>
+    <string name="plans_bible_in_2_years">Biblia w 2 lata</string>
+    <string name="plans_bible_in_2_years_about">Oba Testamenty na przemian, 1 lub 2 rozdziały dziennie.</string>
+    <string name="plans_bible_in_3_years">Biblia w 3 lata</string>
+    <string name="plans_bible_in_3_years_about">Około rozdziału dziennie, z obu Testamentów.</string>
+    <string name="plans_mcheyne">Plan M’Cheyne’a</string>
+    <string name="plans_mcheyne_about">Z 1842 roku, około 4 rozdziałów dziennie. Nowy Testament i Psalmy dwa razy, reszta raz.</string>
+    <string name="plans_navigators">Plan Navigators</string>
+    <string name="plans_navigators_about">4 krótkie czytania dziennie z całej Biblii. 25 dni w miesiącu, więc jest czas na nadrobienie.</string>
+
+    <plurals name="plans_days">
+        <item quantity="one">%1$s dzień</item>
+        <item quantity="few">%1$s dni</item>
+        <item quantity="many">%1$s dni</item>
+        <item quantity="other">%1$s dnia</item>
+    </plurals>
+    <plurals name="plans_days_read">
+        <item quantity="one">dzień\nza Tobą</item>
+        <item quantity="few">dni\nza Tobą</item>
+        <item quantity="many">dni\nza Tobą</item>
+        <item quantity="other">dnia\nza Tobą</item>
+    </plurals>
+
+    <string name="plans_own_pace">Czytaj we własnym tempie. Kolejny dzień to zawsze pierwszy jeszcze nieprzeczytany.</string>
+    <string name="plans_start">Zacznij</string>
+    <string name="plans_stop">Przerwij</string>
+
+    <string name="plans_day">Dzień %1$s</string>
+    <string name="plans_day_read">Przeczytany</string>
+    <string name="plans_finished">Plan ukończony</string>
+    <plurals name="plans_all_days_read">
+        <item quantity="one">Przeczytano %1$s dzień.</item>
+        <item quantity="few">Przeczytano wszystkie %1$s dni.</item>
+        <item quantity="many">Przeczytano wszystkie %1$s dni.</item>
+        <item quantity="other">Przeczytano wszystkie %1$s dni.</item>
+    </plurals>
+
+    <string name="plans_stop_question">Przerwać plan „%1$s”?</string>
+    <string name="plans_stop_forgotten">Zapis przeczytanych dni przepadnie.</string>
+    <string name="plans_stop_plan">Przerwij plan</string>
+
+    <string name="plans_mark_read">Oznacz jako przeczytany</string>
+    <string name="plans_mark_not_read">Oznacz jako nieprzeczytany</string>
+
+    <string name="saved_title">Zapisane</string>
+    <string name="saved_highlights">Zakreślenia</string>
+    <string name="saved_bookmarks">Zakładki</string>
+    <string name="saved_notes">Notatki</string>
+    <string name="saved_today">Dzisiaj</string>
+    <string name="saved_yesterday">Wczoraj</string>
+
+    <string name="saved_no_highlights">Brak zakreśleń</string>
+    <string name="saved_no_bookmarks">Brak zakładek</string>
+    <string name="saved_no_notes">Brak notatek</string>
+    <string name="saved_no_highlights_how">Czytając, przytrzymaj werset,\na potem wybierz Zakreśl.</string>
+    <string name="saved_no_bookmarks_how">Czytając, przytrzymaj werset,\na potem wybierz Zakładka.</string>
+    <string name="saved_no_notes_how">Czytając, przytrzymaj werset,\na potem wybierz Notatka.</string>
+
+    <string name="saved_delete">Usuń</string>
+    <string name="saved_delete_question">Usunąć: %1$s?</string>
+    <string name="saved_delete_note_question">Usunąć tę notatkę?</string>
+    <string name="saved_bookmark_removed">Usunięto zakładkę</string>
+    <string name="saved_remove_bookmark">Usuń zakładkę</string>
+
+    <string name="saved_note">Notatka</string>
+    <string name="saved_your_note">Twoja notatka</string>
+    <string name="saved_note_deleted">Ta notatka została usunięta.</string>
+</resources>

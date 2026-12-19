@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="online_code_confirmed">Code bevestigd</string>
+    <string name="online_cannot_check_code">De code kon niet worden gecontroleerd.</string>
+    <string name="online_getting_a_code">Een code aanvragen</string>
+    <string name="online_copyright">Copyright</string>
+
+    <string name="online_esv_checking">De code wordt bij Crossway gecontroleerd…</string>
+    <string name="online_esv_code_hint">Je ESV-code</string>
+    <string name="online_esv_intro">Optioneel. De ESV kun je gratis online lezen met je eigen gratis code van Crossway.</string>
+    <string name="online_esv_step_1">1. Ga op een computer naar api.esv.org/account/create-application. Je komt bij Sign In. Kies Create an account, maak een gratis account aan en open daarna hetzelfde adres opnieuw.</string>
+    <string name="online_esv_step_2">2. Het formulier vul je in voor je eigen gebruik. Vul als naam CompactBible in, kies Personal study en omschrijf het (in het Engels) als zelf de Bijbel lezen op je Kompakt.</string>
+    <string name="online_esv_step_3">3. Antwoord Yes op de vraag over de richtlijnen en No op de vraag over AI. CompactBible gebruikt geen AI.</string>
+    <string name="online_esv_step_4">4. Typ de code die je krijgt (daar heet die API key) hierboven en tik op Opslaan.</string>
+    <string name="online_esv_kept_title">Op de telefoon bewaard</string>
+    <string name="online_esv_kept_text">Nooit meer dan 500 verzen tegelijk, zoals Crossway vraagt. Dat zijn de hoofdstukken die je het laatst las, twee weken lang. De code blijft op deze telefoon.</string>
+    <string name="online_esv_remove">De ESV verwijderen</string>
+    <string name="online_esv_add">De ESV toevoegen</string>
+    <string name="online_esv_added_text">De ESV is toegevoegd aan je vertalingen.</string>
+    <string name="online_esv_read">De ESV lezen</string>
+    <string name="online_esv_remove_question">De ESV verwijderen?</string>
+
+    <string name="online_more_bibles">Meer Bijbels</string>
+    <string name="online_api_checking">De code wordt bij API.Bible gecontroleerd…</string>
+    <string name="online_api_code_hint">Je API.Bible-code</string>
+    <string name="online_api_intro">Optioneel. Bijbels zoals de CSB, NIV, NKJV en NLT kun je gratis online lezen met je eigen gratis code van API.Bible.</string>
+    <string name="online_api_form_note">Het formulier van API.Bible is geschreven voor mensen die apps maken. Deze antwoorden zijn voor één lezer, voor jou.</string>
+    <string name="online_api_step_1">1. Ga op een computer naar api.bible/sign-up. Klik onder Starter Plan, $0, op Get Started Now.</string>
+    <string name="online_api_step_2">2. App Name: CompactBible. Ads or revenue: No. End Users: 0-1K.</string>
+    <string name="online_api_step_3">3. Kies je land. Klik op + naast maximaal drie Bijbels, zoals de CSB, NIV of NLT, en klik daarna op Continue.</string>
+    <string name="online_api_step_4">4. Create Your Account: je naam, Individual, je e-mailadres en een wachtwoord. Klik op Create Account.</string>
+    <string name="online_api_step_5">5. Doorloop de pagina’s die volgen. Vraagt een pagina om een webadres, een DBL key of een logo, laat dat veld dan leeg.</string>
+    <string name="online_api_step_6">6. Log in op api.bible. Je API key staat rechtsboven op je dashboard. Typ die hierboven en tik op Opslaan.</string>
+    <string name="online_api_free_plan_title">Het gratis abonnement</string>
+    <string name="online_api_free_plan_text">Drie Bijbels en 5.000 verzoeken per maand. Een hoofdstuk openen of één keer zoeken telt als één verzoek.</string>
+    <string name="online_api_offline_title">Offline</string>
+    <string name="online_api_offline_text">Een toegevoegde Bijbel kun je op de telefoon bewaren om zonder verbinding te lezen. Open hem hier of houd hem ingedrukt bij Vertalingen.</string>
+    <string name="online_api_privacy_title">Privacy</string>
+    <string name="online_api_privacy_text">Er wordt niets doorgegeven over wat je leest. De code blijft op deze telefoon.</string>
+    <string name="online_your_bibles">Je Bijbels</string>
+    <string name="online_others_on_account">Andere op je account</string>
+    <string name="online_adding">Bezig…</string>
+    <string name="online_api_none_english">Nog geen Engelse Bijbels op dit account. Kies er een paar op api.bible.</string>
+    <string name="online_adding_named">%1$s wordt toegevoegd…</string>
+    <string name="online_adding_numbered">%1$s wordt toegevoegd (%2$s van %3$s)…</string>
+    <string name="online_cannot_add">%1$s kon niet worden toegevoegd. %2$s</string>
+    <plurals name="online_names_added">
+        <item quantity="one">%1$s toegevoegd</item>
+        <item quantity="other">%1$s toegevoegd</item>
+    </plurals>
+    <string name="online_api_no_bibles_yet">Er staan nog geen Bijbels op je account. Kies er maximaal drie op api.bible en tik dan opnieuw op Opslaan.</string>
+    <string name="online_api_all_added">Je Bijbels zijn al toegevoegd.</string>
+    <plurals name="online_names_already_added">
+        <item quantity="one">%1$s is al toegevoegd.</item>
+        <item quantity="other">%1$s zijn al toegevoegd.</item>
+    </plurals>
+    <plurals name="online_api_offer">
+        <item quantity="one">Op je account staat %1$s. Wil je die toevoegen aan je vertalingen?</item>
+        <item quantity="other">Op je account staan %1$s. Wil je die toevoegen aan je vertalingen?</item>
+    </plurals>
+    <string name="online_api_add_one">%1$s toevoegen</string>
+    <plurals name="online_api_add_all">
+        <item quantity="one">Alle %1$s toevoegen</item>
+        <item quantity="other">Alle %1$s toevoegen</item>
+    </plurals>
+    <string name="online_choose_myself">Zelf kiezen</string>
+    <string name="online_one_added_title">%1$s toegevoegd</string>
+    <plurals name="online_bibles_added_title">
+        <item quantity="one">%1$s Bijbel toegevoegd</item>
+        <item quantity="other">%1$s Bijbels toegevoegd</item>
+    </plurals>
+    <plurals name="online_names_now_in_translations">
+        <item quantity="one">%1$s staat nu bij je vertalingen.</item>
+        <item quantity="other">%1$s staan nu bij je vertalingen.</item>
+    </plurals>
+    <string name="online_read_named">De %1$s lezen</string>
+
+    <string name="online_list_two">%1$s en %2$s</string>
+    <string name="online_list_last">%1$s en %2$s</string>
+
+    <string name="online_kept_new_testament">Nieuwe Testament</string>
+    <string name="online_kept_whole_bible">Hele Bijbel</string>
+
+    <string name="online_publisher_api_bible">API.Bible, van de American Bible Society</string>
+
+    <string name="online_esv_needs_code">De ESV vraagt je gratis code. Voeg die toe bij Instellingen, Vertaling.</string>
+    <string name="online_api_needs_code">Deze Bijbel vraagt je gratis API.Bible-code. Voeg die toe bij Instellingen, Vertaling.</string>
+    <string name="online_esv_code_refused">Crossway weigerde de ESV-code. Kijk die na bij Instellingen, Vertaling.</string>
+    <string name="online_api_code_refused">API.Bible weigerde de code. Kijk die na bij Instellingen, Vertaling.</string>
+    <string name="online_api_said_no">API.Bible zei nee. Kijk je code na bij Instellingen, Vertaling, en of deze Bijbel nog op je API.Bible-account staat.</string>
+    <string name="online_not_in_translation">Dat staat niet in deze vertaling.</string>
+    <string name="online_not_in_esv">Dat staat niet in de ESV.</string>
+    <string name="online_not_in_named">Dat staat niet in de %1$s.</string>
+    <string name="online_limit_reached">Meer laat de dienst voorlopig niet toe. Probeer het later opnieuw.</string>
+    <string name="online_no_book_list">De lijst met boeken van die Bijbel kon niet worden gelezen.</string>
+    <string name="online_no_answer">%1$s gaf geen antwoord. Probeer het opnieuw.</string>
+    <string name="online_cannot_reach">%1$s is niet bereikbaar. Controleer de verbinding.</string>
+    <string name="online_no_recording">%1$s gaf geen opname.</string>
+    <string name="online_service_trouble">%1$s heeft een storing. Probeer het later opnieuw.</string>
+    <string name="online_service_answered">%1$s antwoordde met %2$s.</string>
+</resources>

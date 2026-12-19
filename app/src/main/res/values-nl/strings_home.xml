@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tab_home">Start</string>
+    <string name="ui_tab_bible">Bijbel</string>
+    <string name="ui_tab_plans">Plannen</string>
+    <string name="ui_tab_saved">Bewaard</string>
+
+    <string name="ui_stop_choosing">Stoppen met kiezen</string>
+
+    <string name="ui_switch_on">Aan</string>
+    <string name="ui_switch_off">Uit</string>
+
+    <string name="ui_undo">Herstellen</string>
+
+    <string name="ui_pen_drawing_for_today">Een pentekening voor vandaag</string>
+
+    <string name="ui_credits_made_with_love">Met liefde gemaakt voor de Mudita Kompakt</string>
+    <string name="ui_credits_by_david_altizer">door David Altizer</string>
+    <string name="ui_credits_verse">“Zoekt, en gij zult vinden;\nklopt, en u zal\nopengedaan worden.”</string>
+    <string name="ui_credits_verse_reference">Lukas 11:9</string>
+
+    <string name="home_good_morning">Goedemorgen</string>
+    <string name="home_good_afternoon">Goedemiddag</string>
+    <string name="home_good_evening">Goedenavond</string>
+
+    <string name="home_getting_bible_ready">De Bijbel wordt klaargezet…</string>
+
+    <string name="home_share">Delen</string>
+
+    <string name="home_listening">Luisteren</string>
+    <string name="home_paused">Pauze</string>
+    <string name="home_morning_reading">Ochtendlezing</string>
+    <string name="home_evening_reading">Avondlezing</string>
+    <string name="home_start_a_plan">Plan beginnen</string>
+
+    <string name="home_morning">Ochtend</string>
+    <string name="home_evening">Avond</string>
+    <string name="home_no_reading_today">Geen lezing voor vandaag.</string>
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <string name="home_daily_light_source">Verzen gekozen in Daily Light on the Daily Path (1875)</string>
+    <string name="home_spurgeon_in_english">Spurgeon in het Engels</string>
+    <string name="home_read_in_your_language">Om deze verzen in je eigen taal te lezen:</string>
+</resources>

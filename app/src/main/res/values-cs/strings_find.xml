@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="find_books">Knihy</string>
+
+    <string name="find_old_testament">Starý zákon</string>
+    <string name="find_new_testament">Nový zákon</string>
+    <string name="find_apocrypha">Apokryfy</string>
+    <string name="find_old_testament_short">Starý</string>
+    <string name="find_new_testament_short">Nový</string>
+
+    <string name="find_chapters">Kapitoly</string>
+    <string name="find_choose_a_verse">Vybrat verš</string>
+    <string name="find_verses">Verše</string>
+
+    <string name="find_topic_word_or_verse">Téma, slovo nebo verš</string>
+
+    <string name="find_books_of_the_bible">Biblické knihy</string>
+    <string name="find_old_and_new_testament">Starý a Nový zákon</string>
+    <string name="find_topics">Témata</string>
+    <string name="find_worry_grief_depression_hope">Starosti, zármutek, naděje</string>
+
+    <string name="find_go_to">Přejít na %1$s</string>
+
+    <string name="find_searching">Hledá se…</string>
+    <string name="find_no_verses_found">Žádné verše nenalezeny</string>
+    <string name="find_couldnt_search">Hledání se nezdařilo.</string>
+
+    <plurals name="find_verses_found">
+        <item quantity="one">%1$s verš</item>
+        <item quantity="few">%1$s verše</item>
+        <item quantity="many">%1$s verše</item>
+        <item quantity="other">%1$s veršů</item>
+    </plurals>
+
+    <plurals name="find_passages_about">
+        <item quantity="one">%1$s pasáž na téma %2$s</item>
+        <item quantity="few">%1$s pasáže na téma %2$s</item>
+        <item quantity="many">%1$s pasáže na téma %2$s</item>
+        <item quantity="other">%1$s pasáží na téma %2$s</item>
+    </plurals>
+
+    <plurals name="find_verses_with_words">
+        <item quantity="one">%1$s verš s těmito slovy</item>
+        <item quantity="few">%1$s verše s těmito slovy</item>
+        <item quantity="many">%1$s verše s těmito slovy</item>
+        <item quantity="other">%1$s veršů s těmito slovy</item>
+    </plurals>
+
+    <plurals name="find_verses_with_words_first_shown">
+        <item quantity="one">%1$s verš s těmito slovy, zobrazeno prvních %2$s</item>
+        <item quantity="few">%1$s verše s těmito slovy, zobrazeno prvních %2$s</item>
+        <item quantity="many">%1$s verše s těmito slovy, zobrazeno prvních %2$s</item>
+        <item quantity="other">%1$s veršů s těmito slovy, zobrazeno prvních %2$s</item>
+    </plurals>
+
+    <plurals name="find_passages_about_then_verses">
+        <item quantity="one">%1$s pasáž na téma %2$s, pak %3$s</item>
+        <item quantity="few">%1$s pasáže na téma %2$s, pak %3$s</item>
+        <item quantity="many">%1$s pasáže na téma %2$s, pak %3$s</item>
+        <item quantity="other">%1$s pasáží na téma %2$s, pak %3$s</item>
+    </plurals>
+
+    <plurals name="find_passages_about_then_problem">
+        <item quantity="one">%1$s pasáž na téma %2$s. %3$s</item>
+        <item quantity="few">%1$s pasáže na téma %2$s. %3$s</item>
+        <item quantity="many">%1$s pasáže na téma %2$s. %3$s</item>
+        <item quantity="other">%1$s pasáží na téma %2$s. %3$s</item>
+    </plurals>
+
+    <string name="topic_addiction">Závislost</string>
+    <string name="topic_anger">Hněv</string>
+    <string name="topic_anxiety">Úzkost</string>
+    <string name="topic_comfort">Útěcha</string>
+    <string name="topic_contentment">Spokojenost</string>
+    <string name="topic_courage">Odvaha</string>
+    <string name="topic_death">Smrt</string>
+    <string name="topic_depression">Deprese</string>
+    <string name="topic_doubt">Pochybnosti</string>
+    <string name="topic_encouragement">Povzbuzení</string>
+    <string name="topic_faith">Víra</string>
+    <string name="topic_family">Rodina</string>
+    <string name="topic_fear">Strach</string>
+    <string name="topic_forgiveness">Odpuštění</string>
+    <string name="topic_friendship">Přátelství</string>
+    <string name="topic_gratitude">Vděčnost</string>
+    <string name="topic_grief">Zármutek</string>
+    <string name="topic_guidance">Boží vedení</string>
+    <string name="topic_guilt">Vina</string>
+    <string name="topic_healing">Uzdravení</string>
+    <string name="topic_hope">Naděje</string>
+    <string name="topic_jealousy">Žárlivost</string>
+    <string name="topic_joy">Radost</string>
+    <string name="topic_loneliness">Osamělost</string>
+    <string name="topic_love">Láska</string>
+    <string name="topic_marriage">Manželství</string>
+    <string name="topic_money">Peníze</string>
+    <string name="topic_parenting">Rodičovství</string>
+    <string name="topic_patience">Trpělivost</string>
+    <string name="topic_peace">Pokoj</string>
+    <string name="topic_prayer">Modlitba</string>
+    <string name="topic_purpose">Smysl života</string>
+    <string name="topic_rest">Odpočinek</string>
+    <string name="topic_shame">Stud</string>
+    <string name="topic_sickness">Nemoc</string>
+    <string name="topic_strength">Síla</string>
+    <string name="topic_stress">Stres</string>
+    <string name="topic_suffering">Utrpení</string>
+    <string name="topic_temptation">Pokušení</string>
+    <string name="topic_trust">Důvěra</string>
+    <string name="topic_wisdom">Moudrost</string>
+    <string name="topic_work">Práce</string>
+    <string name="topic_worry">Starosti</string>
+</resources>

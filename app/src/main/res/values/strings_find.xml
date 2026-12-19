@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Finding a place in the Bible (find_): the Books, Chapters and Verses screens, Search with its line of results, and
+  the Topics screen. Then the names of the topics themselves (topic_). See Words.kt.
+-->
+<resources>
+    <!-- Books, chapters, verses -->
+
+    <!-- The title of the screen that lists the books of the Bible. -->
+    <string name="find_books">Books</string>
+
+    <!-- The tabs over the list of books, one for each part of the Bible the translation has. With two tabs the
+         Testaments are named whole. Side by side, one line each. -->
+    <string name="find_old_testament">Old Testament</string>
+    <string name="find_new_testament">New Testament</string>
+    <!-- The tab for the books some Bibles have besides the two Testaments (Tobit, Wisdom, Maccabees…): the name
+         the language's Bibles give that part. -->
+    <string name="find_apocrypha">Apocrypha</string>
+    <!-- The first two tabs when there are three (Old, New, Apocrypha) and no room for the word "Testament".
+         A tight fit: three tabs side by side, one line each. -->
+    <string name="find_old_testament_short">Old</string>
+    <string name="find_new_testament_short">New</string>
+
+    <!-- The title of the screen of a book's chapter numbers, shown only while no Bible is ready to read. -->
+    <string name="find_chapters">Chapters</string>
+    <!-- What holding a finger on a chapter's number does (it opens that chapter's verse numbers), read aloud by a
+         screen reader. Never drawn. -->
+    <string name="find_choose_a_verse">Choose a verse</string>
+    <!-- The title of the screen of a chapter's verse numbers, shown only while no Bible is ready to read. -->
+    <string name="find_verses">Verses</string>
+
+    <!-- Search -->
+
+    <!-- The grey words in the empty search box: what can be typed there. One line; cut short with … if too long. -->
+    <string name="find_topic_word_or_verse">A topic, word or verse</string>
+
+    <!-- The two rows under the empty search box, each a bold name over a line of small type. This one opens the
+         list of books. -->
+    <string name="find_books_of_the_bible">Books of the Bible</string>
+    <string name="find_old_and_new_testament">Old and New Testament</string>
+    <!-- This one opens the list of topics; it is also that screen's title. -->
+    <string name="find_topics">Topics</string>
+    <!-- Under "Topics": four of the topics, as examples. Use the same words as topic_worry, topic_grief,
+         topic_depression and topic_hope, the first with a capital. -->
+    <string name="find_worry_grief_depression_hope">Worry, grief, depression, hope</string>
+
+    <!-- A row shown when what was typed is a place in the Bible. %1$s is that place, with the book's name as the
+         translation being read has it: "Go to John 3:16", "Go to Psalm 23". -->
+    <string name="find_go_to">Go to %1$s</string>
+
+    <!-- The line under the search box. Small type, two lines at most, cut short with … after that: keep these
+         brief. This one shows while the search is running. -->
+    <string name="find_searching">Searching…</string>
+    <!-- Nothing has the words typed. -->
+    <string name="find_no_verses_found">No verses found</string>
+    <!-- The search failed and the service that was asked gave no reason. -->
+    <string name="find_couldnt_search">Couldn\'t search.</string>
+
+    <!-- How many verses have the words typed, when that is all there is to say. %1$s is the number. -->
+    <plurals name="find_verses_found">
+        <item quantity="one">%1$s verse</item>
+        <item quantity="other">%1$s verses</item>
+    </plurals>
+
+    <!-- The search named a topic ("verses about worry"), and passages people chose for that topic are listed.
+         %1$s is how many passages (1 to 30). %2$s is the topic's name, or two or three names with commas between
+         them, as the topic index has them: in English, without a capital ("worry"; "fear, grief"). -->
+    <plurals name="find_passages_about">
+        <item quantity="one">%1$s passage about %2$s</item>
+        <item quantity="other">%1$s passages about %2$s</item>
+    </plurals>
+
+    <!-- The second half of the two sentences that follow this one (it fills their %3$s), so it must read well after
+         their "then": how many verses have the words typed. %1$s is the number. Never shown by itself. -->
+    <plurals name="find_verses_with_words">
+        <item quantity="one">%1$s verse with these words</item>
+        <item quantity="other">%1$s verses with these words</item>
+    </plurals>
+
+    <!-- More verses have the words typed than are listed. %1$s is how many have them, which is always more than
+         %2$s, how many are listed (most often 100 or 500). Shown by itself, and also as the second half of
+         find_passages_about_then_verses (it fills that sentence's %3$s), so it must read well both ways. -->
+    <plurals name="find_verses_with_words_first_shown">
+        <item quantity="one">%1$s verse with these words, first %2$s shown</item>
+        <item quantity="other">%1$s verses with these words, first %2$s shown</item>
+    </plurals>
+
+    <!-- The passages for a topic come first in the list, then the verses that have the words typed. %1$s (which
+         chooses the form) and %2$s are as in find_passages_about. %3$s is find_verses_with_words or
+         find_verses_with_words_first_shown, already in this language with its own number:
+         "3 passages about worry, then 12 verses with these words". -->
+    <plurals name="find_passages_about_then_verses">
+        <item quantity="one">%1$s passage about %2$s, then %3$s</item>
+        <item quantity="other">%1$s passages about %2$s, then %3$s</item>
+    </plurals>
+
+    <!-- The passages for a topic are listed, but the search for the words typed failed. %1$s (which chooses the
+         form) and %2$s are as in find_passages_about. %3$s is a whole sentence saying what went wrong, already in
+         this language: "3 passages about worry, then No internet connection." -->
+    <plurals name="find_passages_about_then_problem">
+        <item quantity="one">%1$s passage about %2$s, then %3$s</item>
+        <item quantity="other">%1$s passages about %2$s, then %3$s</item>
+    </plurals>
+
+    <!-- Topics -->
+
+    <!-- The topics to start a search from, for what someone is going through. Each is a label on the Topics
+         screen, two to a row: one word where the language has one, one line, cut short with … if too long.
+         They are listed in the order of their English names. -->
+    <string name="topic_addiction">Addiction</string>
+    <string name="topic_anger">Anger</string>
+    <string name="topic_anxiety">Anxiety</string>
+    <string name="topic_comfort">Comfort</string>
+    <string name="topic_contentment">Contentment</string>
+    <string name="topic_courage">Courage</string>
+    <string name="topic_death">Death</string>
+    <string name="topic_depression">Depression</string>
+    <string name="topic_doubt">Doubt</string>
+    <string name="topic_encouragement">Encouragement</string>
+    <string name="topic_faith">Faith</string>
+    <string name="topic_family">Family</string>
+    <string name="topic_fear">Fear</string>
+    <string name="topic_forgiveness">Forgiveness</string>
+    <string name="topic_friendship">Friendship</string>
+    <string name="topic_gratitude">Gratitude</string>
+    <string name="topic_grief">Grief</string>
+    <string name="topic_guidance">Guidance</string>
+    <string name="topic_guilt">Guilt</string>
+    <string name="topic_healing">Healing</string>
+    <string name="topic_hope">Hope</string>
+    <string name="topic_jealousy">Jealousy</string>
+    <string name="topic_joy">Joy</string>
+    <string name="topic_loneliness">Loneliness</string>
+    <string name="topic_love">Love</string>
+    <string name="topic_marriage">Marriage</string>
+    <string name="topic_money">Money</string>
+    <string name="topic_parenting">Parenting</string>
+    <string name="topic_patience">Patience</string>
+    <string name="topic_peace">Peace</string>
+    <string name="topic_prayer">Prayer</string>
+    <string name="topic_purpose">Purpose</string>
+    <!-- Rest from work and weariness, not "the remainder". -->
+    <string name="topic_rest">Rest</string>
+    <string name="topic_shame">Shame</string>
+    <string name="topic_sickness">Sickness</string>
+    <string name="topic_strength">Strength</string>
+    <string name="topic_stress">Stress</string>
+    <string name="topic_suffering">Suffering</string>
+    <string name="topic_temptation">Temptation</string>
+    <string name="topic_trust">Trust</string>
+    <string name="topic_wisdom">Wisdom</string>
+    <!-- A person's job and labour. -->
+    <string name="topic_work">Work</string>
+    <string name="topic_worry">Worry</string>
+</resources>

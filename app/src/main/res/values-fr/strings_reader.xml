@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reader_bible">Bible</string>
+    <string name="reader_getting_ready">Préparation de la Bible</string>
+    <string name="reader_getting_ready_once">Cela prend un instant, une seule fois.</string>
+
+    <string name="reader_getting_chapter">Chargement : %1$s %2$s…</string>
+    <string name="reader_couldnt_get_it">Chargement impossible</string>
+    <string name="reader_that_not_in_translation">Ce passage n’est pas dans cette traduction.</string>
+    <string name="reader_couldnt_get_it_sentence">Impossible de le charger.</string>
+
+    <string name="reader_not_in_translation">Absent de cette traduction</string>
+    <string name="reader_chapter_not_in">%1$s %2$s n’est pas dans la traduction %3$s.</string>
+    <string name="reader_chapter_not_in_it">%1$s %2$s n’y figure pas.</string>
+
+    <string name="reader_choose_book_chapter">Choisir un livre et un chapitre</string>
+    <string name="reader_listen">Écouter</string>
+    <string name="reader_stop_listening">Arrêter l’écoute</string>
+    <string name="reader_text_size_font">Taille du texte et police</string>
+
+    <plurals name="reader_verses_chosen">
+        <item quantity="one">%1$s verset</item>
+        <item quantity="many">%1$s versets</item>
+        <item quantity="other">%1$s versets</item>
+    </plurals>
+
+    <string name="reader_remove_highlight">Effacer</string>
+    <string name="reader_highlight">Surligner</string>
+    <string name="reader_bookmark">Signet</string>
+    <string name="reader_unmark">Retirer</string>
+    <string name="reader_note">Note</string>
+    <string name="reader_copy">Copier</string>
+    <string name="reader_share">Partager</string>
+    <string name="reader_share_title">Partager</string>
+
+    <string name="reader_bookmark_removed">Signet retiré</string>
+    <string name="reader_copied">%1$s copié</string>
+    <string name="reader_no_audio_for_book">Pas d’audio pour ce livre</string>
+    <string name="reader_no_recording_hearing_bsb">Pas d’enregistrement pour %1$s, vous entendez la BSB (en anglais).</string>
+    <string name="reader_link_not_added">La %1$s n’est pas ajoutée, vous lisez donc la %2$s.</string>
+    <string name="reader_link_no_book">La %1$s ne contient pas %2$s, vous lisez donc la %3$s.</string>
+
+    <string name="reader_page_of">Page %1$s sur %2$s</string>
+    <string name="reader_to_chapter_before">‹ %1$s %2$s</string>
+    <string name="reader_to_chapter_after">%1$s %2$s ›</string>
+    <string name="reader_chapter_after">Chapitre suivant</string>
+    <string name="reader_chapter_before">Chapitre précédent</string>
+
+    <string name="reader_play">Lecture</string>
+    <string name="reader_pause">Pause</string>
+    <string name="reader_loading_reading">Chargement…</string>
+    <string name="reader_reading_verse">Lecture : verset %1$s</string>
+    <string name="reader_reading_chapter_verse">Lecture : %1$s %2$s:%3$s</string>
+    <string name="reader_reading_chapter">Lecture : %1$s %2$s</string>
+    <string name="reader_follow">Suivre</string>
+</resources>

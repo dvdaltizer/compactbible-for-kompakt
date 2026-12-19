@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tab_home">Accueil</string>
+    <string name="ui_tab_bible">Bible</string>
+    <string name="ui_tab_plans">Plans</string>
+    <string name="ui_tab_saved">Favoris</string>
+
+    <string name="ui_stop_choosing">Quitter la sélection</string>
+
+    <string name="ui_switch_on">Activé</string>
+    <string name="ui_switch_off">Désactivé</string>
+
+    <string name="ui_undo">Annuler</string>
+
+    <string name="ui_pen_drawing_for_today">Un dessin à la plume pour aujourd’hui</string>
+
+    <string name="ui_credits_made_with_love">Fait avec amour pour le Mudita Kompakt</string>
+    <string name="ui_credits_by_david_altizer">par David Altizer</string>
+    <string name="ui_credits_verse">« Cherchez, et vous trouverez ;\nfrappez, et l’on\nvous ouvrira. »</string>
+    <string name="ui_credits_verse_reference">Luc 11:9</string>
+
+    <string name="home_good_morning">Bonjour</string>
+    <string name="home_good_afternoon">Bon après-midi</string>
+    <string name="home_good_evening">Bonsoir</string>
+
+    <string name="home_getting_bible_ready">Préparation de la Bible…</string>
+
+    <string name="home_share">Partager</string>
+
+    <string name="home_listening">Écoute</string>
+    <string name="home_paused">En pause</string>
+    <string name="home_morning_reading">Lecture du matin</string>
+    <string name="home_evening_reading">Lecture du soir</string>
+    <string name="home_start_a_plan">Les plans</string>
+
+    <string name="home_morning">Matin</string>
+    <string name="home_evening">Soir</string>
+    <string name="home_no_reading_today">Pas de lecture pour aujourd’hui.</string>
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <string name="home_daily_light_source">Versets choisis dans Daily Light on the Daily Path (1875)</string>
+    <string name="home_spurgeon_in_english">Spurgeon en anglais</string>
+    <string name="home_read_in_your_language">Pour lire ces versets dans votre langue :</string>
+</resources>

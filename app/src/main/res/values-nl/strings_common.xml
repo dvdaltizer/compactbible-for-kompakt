@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch: informal "je" in sentences, buttons as infinitives ("Verwijderen"). -->
+<resources>
+    <string name="app_label">Bijbel</string>
+
+    <string name="common_cancel">Annuleren</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Klaar</string>
+    <string name="common_save">Opslaan</string>
+    <string name="common_remove">Verwijderen</string>
+    <string name="common_back">Terug</string>
+    <string name="common_search">Zoeken</string>
+    <string name="common_settings">Instellingen</string>
+
+    <string name="common_add">Toevoegen</string>
+    <string name="common_added">Toegevoegd</string>
+    <string name="common_get">Ophalen</string>
+    <string name="common_reading">Actief</string>
+
+    <string name="common_try_again">Opnieuw</string>
+    <string name="common_previous_page">Vorige pagina</string>
+    <string name="common_next_page">Volgende pagina</string>
+    <string name="common_no_internet">Geen internetverbinding.</string>
+    <string name="common_highlights_stay">Je markeringen en notities blijven bewaard.</string>
+</resources>

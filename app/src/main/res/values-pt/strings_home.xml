@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tab_home">Início</string>
+    <string name="ui_tab_bible">Bíblia</string>
+    <string name="ui_tab_plans">Planos</string>
+    <string name="ui_tab_saved">Guardado</string>
+
+    <string name="ui_stop_choosing">Terminar a seleção</string>
+
+    <string name="ui_switch_on">Ligado</string>
+    <string name="ui_switch_off">Desligado</string>
+
+    <string name="ui_undo">Desfazer</string>
+
+    <string name="ui_pen_drawing_for_today">Um desenho à pena para hoje</string>
+
+    <string name="ui_credits_made_with_love">Feito com amor para o Mudita Kompakt</string>
+    <string name="ui_credits_by_david_altizer">por David Altizer</string>
+    <string name="ui_credits_verse">“Buscai, e achareis;\nbatei,\ne abrir-se-vos-á.”</string>
+    <string name="ui_credits_verse_reference">Lucas 11:9</string>
+
+    <string name="home_good_morning">Bom dia</string>
+    <string name="home_good_afternoon">Boa tarde</string>
+    <string name="home_good_evening">Boa noite</string>
+
+    <string name="home_getting_bible_ready">A preparar a Bíblia…</string>
+
+    <string name="home_share">Partilhar</string>
+
+    <string name="home_listening">A ouvir</string>
+    <string name="home_paused">Em pausa</string>
+    <string name="home_morning_reading">Leitura matinal</string>
+    <string name="home_evening_reading">Leitura noturna</string>
+    <string name="home_start_a_plan">Iniciar um plano</string>
+
+    <string name="home_morning">Manhã</string>
+    <string name="home_evening">Noite</string>
+    <string name="home_no_reading_today">Sem leitura para hoje.</string>
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <string name="home_daily_light_source">Versículos escolhidos em Daily Light on the Daily Path (1875)</string>
+    <string name="home_spurgeon_in_english">Spurgeon em inglês</string>
+    <string name="home_read_in_your_language">Para leres estes versículos na tua língua:</string>
+</resources>

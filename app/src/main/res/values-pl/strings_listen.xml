@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_from_crossway">Nagranie: Crossway</string>
+    <string name="listen_read_by_bob_hays">Czyta Bob Hays</string>
+
+    <string name="listen_artist_bsb">Berean Standard Bible, czyta Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, nagranie Crossway</string>
+
+    <string name="listen_chapter_before">Poprzedni rozdział</string>
+    <string name="listen_chapter_after">Następny rozdział</string>
+
+    <string name="listen_loading">Wczytywanie nagrania…</string>
+    <string name="listen_verse_of">Werset %1$s z %2$s</string>
+    <string name="listen_reading">Odtwarzanie</string>
+    <string name="listen_paused">Pauza</string>
+    <string name="listen_error_tap_play">%1$s Dotknij przycisku odtwarzania, aby spróbować ponownie.</string>
+    <string name="listen_verse_bar_description">Werset %1$s z %2$s. Dotknij paska, aby przejść do wybranego wersetu.</string>
+
+    <string name="listen_verse_before">Poprzedni werset</string>
+    <string name="listen_verse_after">Następny werset</string>
+    <string name="listen_back_15_seconds">15 sekund wstecz</string>
+    <string name="listen_ahead_15_seconds">15 sekund do przodu</string>
+    <string name="listen_play">Odtwórz</string>
+    <string name="listen_pause">Wstrzymaj</string>
+
+    <string name="listen_audio">Dźwięk</string>
+    <string name="listen_sleep">Sen</string>
+    <string name="listen_sleep_on">Włączony</string>
+    <string name="listen_sleep_end_of_chapter_short">Po rozdziale</string>
+    <string name="listen_read_along">Pokaż tekst</string>
+    <string name="listen_stop">Zakończ</string>
+    <string name="listen_stop_listening">Zakończ słuchanie</string>
+
+    <string name="listen_speed_normal">Normalna</string>
+    <string name="listen_speed">Szybkość</string>
+    <string name="listen_slower">Wolniej</string>
+    <string name="listen_faster">Szybciej</string>
+    <string name="listen_smart_speed">Inteligentna szybkość</string>
+    <string name="listen_shorter_silences">Krótsze pauzy</string>
+    <string name="listen_smart_speed_on">Włączona</string>
+    <string name="listen_smart_speed_off">Wyłączona</string>
+
+    <string name="listen_headphones">Słuchawki</string>
+    <string name="listen_headphones_connected">Połączone</string>
+    <string name="listen_headphones_not_connected">Niepołączone</string>
+    <string name="listen_headphones_none_paired">Brak sparowanych</string>
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">Sparowane: %1$s</item>
+        <item quantity="few">Sparowane: %1$s</item>
+        <item quantity="many">Sparowane: %1$s</item>
+        <item quantity="other">Sparowane: %1$s</item>
+    </plurals>
+    <string name="listen_headphones_manage">Zarządzaj</string>
+    <string name="listen_headphones_pair">Sparuj</string>
+    <string name="listen_headphones_connect">Połącz</string>
+    <string name="listen_headphones_manage_description">Zarządzaj słuchawkami</string>
+    <string name="listen_headphones_pair_description">Sparuj słuchawki</string>
+    <string name="listen_headphones_connect_description">Połącz słuchawki</string>
+
+    <string name="listen_sleep_timer">Wyłącznik czasowy</string>
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">Za %1$s minutę</item>
+        <item quantity="few">Za %1$s minuty</item>
+        <item quantity="many">Za %1$s minut</item>
+        <item quantity="other">Za %1$s minuty</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">Za godzinę</string>
+    <string name="listen_sleep_end_of_chapter">Na końcu tego rozdziału</string>
+    <string name="listen_sleep_turn_off">Nie wyłączaj</string>
+
+    <string name="listen_error_reach_crossway">Nie udało się połączyć z Crossway. Sprawdź internet albo spróbuj później.</string>
+    <string name="listen_error_reach_openbible">Nie udało się połączyć z openbible.com. Sprawdź internet albo spróbuj później.</string>
+    <string name="listen_error_chapter">Nie udało się odtworzyć tego rozdziału. Spróbuj później.</string>
+    <string name="listen_error_could_not_play">Nie udało się odtworzyć.</string>
+</resources>

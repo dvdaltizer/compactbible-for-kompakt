@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_from_crossway">Von Crossway</string>
+    <string name="listen_read_by_bob_hays">Gelesen von Bob Hays</string>
+
+    <string name="listen_artist_bsb">Berean Standard Bible, gelesen von Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, von Crossway</string>
+
+    <string name="listen_chapter_before">Vorheriges Kapitel</string>
+    <string name="listen_chapter_after">Nächstes Kapitel</string>
+
+    <string name="listen_loading">Aufnahme wird geladen…</string>
+    <string name="listen_verse_of">Vers %1$s von %2$s</string>
+    <string name="listen_reading">Liest vor</string>
+    <string name="listen_paused">Pausiert</string>
+    <string name="listen_error_tap_play">%1$s Tippen Sie auf Abspielen, um es noch einmal zu versuchen.</string>
+    <string name="listen_verse_bar_description">Vers %1$s von %2$s. Tippen Sie auf die Leiste, um zu einem Vers zu springen.</string>
+
+    <string name="listen_verse_before">Vorheriger Vers</string>
+    <string name="listen_verse_after">Nächster Vers</string>
+    <string name="listen_back_15_seconds">15 Sekunden zurück</string>
+    <string name="listen_ahead_15_seconds">15 Sekunden vor</string>
+    <string name="listen_play">Abspielen</string>
+    <string name="listen_pause">Pausieren</string>
+
+    <string name="listen_audio">Audio</string>
+    <string name="listen_sleep">Timer</string>
+    <string name="listen_sleep_on">An</string>
+    <string name="listen_sleep_end_of_chapter_short">Kapitelende</string>
+    <string name="listen_read_along">Mitlesen</string>
+    <string name="listen_stop">Stopp</string>
+    <string name="listen_stop_listening">Anhören beenden</string>
+
+    <string name="listen_speed_normal">Normal</string>
+    <string name="listen_speed">Tempo</string>
+    <string name="listen_slower">Langsamer</string>
+    <string name="listen_faster">Schneller</string>
+    <string name="listen_smart_speed">Smart Speed</string>
+    <string name="listen_shorter_silences">Kürzere Pausen</string>
+    <string name="listen_smart_speed_on">An</string>
+    <string name="listen_smart_speed_off">Aus</string>
+
+    <string name="listen_headphones">Kopfhörer</string>
+    <string name="listen_headphones_connected">Verbunden</string>
+    <string name="listen_headphones_not_connected">Nicht verbunden</string>
+    <string name="listen_headphones_none_paired">Keine gekoppelt</string>
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">%1$s gekoppelt</item>
+        <item quantity="other">%1$s gekoppelt</item>
+    </plurals>
+    <string name="listen_headphones_manage">Verwalten</string>
+    <string name="listen_headphones_pair">Koppeln</string>
+    <string name="listen_headphones_connect">Verbinden</string>
+    <string name="listen_headphones_manage_description">Kopfhörer verwalten</string>
+    <string name="listen_headphones_pair_description">Kopfhörer koppeln</string>
+    <string name="listen_headphones_connect_description">Kopfhörer verbinden</string>
+
+    <string name="listen_sleep_timer">Einschlaf-Timer</string>
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">In %1$s Minute</item>
+        <item quantity="other">In %1$s Minuten</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">In 1 Stunde</string>
+    <string name="listen_sleep_end_of_chapter">Am Ende dieses Kapitels</string>
+    <string name="listen_sleep_turn_off">Timer ausschalten</string>
+
+    <string name="listen_error_reach_crossway">Crossway nicht erreichbar. Internet prüfen oder später versuchen.</string>
+    <string name="listen_error_reach_openbible">openbible.com nicht erreichbar. Internet prüfen oder später versuchen.</string>
+    <string name="listen_error_chapter">Das Kapitel lässt sich nicht abspielen. Versuchen Sie es später.</string>
+    <string name="listen_error_could_not_play">Die Wiedergabe hat nicht geklappt.</string>
+</resources>

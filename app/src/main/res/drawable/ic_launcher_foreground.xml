@@ -1,0 +1,16 @@
+<!-- CompactBible: a black-covered Bible with a white cross and a curved page edge, in Mudita's tile (mudita-app-icons). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's tile: 2.3 units (3.4 px) line, radius 16. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M35.6,19.6 H72.4 A16,16 0 0 1 88.4,35.6 V72.4 A16,16 0 0 1 72.4,88.4 H35.6 A16,16 0 0 1 19.6,72.4 V35.6 A16,16 0 0 1 35.6,19.6 Z" />
+    <!-- The black cover. -->
+    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="2.3" android:strokeLineJoin="round"
+        android:pathData="M37,67 V40 A5,5 0 0 1 42,35 H68 A3,3 0 0 1 71,38 V61 H43 A6,6 0 0 0 37,67 Z" />
+    <!-- The pages under it, curving round from the spine. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3" android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:pathData="M37,67 A6,6 0 0 0 43,73 H68 A3,3 0 0 0 71,70 V61" />
+    <!-- The white cross, centred on the cover. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.3" android:strokeLineCap="round"
+        android:pathData="M54,40.5 V55.5 M48.5,45.5 H59.5" />
+</vector>

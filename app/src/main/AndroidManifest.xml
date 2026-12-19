@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Downloading more translations (eBible.org), the read-aloud Bible (openbible.com), and the online Bibles someone adds. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Listening keeps going with the screen off. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Audio › Headphones: the paired headset's name and its Manage Device page (asked for on the first Connect). -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <application
+        android:name=".BibleApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_label"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Bible">
+        <!-- Buttons (app.kompaktkeys) leaves the side keys to the app: they turn the reader's pages. -->
+        <meta-data android:name="app.kompaktkeys.volume" android:value="media" />
+        <meta-data android:name="app.kompaktkeys.keys" android:value="app" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- compactbible://read/MAT/1?version=KJVA from another app: opens that chapter (read/ReadLink.kt). -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="compactbible" android:host="read" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".audio.PlaybackService"
+            android:exported="true"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+            </intent-filter>
+        </service>
+
+        <!-- The Kompakt Mac link (MacLink.kt): Slow Pixels on the Mac plays the chapter you're on and hands back your
+             place. It answers only the USB cable (adb's shell user), and never opens a screen or starts the reading. -->
+        <provider
+            android:name=".MacLink"
+            android:authorities="app.kompakt.bible.maclink"
+            android:exported="true" />
+    </application>
+</manifest>

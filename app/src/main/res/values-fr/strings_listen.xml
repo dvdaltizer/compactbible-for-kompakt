@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_from_crossway">Enregistrement de Crossway</string>
+    <string name="listen_read_by_bob_hays">Lue par Bob Hays</string>
+
+    <string name="listen_artist_bsb">Berean Standard Bible, lue par Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, de Crossway</string>
+
+    <string name="listen_chapter_before">Chapitre précédent</string>
+    <string name="listen_chapter_after">Chapitre suivant</string>
+
+    <string name="listen_loading">Chargement de la lecture…</string>
+    <string name="listen_verse_of">Verset %1$s sur %2$s</string>
+    <string name="listen_reading">Lecture en cours</string>
+    <string name="listen_paused">En pause</string>
+    <string name="listen_error_tap_play">%1$s Touchez le bouton de lecture pour réessayer.</string>
+    <string name="listen_verse_bar_description">Verset %1$s sur %2$s. Touchez la barre pour aller à un verset.</string>
+
+    <string name="listen_verse_before">Verset précédent</string>
+    <string name="listen_verse_after">Verset suivant</string>
+    <string name="listen_back_15_seconds">Reculer de 15 secondes</string>
+    <string name="listen_ahead_15_seconds">Avancer de 15 secondes</string>
+    <string name="listen_play">Lecture</string>
+    <string name="listen_pause">Pause</string>
+
+    <string name="listen_audio">Audio</string>
+    <string name="listen_sleep">Minuteur</string>
+    <string name="listen_sleep_on">Activé</string>
+    <string name="listen_sleep_end_of_chapter_short">Fin du ch.</string>
+    <string name="listen_read_along">Texte</string>
+    <string name="listen_stop">Arrêter</string>
+    <string name="listen_stop_listening">Arrêter l’écoute</string>
+
+    <string name="listen_speed_normal">Normale</string>
+    <string name="listen_speed">Vitesse</string>
+    <string name="listen_slower">Plus lent</string>
+    <string name="listen_faster">Plus rapide</string>
+    <string name="listen_smart_speed">Vitesse intelligente</string>
+    <string name="listen_shorter_silences">Silences plus courts</string>
+    <string name="listen_smart_speed_on">Activée</string>
+    <string name="listen_smart_speed_off">Désactivée</string>
+
+    <string name="listen_headphones">Écouteurs</string>
+    <string name="listen_headphones_connected">Connecté</string>
+    <string name="listen_headphones_not_connected">Non connecté</string>
+    <string name="listen_headphones_none_paired">Aucun associé</string>
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">%1$s associé</item>
+        <item quantity="many">%1$s associés</item>
+        <item quantity="other">%1$s associés</item>
+    </plurals>
+    <string name="listen_headphones_manage">Gérer</string>
+    <string name="listen_headphones_pair">Associer</string>
+    <string name="listen_headphones_connect">Connecter</string>
+    <string name="listen_headphones_manage_description">Gérer les écouteurs</string>
+    <string name="listen_headphones_pair_description">Associer des écouteurs</string>
+    <string name="listen_headphones_connect_description">Connecter les écouteurs</string>
+
+    <string name="listen_sleep_timer">Minuteur de sommeil</string>
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">Dans %1$s minute</item>
+        <item quantity="many">Dans %1$s minutes</item>
+        <item quantity="other">Dans %1$s minutes</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">Dans 1 heure</string>
+    <string name="listen_sleep_end_of_chapter">À la fin de ce chapitre</string>
+    <string name="listen_sleep_turn_off">Désactiver le minuteur</string>
+
+    <string name="listen_error_reach_crossway">Impossible de joindre Crossway. Vérifiez la connexion Internet, ou réessayez plus tard.</string>
+    <string name="listen_error_reach_openbible">Impossible de joindre openbible.com. Vérifiez la connexion Internet, ou réessayez plus tard.</string>
+    <string name="listen_error_chapter">Impossible de lire ce chapitre. Réessayez plus tard.</string>
+    <string name="listen_error_could_not_play">Lecture impossible.</string>
+</resources>

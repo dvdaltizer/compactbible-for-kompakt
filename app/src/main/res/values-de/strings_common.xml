@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Anrede: förmliches „Sie“ in Sätzen, Schaltflächen im Infinitiv, wie in Muditas eigener Software. -->
+<resources>
+    <string name="app_label">Bibel</string>
+
+    <string name="common_cancel">Abbrechen</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Fertig</string>
+    <string name="common_save">Speichern</string>
+    <string name="common_remove">Entfernen</string>
+    <string name="common_back">Zurück</string>
+    <string name="common_search">Suche</string>
+    <string name="common_settings">Einstellungen</string>
+
+    <string name="common_add">Wählen</string>
+    <string name="common_added">Gewählt</string>
+    <string name="common_get">Laden</string>
+    <string name="common_reading">Aktiv</string>
+
+    <string name="common_try_again">Wiederholen</string>
+    <string name="common_previous_page">Vorherige Seite</string>
+    <string name="common_next_page">Nächste Seite</string>
+    <string name="common_no_internet">Keine Internetverbindung.</string>
+    <string name="common_highlights_stay">Ihre Markierungen und Notizen bleiben erhalten.</string>
+</resources>

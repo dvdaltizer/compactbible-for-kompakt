@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Bible read aloud: the Listen screen, its Audio and Sleep timer sheets, what the lock screen and the media
+  notification say is playing, and what is said when a recording can't be fetched or played.
+  Berean Standard Bible, English Standard Version, Bob Hays, Crossway and openbible.com are names: keep them as they are.
+-->
+<resources>
+    <!-- Top of the Listen screen, one line under the translation's name: whose recording this is. -->
+    <string name="listen_from_crossway">From Crossway</string>
+    <string name="listen_read_by_bob_hays">Read by Bob Hays</string>
+
+    <!-- The lock screen and the media notification, under the chapter ("John 3"): the translation and whose recording it is. -->
+    <string name="listen_artist_bsb">Berean Standard Bible, read by Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, from Crossway</string>
+
+    <!-- Spoken names (accessibility) of the arrows either side of the chapter: the chapter before this one, the chapter after it. -->
+    <string name="listen_chapter_before">Chapter before</string>
+    <string name="listen_chapter_after">Chapter after</string>
+
+    <!-- The line under the chapter's name: what the reading is doing now. -->
+    <string name="listen_loading">Loading the reading…</string>
+    <!-- %1$s: the number of the verse being read. %2$s: the number of the chapter's last verse. -->
+    <string name="listen_verse_of">Verse %1$s of %2$s</string>
+    <!-- The reading has been paused. (While it plays, the same line says "Reading".) -->
+    <!-- The read-aloud is going: the opposite of Paused. (Not the "Reading" that marks which translation is in use.) -->
+    <string name="listen_reading">Reading</string>
+    <string name="listen_paused">Paused</string>
+    <!-- %1$s: a whole sentence saying what went wrong, such as "Couldn't play this chapter. Try again later." "play" is the round play button. -->
+    <string name="listen_error_tap_play">%1$s Tap play to try again.</string>
+    <!-- Spoken name (accessibility) of the bar that shows how far through the chapter the reading is. %1$s: the verse being read. %2$s: the chapter's last verse. -->
+    <string name="listen_verse_bar_description">Verse %1$s of %2$s. Tap along the bar to go to a verse.</string>
+
+    <!-- Spoken names (accessibility) of the three big keys: step back, play or pause, step ahead. -->
+    <string name="listen_verse_before">Verse before</string>
+    <string name="listen_verse_after">Verse after</string>
+    <string name="listen_back_15_seconds">Back 15 seconds</string>
+    <string name="listen_ahead_15_seconds">Ahead 15 seconds</string>
+    <string name="listen_play">Play</string>
+    <string name="listen_pause">Pause</string>
+
+    <!--
+      The row of four along the foot of the Listen screen. Each label sits under a small icon in a quarter of the
+      screen's width, on one line: keep each about as short as "Read along".
+    -->
+    <!-- Also the title of the sheet it opens (speed, headphones). -->
+    <string name="listen_audio">Audio</string>
+    <!-- The sleep timer's label while no timer is set. -->
+    <string name="listen_sleep">Sleep</string>
+    <!-- The sleep timer's label while a timer is running: the timer is on. -->
+    <string name="listen_sleep_on">On</string>
+    <!-- The sleep timer's label while it is set to stop at the end of the chapter: short for "End of chapter". -->
+    <string name="listen_sleep_end_of_chapter_short">End of ch.</string>
+    <!-- Opens the chapter's text, which follows the voice verse by verse. -->
+    <string name="listen_read_along">Read along</string>
+    <!-- Stops the reading and closes the Listen screen. -->
+    <string name="listen_stop">Stop</string>
+    <!-- Spoken name (accessibility) of Stop. -->
+    <string name="listen_stop_listening">Stop listening</string>
+
+    <!-- The Audio sheet. -->
+    <!-- The reading's speed as it was recorded (1×). A tab beside "1.2×" and "1.5×", and the value in the Speed row: keep it short. -->
+    <string name="listen_speed_normal">Normal</string>
+    <string name="listen_speed">Speed</string>
+    <!-- Spoken names (accessibility) of the − and + keys in the Speed row. -->
+    <string name="listen_slower">Slower</string>
+    <string name="listen_faster">Faster</string>
+    <!-- A switch: the reader's silences are played shorter. -->
+    <string name="listen_smart_speed">Smart Speed</string>
+    <string name="listen_shorter_silences">Shorter silences</string>
+    <!-- Whether Smart Speed is on or off. -->
+    <string name="listen_smart_speed_on">On</string>
+    <string name="listen_smart_speed_off">Off</string>
+
+    <!-- The Headphones row of the Audio sheet (Bluetooth headphones). -->
+    <string name="listen_headphones">Headphones</string>
+    <!-- After the headphones' own name and a dot ("AirPods · Connected"): whether sound is going to them now. -->
+    <string name="listen_headphones_connected">Connected</string>
+    <string name="listen_headphones_not_connected">Not connected</string>
+    <!-- No headphones have been paired with this phone. -->
+    <string name="listen_headphones_none_paired">None paired</string>
+    <!-- How many headphones are paired with this phone. %1$s: the number, 1 or more. -->
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">%1$s paired</item>
+        <item quantity="other">%1$s paired</item>
+    </plurals>
+    <!-- The row's small button, under a headphones icon: one short word. It opens the phone's own Bluetooth settings. -->
+    <string name="listen_headphones_manage">Manage</string>
+    <string name="listen_headphones_pair">Pair</string>
+    <string name="listen_headphones_connect">Connect</string>
+    <!-- Spoken names (accessibility) of that button. -->
+    <string name="listen_headphones_manage_description">Manage headphones</string>
+    <string name="listen_headphones_pair_description">Pair headphones</string>
+    <string name="listen_headphones_connect_description">Connect headphones</string>
+
+    <!-- The Sleep timer sheet: its title, then when the reading should stop by itself. -->
+    <string name="listen_sleep_timer">Sleep timer</string>
+    <!-- %1$s: the number of minutes (5, 10, 15 or 30). -->
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">In %1$s minute</item>
+        <item quantity="other">In %1$s minutes</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">In 1 hour</string>
+    <string name="listen_sleep_end_of_chapter">At the end of this chapter</string>
+    <string name="listen_sleep_turn_off">Turn off timer</string>
+
+    <!--
+      When a recording can't be fetched or played. Shown on the Listen screen, followed by "Tap play to try again.",
+      and in the reader, above the listening bar at the foot of the page, whose button then says "Try again".
+    -->
+    <string name="listen_error_reach_crossway">Couldn\'t reach Crossway. Check the internet, or try again later.</string>
+    <string name="listen_error_reach_openbible">Couldn\'t reach openbible.com. Check the internet, or try again later.</string>
+    <string name="listen_error_chapter">Couldn\'t play this chapter. Try again later.</string>
+    <!-- When nothing more is known about what went wrong. Another sentence follows it on the screen. -->
+    <string name="listen_error_could_not_play">Couldn\'t play.</string>
+</resources>

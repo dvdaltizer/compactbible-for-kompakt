@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Words shared by many screens. Every sentence the reader sees is in a strings_*.xml file here (English) and in each
+  values-xx folder (the Kompakt's other languages); see Words.kt.
+  In the names: no screen's name in a shared word. In the words: %1$s, %2$s are filled in by the app, in that order
+  in English; another language may put them in another order but must keep them all.
+-->
+<resources>
+    <!-- Under the app's icon on the phone's list of apps. One short word. -->
+    <string name="app_label">Bible</string>
+    <!-- The app's own name. Never translated. -->
+    <string name="app_name" translatable="false">CompactBible</string>
+
+    <!-- Buttons on sheets (small pop-up questions) and at the right of a screen's header. Each one short word. -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Done</string>
+    <string name="common_save">Save</string>
+    <!-- Takes something off the phone or off a list: a translation, an online Bible, an offline copy. -->
+    <string name="common_remove">Remove</string>
+    <!-- Read aloud by a screen reader for the ← arrow at the top left. Never drawn. -->
+    <string name="common_back">Back</string>
+    <!-- Read aloud by a screen reader for the magnifier icon; also the Search screen's name. -->
+    <string name="common_search">Search</string>
+    <!-- The Settings screen's title, and what a screen reader says for the icon that opens it. -->
+    <string name="common_settings">Settings</string>
+
+    <!-- Short words at the right-hand end of a row in a list of translations. A tight fit: one short word each. -->
+    <!-- Tap to add this Bible to the reader's list. -->
+    <string name="common_add">Add</string>
+    <!-- This Bible is on the reader's list already. -->
+    <string name="common_added">Added</string>
+    <!-- Tap to download this translation to the phone. -->
+    <string name="common_get">Get</string>
+    <!-- Marks the translation the reader is reading in now ("the one in use"). -->
+    <string name="common_reading">Reading</string>
+
+    <!-- A button after something failed: do it again. -->
+    <string name="common_try_again">Try again</string>
+    <!-- Read aloud by a screen reader for the ▲ and ▼ arrows of the scroll bar: they turn a list one page. Never drawn. -->
+    <string name="common_previous_page">Previous page</string>
+    <string name="common_next_page">Next page</string>
+    <!-- Shown when the phone has no connection and something needed one. -->
+    <string name="common_no_internet">No internet connection.</string>
+    <!-- The line under "Remove …?" questions: taking a translation away doesn't take the reader's own marks away. -->
+    <string name="common_highlights_stay">Your highlights and notes stay.</string>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="online_code_confirmed">Kód ověřen</string>
+    <string name="online_cannot_check_code">Kód se nepodařilo ověřit.</string>
+    <string name="online_getting_a_code">Jak získat kód</string>
+    <string name="online_copyright">Autorská práva</string>
+
+    <string name="online_esv_checking">Ověřuje se kód u Crossway…</string>
+    <string name="online_esv_code_hint">Váš kód pro ESV</string>
+    <string name="online_esv_intro">Nepovinné. ESV můžete číst online zdarma s vlastním bezplatným kódem od Crossway.</string>
+    <string name="online_esv_step_1">1. Na počítači otevřete api.esv.org/account/create-application. Zobrazí se Sign In: zvolte Create an account, vytvořte si bezplatný účet a pak tu adresu otevřete znovu.</string>
+    <string name="online_esv_step_2">2. Formulář je pro vaše vlastní čtení. Pojmenujte ho CompactBible, zvolte Personal study a anglicky popište, že jde o vaše vlastní čtení Bible na telefonu Kompakt.</string>
+    <string name="online_esv_step_3">3. Na otázku o pravidlech (guidelines) odpovězte Yes a na otázku o AI odpovězte No. CompactBible žádnou umělou inteligenci nemá.</string>
+    <string name="online_esv_step_4">4. Kód, který dostanete (web mu říká API key), napište sem nahoru a klepněte na Uložit.</string>
+    <string name="online_esv_kept_title">Uloženo v telefonu</string>
+    <string name="online_esv_kept_text">Nejvýše 500 veršů najednou, jak žádá Crossway: naposledy čtené kapitoly, po dobu dvou týdnů. Kód zůstává v tomto telefonu.</string>
+    <string name="online_esv_remove">Odebrat ESV</string>
+    <string name="online_esv_add">Přidat ESV</string>
+    <string name="online_esv_added_text">ESV najdete mezi svými překlady.</string>
+    <string name="online_esv_read">Číst ESV</string>
+    <string name="online_esv_remove_question">Odebrat ESV?</string>
+
+    <string name="online_more_bibles">Další Bible</string>
+    <string name="online_api_checking">Ověřuje se kód u API.Bible…</string>
+    <string name="online_api_code_hint">Váš kód pro API.Bible</string>
+    <string name="online_api_intro">Nepovinné. Bible jako CSB, NIV, NKJV a NLT můžete číst online zdarma s vlastním bezplatným kódem od API.Bible.</string>
+    <string name="online_api_form_note">Formulář API.Bible je psaný pro tvůrce aplikací. Tyto odpovědi jsou pro jediného čtenáře: pro vás.</string>
+    <string name="online_api_step_1">1. Na počítači otevřete api.bible/sign-up. Pod Starter Plan, $0, stiskněte Get Started Now.</string>
+    <string name="online_api_step_2">2. App Name: CompactBible. Ads or revenue: No. End Users: 0-1K.</string>
+    <string name="online_api_step_3">3. Vyberte svou zemi. Stiskněte + u nejvýše tří Biblí, například CSB, NIV nebo NLT, a pak Continue.</string>
+    <string name="online_api_step_4">4. Create Your Account: vaše jméno, Individual, váš e-mail a heslo. Stiskněte Create Account.</string>
+    <string name="online_api_step_5">5. Dokončete stránky, které následují. Pokud některá žádá webovou adresu, DBL key nebo logo, nechte pole prázdné.</string>
+    <string name="online_api_step_6">6. Přihlaste se na api.bible. Váš API key je vpravo nahoře na stránce dashboard. Napište ho sem nahoru a klepněte na Uložit.</string>
+    <string name="online_api_free_plan_title">Bezplatný plán</string>
+    <string name="online_api_free_plan_text">Tři Bible a 5000 požadavků měsíčně. Jedno otevření kapitoly nebo jedno hledání je jeden požadavek.</string>
+    <string name="online_api_offline_title">Offline</string>
+    <string name="online_api_offline_text">Přidanou Bibli lze uložit do telefonu a číst bez připojení. Otevřete ji tady, nebo ji podržte na obrazovce Překlady.</string>
+    <string name="online_api_privacy_title">Soukromí</string>
+    <string name="online_api_privacy_text">O tom, co čtete, se nikam nic nehlásí. Kód zůstává v tomto telefonu.</string>
+    <string name="online_your_bibles">Vaše Bible</string>
+    <string name="online_others_on_account">Další na vašem účtu</string>
+    <string name="online_adding">Přidávání…</string>
+    <string name="online_api_none_english">Na tomto účtu zatím nejsou žádné anglické Bible. Vyberte si je na api.bible.</string>
+    <string name="online_adding_named">Přidává se %1$s…</string>
+    <string name="online_adding_numbered">Přidává se %1$s (%2$s z %3$s)…</string>
+    <string name="online_cannot_add">%1$s se nepodařilo přidat. %2$s</string>
+    <plurals name="online_names_added">
+        <item quantity="one">Přidáno: %1$s</item>
+        <item quantity="few">Přidáno: %1$s</item>
+        <item quantity="many">Přidáno: %1$s</item>
+        <item quantity="other">Přidáno: %1$s</item>
+    </plurals>
+    <string name="online_api_no_bibles_yet">Na vašem účtu zatím nejsou žádné Bible. Vyberte si na api.bible až tři a pak znovu klepněte na Uložit.</string>
+    <string name="online_api_all_added">Vaše Bible už jsou přidané.</string>
+    <plurals name="online_names_already_added">
+        <item quantity="one">Překlad %1$s už je přidaný.</item>
+        <item quantity="few">Překlady %1$s už jsou přidané.</item>
+        <item quantity="many">Překlady %1$s už jsou přidané.</item>
+        <item quantity="other">Překlady %1$s už jsou přidané.</item>
+    </plurals>
+    <plurals name="online_api_offer">
+        <item quantity="one">Na vašem účtu je %1$s. Přidat ho mezi vaše překlady?</item>
+        <item quantity="few">Na vašem účtu jsou %1$s. Přidat je mezi vaše překlady?</item>
+        <item quantity="many">Na vašem účtu jsou %1$s. Přidat je mezi vaše překlady?</item>
+        <item quantity="other">Na vašem účtu jsou %1$s. Přidat je mezi vaše překlady?</item>
+    </plurals>
+    <string name="online_api_add_one">Přidat %1$s</string>
+    <plurals name="online_api_add_all">
+        <item quantity="one">Přidat %1$s</item>
+        <item quantity="few">Přidat všechny %1$s</item>
+        <item quantity="many">Přidat všech %1$s</item>
+        <item quantity="other">Přidat všech %1$s</item>
+    </plurals>
+    <string name="online_choose_myself">Vybrat ze seznamu</string>
+    <string name="online_one_added_title">Přidáno: %1$s</string>
+    <plurals name="online_bibles_added_title">
+        <item quantity="one">Přidána %1$s Bible</item>
+        <item quantity="few">Přidány %1$s Bible</item>
+        <item quantity="many">Přidáno %1$s Bible</item>
+        <item quantity="other">Přidáno %1$s Biblí</item>
+    </plurals>
+    <plurals name="online_names_now_in_translations">
+        <item quantity="one">%1$s je teď mezi vašimi překlady.</item>
+        <item quantity="few">%1$s jsou teď mezi vašimi překlady.</item>
+        <item quantity="many">%1$s jsou teď mezi vašimi překlady.</item>
+        <item quantity="other">%1$s jsou teď mezi vašimi překlady.</item>
+    </plurals>
+    <string name="online_read_named">Číst %1$s</string>
+
+    <string name="online_list_two">%1$s a %2$s</string>
+    <string name="online_list_last">%1$s a %2$s</string>
+
+    <string name="online_kept_new_testament">Nový zákon</string>
+    <string name="online_kept_whole_bible">Celá Bible</string>
+
+    <string name="online_publisher_api_bible">API.Bible od Americké biblické společnosti</string>
+
+    <string name="online_esv_needs_code">Pro ESV je potřeba váš bezplatný kód. Přidejte ho v Nastavení &gt; Překlad.</string>
+    <string name="online_api_needs_code">K tomu je potřeba váš bezplatný kód API.Bible. Přidejte ho v Nastavení &gt; Překlad.</string>
+    <string name="online_esv_code_refused">Vydavatelství Crossway kód pro ESV nepřijalo. Zkontrolujte ho v Nastavení &gt; Překlad.</string>
+    <string name="online_api_code_refused">Služba API.Bible kód nepřijala. Zkontrolujte ho v Nastavení &gt; Překlad.</string>
+    <string name="online_api_said_no">Služba API.Bible požadavek odmítla. Zkontrolujte svůj kód v Nastavení &gt; Překlad a také, zda tuto Bibli stále máte na svém účtu API.Bible.</string>
+    <string name="online_not_in_translation">To v tomto překladu není.</string>
+    <string name="online_not_in_esv">To v překladu ESV není.</string>
+    <string name="online_not_in_named">To v překladu %1$s není.</string>
+    <string name="online_limit_reached">Víc služba prozatím nedovolí. Zkuste to později.</string>
+    <string name="online_no_book_list">Seznam knih této Bible se nepodařilo načíst.</string>
+    <string name="online_no_answer">Server %1$s neodpověděl. Zkuste to znovu.</string>
+    <string name="online_cannot_reach">Se serverem %1$s se nepodařilo spojit. Zkontrolujte připojení.</string>
+    <string name="online_no_recording">Server %1$s nahrávku neposkytl.</string>
+    <string name="online_service_trouble">Server %1$s má potíže. Zkuste to později.</string>
+    <string name="online_service_answered">Server %1$s odpověděl kódem %2$s.</string>
+</resources>

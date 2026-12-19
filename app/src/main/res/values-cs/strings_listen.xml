@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_from_crossway">Od vydavatelství Crossway</string>
+    <string name="listen_read_by_bob_hays">Čte Bob Hays</string>
+
+    <string name="listen_artist_bsb">Berean Standard Bible, čte Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, Crossway</string>
+
+    <string name="listen_chapter_before">Předchozí kapitola</string>
+    <string name="listen_chapter_after">Další kapitola</string>
+
+    <string name="listen_loading">Načítá se nahrávka…</string>
+    <string name="listen_verse_of">Verš %1$s z %2$s</string>
+    <string name="listen_reading">Čte se</string>
+    <string name="listen_paused">Pozastaveno</string>
+    <string name="listen_error_tap_play">%1$s Klepnutím na Přehrát to zkusíte znovu.</string>
+    <string name="listen_verse_bar_description">Verš %1$s z %2$s. Klepnutím na lištu přejdete na verš.</string>
+
+    <string name="listen_verse_before">Předchozí verš</string>
+    <string name="listen_verse_after">Další verš</string>
+    <string name="listen_back_15_seconds">Zpět o 15 sekund</string>
+    <string name="listen_ahead_15_seconds">Vpřed o 15 sekund</string>
+    <string name="listen_play">Přehrát</string>
+    <string name="listen_pause">Pozastavit</string>
+
+    <string name="listen_audio">Zvuk</string>
+    <string name="listen_sleep">Časovač</string>
+    <string name="listen_sleep_on">Zapnuto</string>
+    <string name="listen_sleep_end_of_chapter_short">Konec kap.</string>
+    <string name="listen_read_along">Číst text</string>
+    <string name="listen_stop">Ukončit</string>
+    <string name="listen_stop_listening">Ukončit poslech</string>
+
+    <string name="listen_speed_normal">Normální</string>
+    <string name="listen_speed">Rychlost</string>
+    <string name="listen_slower">Pomaleji</string>
+    <string name="listen_faster">Rychleji</string>
+    <string name="listen_smart_speed">Chytrá rychlost</string>
+    <string name="listen_shorter_silences">Kratší pauzy</string>
+    <string name="listen_smart_speed_on">Zapnuto</string>
+    <string name="listen_smart_speed_off">Vypnuto</string>
+
+    <string name="listen_headphones">Sluchátka</string>
+    <string name="listen_headphones_connected">Připojeno</string>
+    <string name="listen_headphones_not_connected">Nepřipojeno</string>
+    <string name="listen_headphones_none_paired">Žádná spárovaná</string>
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">Spárováno: %1$s</item>
+        <item quantity="few">Spárováno: %1$s</item>
+        <item quantity="many">Spárováno: %1$s</item>
+        <item quantity="other">Spárováno: %1$s</item>
+    </plurals>
+    <string name="listen_headphones_manage">Spravovat</string>
+    <string name="listen_headphones_pair">Spárovat</string>
+    <string name="listen_headphones_connect">Připojit</string>
+    <string name="listen_headphones_manage_description">Spravovat sluchátka</string>
+    <string name="listen_headphones_pair_description">Spárovat sluchátka</string>
+    <string name="listen_headphones_connect_description">Připojit sluchátka</string>
+
+    <string name="listen_sleep_timer">Časovač vypnutí</string>
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">Za %1$s minutu</item>
+        <item quantity="few">Za %1$s minuty</item>
+        <item quantity="many">Za %1$s minuty</item>
+        <item quantity="other">Za %1$s minut</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">Za 1 hodinu</string>
+    <string name="listen_sleep_end_of_chapter">Na konci této kapitoly</string>
+    <string name="listen_sleep_turn_off">Vypnout časovač</string>
+
+    <string name="listen_error_reach_crossway">Se službou Crossway se nepodařilo spojit. Zkontrolujte připojení k internetu, nebo to zkuste později.</string>
+    <string name="listen_error_reach_openbible">Se serverem openbible.com se nepodařilo spojit. Zkontrolujte připojení k internetu, nebo to zkuste později.</string>
+    <string name="listen_error_chapter">Tuto kapitolu se nepodařilo přehrát. Zkuste to později.</string>
+    <string name="listen_error_could_not_play">Přehrávání se nezdařilo.</string>
+</resources>

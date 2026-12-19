@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_from_crossway">Audio di Crossway</string>
+    <string name="listen_read_by_bob_hays">Letta da Bob Hays</string>
+
+    <string name="listen_artist_bsb">Berean Standard Bible, letta da Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, audio di Crossway</string>
+
+    <string name="listen_chapter_before">Capitolo precedente</string>
+    <string name="listen_chapter_after">Capitolo successivo</string>
+
+    <string name="listen_loading">Caricamento audio…</string>
+    <string name="listen_verse_of">Versetto %1$s di %2$s</string>
+    <string name="listen_reading">Lettura in corso</string>
+    <string name="listen_paused">In pausa</string>
+    <string name="listen_error_tap_play">%1$s Tocca play per riprovare.</string>
+    <string name="listen_verse_bar_description">Versetto %1$s di %2$s. Tocca un punto della barra per andare a un versetto.</string>
+
+    <string name="listen_verse_before">Versetto precedente</string>
+    <string name="listen_verse_after">Versetto successivo</string>
+    <string name="listen_back_15_seconds">Indietro di 15 secondi</string>
+    <string name="listen_ahead_15_seconds">Avanti di 15 secondi</string>
+    <string name="listen_play">Riproduci</string>
+    <string name="listen_pause">Pausa</string>
+
+    <string name="listen_audio">Audio</string>
+    <string name="listen_sleep">Timer</string>
+    <string name="listen_sleep_on">Attivo</string>
+    <string name="listen_sleep_end_of_chapter_short">Fine cap.</string>
+    <string name="listen_read_along">Segui il testo</string>
+    <string name="listen_stop">Ferma</string>
+    <string name="listen_stop_listening">Ferma l’ascolto</string>
+
+    <string name="listen_speed_normal">Normale</string>
+    <string name="listen_speed">Velocità</string>
+    <string name="listen_slower">Più lenta</string>
+    <string name="listen_faster">Più veloce</string>
+    <string name="listen_smart_speed">Velocità intelligente</string>
+    <string name="listen_shorter_silences">Silenzi più brevi</string>
+    <string name="listen_smart_speed_on">Attiva</string>
+    <string name="listen_smart_speed_off">Disattivata</string>
+
+    <string name="listen_headphones">Cuffie</string>
+    <string name="listen_headphones_connected">Connesse</string>
+    <string name="listen_headphones_not_connected">Non connesse</string>
+    <string name="listen_headphones_none_paired">Nessuna associata</string>
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">%1$s associata</item>
+        <item quantity="many">%1$s associate</item>
+        <item quantity="other">%1$s associate</item>
+    </plurals>
+    <string name="listen_headphones_manage">Gestisci</string>
+    <string name="listen_headphones_pair">Associa</string>
+    <string name="listen_headphones_connect">Connetti</string>
+    <string name="listen_headphones_manage_description">Gestisci le cuffie</string>
+    <string name="listen_headphones_pair_description">Associa le cuffie</string>
+    <string name="listen_headphones_connect_description">Connetti le cuffie</string>
+
+    <string name="listen_sleep_timer">Timer di spegnimento</string>
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">Tra %1$s minuto</item>
+        <item quantity="many">Tra %1$s di minuti</item>
+        <item quantity="other">Tra %1$s minuti</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">Tra 1 ora</string>
+    <string name="listen_sleep_end_of_chapter">Alla fine di questo capitolo</string>
+    <string name="listen_sleep_turn_off">Disattiva il timer</string>
+
+    <string name="listen_error_reach_crossway">Crossway non raggiungibile. Controlla internet o riprova più tardi.</string>
+    <string name="listen_error_reach_openbible">openbible.com non raggiungibile. Controlla internet o riprova più tardi.</string>
+    <string name="listen_error_chapter">Impossibile riprodurre questo capitolo. Riprova più tardi.</string>
+    <string name="listen_error_could_not_play">Impossibile riprodurre.</string>
+</resources>

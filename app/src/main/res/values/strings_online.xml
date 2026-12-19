@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Online Bibles: the two screens where a reader adds the ESV (from Crossway) or Bibles from API.Bible, each read over
+  the internet with the reader's own free code, and what the app says when one of those services can't be read.
+  ESV, NIV, CSB, NKJV and NLT are Bibles' short names; Crossway, API.Bible, CompactBible and Kompakt are names too.
+  None of them is translated.
+  "Settings, Translation" is the way to these screens: the app's Settings, then its Translation row. Use the same
+  words as those two labels. "Save" is the app's own Save button.
+-->
+<resources>
+    <!-- Both screens. -->
+
+    <!-- The reader's code was checked and it works. A status line under the code box, and a sheet's title. -->
+    <string name="online_code_confirmed">Code confirmed</string>
+    <!-- Status line, when checking the code failed and the service gave no reason. -->
+    <string name="online_cannot_check_code">Couldn\'t check the code.</string>
+    <!-- Heading above the numbered steps for getting a code. -->
+    <string name="online_getting_a_code">Getting a code</string>
+    <!-- A row's label, above the publisher's copyright notice. -->
+    <string name="online_copyright">Copyright</string>
+
+    <!-- The ESV, from Crossway. -->
+
+    <!-- Status line while the code is being checked. -->
+    <string name="online_esv_checking">Checking the code with Crossway…</string>
+    <!-- Grey hint inside the empty code box. One line. -->
+    <string name="online_esv_code_hint">Your ESV code</string>
+    <string name="online_esv_intro">Optional. The ESV is free to read online with your own free code from Crossway.</string>
+    <!--
+      The four steps. Crossway's website is in English: Sign In, Create an account, Personal study, Yes, No and API key
+      are the words on its pages, and api.esv.org/account/create-application is a web address.
+    -->
+    <string name="online_esv_step_1">1. On a computer, go to api.esv.org/account/create-application. It opens Sign In: choose Create an account, make a free one, then open that address again.</string>
+    <string name="online_esv_step_2">2. The form is for your own reading. Name it CompactBible, choose Personal study, and describe it as your own Bible reading on your Kompakt.</string>
+    <string name="online_esv_step_3">3. Answer Yes to the guidelines question, and No to the AI question: CompactBible has none.</string>
+    <!-- "above" is the code box at the top of the screen. -->
+    <string name="online_esv_step_4">4. Type the code it gives you (it calls it an API key) above, then Save.</string>
+    <!-- A row's label: how much of the ESV stays on the phone. -->
+    <string name="online_esv_kept_title">Kept on the phone</string>
+    <string name="online_esv_kept_text">No more than 500 verses at a time, as Crossway asks: the chapters you read last, for two weeks. The code stays on this phone.</string>
+    <!-- A button. -->
+    <string name="online_esv_remove">Remove the ESV</string>
+    <!-- A button. -->
+    <string name="online_esv_add">Add the ESV</string>
+    <!-- Under the sheet title "Code confirmed". -->
+    <string name="online_esv_added_text">The ESV is added to your translations.</string>
+    <!-- A button: opens the ESV to read. -->
+    <string name="online_esv_read">Read the ESV</string>
+    <!-- A sheet's title, asking before the ESV is removed. -->
+    <string name="online_esv_remove_question">Remove the ESV?</string>
+
+    <!-- Bibles from API.Bible. -->
+
+    <!-- The screen's title. Short: it shares the top bar with Back and Save. -->
+    <string name="online_more_bibles">More Bibles</string>
+    <!-- Status line while the code is being checked. -->
+    <string name="online_api_checking">Checking the code with API.Bible…</string>
+    <!-- Grey hint inside the empty code box. One line. -->
+    <string name="online_api_code_hint">Your API.Bible code</string>
+    <string name="online_api_intro">Optional. Bibles like the CSB, NIV, NKJV and NLT are free to read online with your own free code from API.Bible.</string>
+    <string name="online_api_form_note">API.Bible\'s form is written for people who make apps. These answers are for one reader: you.</string>
+    <!--
+      The six steps. API.Bible's website is in English: Starter Plan, Get Started Now, App Name, Ads or revenue, No,
+      End Users, 0-1K, Continue, Create Your Account, Individual, Create Account, DBL key and API key are the words on
+      its pages, and api.bible/sign-up and api.bible are web addresses.
+    -->
+    <string name="online_api_step_1">1. On a computer, go to api.bible/sign-up. Under Starter Plan, $0, press Get Started Now.</string>
+    <string name="online_api_step_2">2. App Name: CompactBible. Ads or revenue: No. End Users: 0-1K.</string>
+    <string name="online_api_step_3">3. Choose your country. Press + beside up to three Bibles, such as the CSB, NIV or NLT, then Continue.</string>
+    <string name="online_api_step_4">4. Create Your Account: your name, Individual, your email and a password. Press Create Account.</string>
+    <string name="online_api_step_5">5. Finish the pages that follow. If one asks for a web address, a DBL key or a logo, leave it empty.</string>
+    <!-- "above" is the code box at the top of the screen. -->
+    <string name="online_api_step_6">6. Sign in at api.bible. Your API key is at the top right of your dashboard: type it above, then Save.</string>
+    <!-- A row's label. -->
+    <string name="online_api_free_plan_title">The free plan</string>
+    <string name="online_api_free_plan_text">Three Bibles, and 5,000 requests a month: a chapter opened or a search is one.</string>
+    <!-- A row's label: reading with no connection. -->
+    <string name="online_api_offline_title">Offline</string>
+    <!-- "hold it" is a long press on its row; Translations is the screen that lists the translations. -->
+    <string name="online_api_offline_text">Once added, a Bible can be kept on the phone to read with no connection. Open it here, or hold it in Translations.</string>
+    <!-- A row's label. -->
+    <string name="online_api_privacy_title">Privacy</string>
+    <string name="online_api_privacy_text">Nothing is reported about what you read. The code stays on this phone.</string>
+    <!-- Heading above the well-known Bibles on the reader's API.Bible account. -->
+    <string name="online_your_bibles">Your Bibles</string>
+    <!-- Heading above the rest of the Bibles on the reader's API.Bible account. -->
+    <string name="online_others_on_account">Others on your account</string>
+    <!-- At the right of a Bible's row while it is being added. Short. -->
+    <string name="online_adding">Adding…</string>
+    <string name="online_api_none_english">No English Bibles on this account yet. Choose some at api.bible.</string>
+    <!-- Status line. %1$s is a Bible's short name, like NIV. -->
+    <string name="online_adding_named">Adding %1$s…</string>
+    <!-- Status line when several are added one after another. %1$s is a Bible's short name, %2$s which one it is, %3$s how many in all: "Adding NIV (2 of 3)…". -->
+    <string name="online_adding_numbered">Adding %1$s (%2$s of %3$s)…</string>
+    <!-- Status line. %1$s is a Bible's short name. %2$s is the reason, a whole sentence of its own from this file ("No internet connection."), or nothing. -->
+    <string name="online_cannot_add">Couldn\'t add %1$s. %2$s</string>
+    <!-- Status line. %1$s is one Bible's short name (NIV) or several already joined (NIV, CSB and NKJV); how many names there are chooses the form. -->
+    <plurals name="online_names_added">
+        <item quantity="one">%1$s added</item>
+        <item quantity="other">%1$s added</item>
+    </plurals>
+    <!-- Under the sheet title "Code confirmed". -->
+    <string name="online_api_no_bibles_yet">There are no Bibles on your account yet. Pick up to three at api.bible, then Save again.</string>
+    <!-- Under the sheet title "Code confirmed". -->
+    <string name="online_api_all_added">Your Bibles are already added.</string>
+    <!-- Under the sheet title "Code confirmed". %1$s is one Bible's short name (NIV) or several already joined (NIV, CSB and NKJV); how many names there are chooses the form. -->
+    <plurals name="online_names_already_added">
+        <item quantity="one">%1$s is already added.</item>
+        <item quantity="other">%1$s are already added.</item>
+    </plurals>
+    <!-- Under the sheet title "Code confirmed". %1$s is one Bible's short name (NIV) or several already joined (NIV, CSB and NKJV); how many names there are chooses the form. -->
+    <plurals name="online_api_offer">
+        <item quantity="one">Your account has %1$s. Add it to your translations?</item>
+        <item quantity="other">Your account has %1$s. Add them to your translations?</item>
+    </plurals>
+    <!-- A button, when the account has one Bible to add. %1$s is its short name, like NIV. -->
+    <string name="online_api_add_one">Add %1$s</string>
+    <!-- A button, when the account has several Bibles to add. %1$s is how many, always two or more: "Add all 3". -->
+    <plurals name="online_api_add_all">
+        <item quantity="one">Add all %1$s</item>
+        <item quantity="other">Add all %1$s</item>
+    </plurals>
+    <!-- A button: the reader would rather pick from the list than add them all. -->
+    <string name="online_choose_myself">Choose myself</string>
+    <!-- A sheet's title, when one Bible was added. %1$s is its short name, like NIV. -->
+    <string name="online_one_added_title">%1$s added</string>
+    <!-- A sheet's title, when several were added. %1$s is how many, always two or more: "3 Bibles added". -->
+    <plurals name="online_bibles_added_title">
+        <item quantity="one">%1$s Bible added</item>
+        <item quantity="other">%1$s Bibles added</item>
+    </plurals>
+    <!-- Under that title. %1$s is one Bible's short name (NIV) or several already joined (NIV, CSB and NKJV); how many names there are chooses the form. -->
+    <plurals name="online_names_now_in_translations">
+        <item quantity="one">%1$s is now in your translations.</item>
+        <item quantity="other">%1$s are now in your translations.</item>
+    </plurals>
+    <!-- A button: opens the Bible just added. %1$s is its short name, like NIV. -->
+    <string name="online_read_named">Read the %1$s</string>
+
+    <!-- A list of two Bibles' short names: "NIV and CSB". -->
+    <string name="online_list_two">%1$s and %2$s</string>
+    <!-- The end of a list of three or more. %1$s is all but the last, already joined with commas (NIV, CSB); %2$s is the last: "NIV, CSB and NKJV". -->
+    <string name="online_list_last">%1$s and %2$s</string>
+
+    <!-- How much of an online Bible is kept on the phone. -->
+    <string name="online_kept_new_testament">New Testament</string>
+    <string name="online_kept_whole_bible">Whole Bible</string>
+
+    <!-- Who an online Bible comes from, shown in its details before the web address: "Crossway (esv.org)". -->
+    <!-- A company's name. Never translated. -->
+    <string name="online_publisher_crossway" translatable="false">Crossway</string>
+    <string name="online_publisher_api_bible">API.Bible, from the American Bible Society</string>
+
+    <!-- What the reader is told when an online Bible can't be read. -->
+
+    <string name="online_esv_needs_code">The ESV needs your free code. Add it in Settings, Translation.</string>
+    <string name="online_api_needs_code">This needs your free API.Bible code. Add it in Settings, Translation.</string>
+    <string name="online_esv_code_refused">Crossway didn\'t accept the ESV code. Check it in Settings, Translation.</string>
+    <string name="online_api_code_refused">API.Bible didn\'t accept the code. Check it in Settings, Translation.</string>
+    <string name="online_api_said_no">API.Bible said no. Check your code in Settings, Translation, and that this Bible is still on your API.Bible account.</string>
+    <!-- A chapter or passage was asked for that the Bible being read doesn't have. -->
+    <string name="online_not_in_translation">That isn\'t in this translation.</string>
+    <string name="online_not_in_esv">That isn\'t in the ESV.</string>
+    <!-- %1$s is a Bible's short name, like NIV. -->
+    <string name="online_not_in_named">That isn\'t in the %1$s.</string>
+    <!-- The service counts requests and the reader has used them up for now. -->
+    <string name="online_limit_reached">That\'s as much as the service allows for now. Try again later.</string>
+    <!-- When a Bible is being added from API.Bible. -->
+    <string name="online_no_book_list">Couldn\'t read that Bible\'s list of books.</string>
+    <!-- In the next five, %1$s is the service's web address: esv.org or api.bible. -->
+    <string name="online_no_answer">%1$s didn\'t answer. Try again.</string>
+    <string name="online_cannot_reach">Couldn\'t reach %1$s. Check the connection.</string>
+    <!-- A recording is the chapter read aloud. -->
+    <string name="online_no_recording">%1$s didn\'t give a recording.</string>
+    <string name="online_service_trouble">%1$s is having trouble. Try again later.</string>
+    <!-- %2$s is the number the service answered with, such as 418: "esv.org answered 418." -->
+    <string name="online_service_answered">%1$s answered %2$s.</string>
+</resources>

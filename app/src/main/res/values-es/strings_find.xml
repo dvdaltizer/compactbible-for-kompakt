@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="find_books">Libros</string>
+
+    <string name="find_old_testament">Antiguo</string>
+    <string name="find_new_testament">Nuevo</string>
+    <string name="find_apocrypha">Apócrifos</string>
+    <string name="find_old_testament_short">Antiguo</string>
+    <string name="find_new_testament_short">Nuevo</string>
+
+    <string name="find_chapters">Capítulos</string>
+    <string name="find_choose_a_verse">Elegir un versículo</string>
+    <string name="find_verses">Versículos</string>
+
+    <string name="find_topic_word_or_verse">Tema, palabra o cita</string>
+
+    <string name="find_books_of_the_bible">Libros de la Biblia</string>
+    <string name="find_old_and_new_testament">Antiguo y Nuevo Testamento</string>
+    <string name="find_topics">Temas</string>
+    <string name="find_worry_grief_depression_hope">Duelo, depresión, esperanza</string>
+
+    <string name="find_go_to">Ir a %1$s</string>
+
+    <string name="find_searching">Buscando…</string>
+    <string name="find_no_verses_found">No se encontraron versículos</string>
+    <string name="find_couldnt_search">No se pudo buscar.</string>
+
+    <plurals name="find_verses_found">
+        <item quantity="one">%1$s versículo</item>
+        <item quantity="many">%1$s versículos</item>
+        <item quantity="other">%1$s versículos</item>
+    </plurals>
+
+    <plurals name="find_passages_about">
+        <item quantity="one">%1$s pasaje sobre %2$s</item>
+        <item quantity="many">%1$s pasajes sobre %2$s</item>
+        <item quantity="other">%1$s pasajes sobre %2$s</item>
+    </plurals>
+
+    <plurals name="find_verses_with_words">
+        <item quantity="one">%1$s versículo con estas palabras</item>
+        <item quantity="many">%1$s versículos con estas palabras</item>
+        <item quantity="other">%1$s versículos con estas palabras</item>
+    </plurals>
+
+    <plurals name="find_verses_with_words_first_shown">
+        <item quantity="one">%1$s versículo con estas palabras, primeros %2$s</item>
+        <item quantity="many">%1$s versículos con estas palabras, primeros %2$s</item>
+        <item quantity="other">%1$s versículos con estas palabras, primeros %2$s</item>
+    </plurals>
+
+    <plurals name="find_passages_about_then_verses">
+        <item quantity="one">%1$s pasaje sobre %2$s, luego %3$s</item>
+        <item quantity="many">%1$s pasajes sobre %2$s, luego %3$s</item>
+        <item quantity="other">%1$s pasajes sobre %2$s, luego %3$s</item>
+    </plurals>
+
+    <plurals name="find_passages_about_then_problem">
+        <item quantity="one">%1$s pasaje sobre %2$s. %3$s</item>
+        <item quantity="many">%1$s pasajes sobre %2$s. %3$s</item>
+        <item quantity="other">%1$s pasajes sobre %2$s. %3$s</item>
+    </plurals>
+
+    <string name="topic_addiction">Adicción</string>
+    <string name="topic_anger">Ira</string>
+    <string name="topic_anxiety">Ansiedad</string>
+    <string name="topic_comfort">Consuelo</string>
+    <string name="topic_contentment">Contentamiento</string>
+    <string name="topic_courage">Valentía</string>
+    <string name="topic_death">Muerte</string>
+    <string name="topic_depression">Depresión</string>
+    <string name="topic_doubt">Duda</string>
+    <string name="topic_encouragement">Ánimo</string>
+    <string name="topic_faith">Fe</string>
+    <string name="topic_family">Familia</string>
+    <string name="topic_fear">Miedo</string>
+    <string name="topic_forgiveness">Perdón</string>
+    <string name="topic_friendship">Amistad</string>
+    <string name="topic_gratitude">Gratitud</string>
+    <string name="topic_grief">Duelo</string>
+    <string name="topic_guidance">Guía</string>
+    <string name="topic_guilt">Culpa</string>
+    <string name="topic_healing">Sanación</string>
+    <string name="topic_hope">Esperanza</string>
+    <string name="topic_jealousy">Celos</string>
+    <string name="topic_joy">Alegría</string>
+    <string name="topic_loneliness">Soledad</string>
+    <string name="topic_love">Amor</string>
+    <string name="topic_marriage">Matrimonio</string>
+    <string name="topic_money">Dinero</string>
+    <string name="topic_parenting">Crianza</string>
+    <string name="topic_patience">Paciencia</string>
+    <string name="topic_peace">Paz</string>
+    <string name="topic_prayer">Oración</string>
+    <string name="topic_purpose">Propósito</string>
+    <string name="topic_rest">Descanso</string>
+    <string name="topic_shame">Vergüenza</string>
+    <string name="topic_sickness">Enfermedad</string>
+    <string name="topic_strength">Fortaleza</string>
+    <string name="topic_stress">Estrés</string>
+    <string name="topic_suffering">Sufrimiento</string>
+    <string name="topic_temptation">Tentación</string>
+    <string name="topic_trust">Confianza</string>
+    <string name="topic_wisdom">Sabiduría</string>
+    <string name="topic_work">Trabajo</string>
+    <string name="topic_worry">Preocupación</string>
+</resources>

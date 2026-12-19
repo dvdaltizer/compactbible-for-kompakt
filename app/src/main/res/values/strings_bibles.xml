@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The store of translations (bibles_) and bringing in a Bible from a file the reader already has (import_).
+  These stay as they are in every language: the names of the kinds of file (USFM, OSIS, Zefania, MyBible, MySword,
+  e-Sword, theWord, EPUB, Kindle, PDF), eBible.org, CompactBible, King James Version, KJV, BSB, and Download (a folder
+  on the phone).
+-->
+<resources>
+    <!-- What a translation holds. Shown after its short name in lists ("KJV · Whole Bible") and beside "Contains" in
+         its details. Also set inside import_added_message. -->
+    <string name="bibles_contents_whole_with_apocrypha">Whole Bible with Apocrypha</string>
+    <string name="bibles_contents_whole">Whole Bible</string>
+    <string name="bibles_contents_new_testament">New Testament</string>
+    <string name="bibles_contents_old_testament_septuagint">Old Testament (Septuagint)</string>
+    <string name="bibles_contents_old_testament">Old Testament</string>
+    <string name="bibles_contents_new_and_parts_of_old">New Testament and parts of the Old</string>
+    <string name="bibles_contents_parts">Parts of the Bible</string>
+
+    <!-- What is happening to a translation while it is added. One word each: it stands at the right end of the
+         translation's row, where "Get" was. -->
+    <string name="bibles_downloading">Downloading</string>
+    <string name="bibles_preparing">Preparing</string>
+
+    <!-- Why a translation couldn't be added or brought in. Each is a whole sentence shown to the reader. -->
+    <string name="bibles_couldnt_save">Couldn\'t save it.</string>
+    <string name="bibles_couldnt_add">Couldn\'t add it.</string>
+    <string name="bibles_no_books_found">No books found in it.</string>
+    <!-- %1$s is the number eBible.org's server answered with, such as 404. -->
+    <string name="bibles_ebible_answered">eBible.org answered %1$s.</string>
+    <string name="bibles_ebible_too_slow">eBible.org took too long to answer. Try again.</string>
+    <string name="bibles_connection_dropped">The connection dropped. Try again.</string>
+    <!-- Why fetching a translation to keep on the phone stopped, when nothing more is known. -->
+    <string name="bibles_couldnt_fetch">Couldn\'t fetch it.</string>
+
+    <!-- For a Bible the reader brought in from a file: stands where a translation's language is named
+         ("KJV · Your own file"), and as its licence when the file's name isn't known. -->
+    <string name="bibles_own_file">Your own file</string>
+    <!-- Its licence when the file's name is known. %1$s is the file's name, such as kjv.zip. -->
+    <string name="bibles_own_file_named">Your own file (%1$s)</string>
+
+    <!-- The screen where a Bible is brought in from a file: its title. -->
+    <string name="import_your_own_bible">Your own Bible</string>
+    <string name="import_optional_note">Optional. If you have a Bible as a file, CompactBible can read it. It stays on this phone and is sent nowhere.</string>
+    <!-- A button: opens the phone's file chooser. -->
+    <string name="import_choose_file">Choose a file</string>
+    <!-- A heading above the list of Bibles already brought in from files. -->
+    <string name="import_brought_in">Brought in</string>
+    <!-- A heading above import_kinds_note and import_not_ebooks_note. "It" is the app. -->
+    <string name="import_files_it_reads">Files it reads</string>
+    <string name="import_kinds_note">Bible files made for Bible apps: USFM (a zip of books), OSIS, Zefania, MyBible, MySword, e-Sword and theWord.</string>
+    <string name="import_not_ebooks_note">Not ebooks (EPUB, Kindle, PDF). An ebook doesn\'t mark where each verse starts, so highlights, search and plans couldn\'t find their place.</string>
+    <!-- A heading above import_getting_file_note. -->
+    <string name="import_getting_file_heading">Getting a file onto the phone</string>
+    <!-- Download is the name of a folder on the phone: keep it as it is. -->
+    <string name="import_getting_file_note">Join the phone to a computer with its cable and copy the file across, into Download for instance. Then choose it here.</string>
+    <!-- A row's label, with import_yours_to_add_note under it. -->
+    <string name="import_yours_to_add">Yours to add</string>
+    <string name="import_yours_to_add_note">Add only a Bible you have the right to use. CompactBible can\'t check that for you.</string>
+    <!-- Shown in one line under the title while the chosen file is read. -->
+    <string name="import_reading_file">Reading the file…</string>
+
+    <!-- A sheet's title once a Bible is brought in. %1$s is the Bible's short name, such as KJV. -->
+    <string name="import_added_title">%1$s added</string>
+    <!-- Under import_added_title. %1$s is the Bible's name; %2$s is what it holds, one of the bibles_contents_ phrases
+         with its first letter made small by the app ("My Bible: whole Bible. It's in your translations."). -->
+    <string name="import_added_message">%1$s: %2$s. It\'s in your translations.</string>
+    <!-- A button on that sheet: opens the Bible just brought in. -->
+    <string name="import_read_it">Read it</string>
+    <!-- A sheet's title when a file couldn't be brought in. The reason stands under it. -->
+    <string name="import_couldnt_add_title">Couldn\'t add it</string>
+
+    <!-- Reasons a file couldn't be brought in. Each is a whole sentence shown under import_couldnt_add_title. -->
+    <string name="import_no_file_chooser">This phone has no file chooser to open.</string>
+    <string name="import_couldnt_open_file">Couldn\'t open the file.</string>
+    <string name="import_too_big">This file is too big to be a Bible.</string>
+    <string name="import_couldnt_read">Couldn\'t read it.</string>
+    <!-- Said of a database file (MyBible, MySword, e-Sword) the phone couldn't open. -->
+    <string name="import_couldnt_open_this_file">Couldn\'t open this file.</string>
+    <string name="import_theword_locked">This theWord file is locked by its publisher, so only theWord can open it.</string>
+    <!-- Translations is the screen where translations are added: use the same word as its title. -->
+    <string name="import_needs_kjv">This kind of file goes by the King James Version\'s verse numbers. Add the KJV in Translations, then choose the file again.</string>
+    <string name="import_no_books_in_file">No books of the Bible were found in this file.</string>
+    <string name="import_damaged">This file is damaged, or isn\'t the kind its name says: it couldn\'t be read to the end.</string>
+    <string name="import_database_unknown">This database isn\'t a Bible CompactBible knows. It reads MyBible, MySword and e-Sword Bibles.</string>
+    <!-- The kinds of file that can be brought in, as a list: only "and" is translated. It fills %1$s in
+         import_is_ebook, import_cant_read_kind and import_zip_no_bible. -->
+    <string name="import_kinds">USFM, OSIS, Zefania, MyBible, MySword, e-Sword and theWord</string>
+    <!-- %1$s is the list import_kinds. -->
+    <string name="import_is_ebook">This is an ebook. An ebook doesn\'t mark where each verse starts, so it can\'t be read as a Bible here. Bible files made for Bible apps can: %1$s.</string>
+    <!-- %1$s is the list import_kinds. -->
+    <string name="import_cant_read_kind">CompactBible can\'t read this kind of file. It reads %1$s.</string>
+    <!-- %1$s is the list import_kinds. -->
+    <string name="import_zip_no_bible">This zip holds no Bible CompactBible can read. It reads %1$s.</string>
+    <!-- %1$s is how many lines the file has (the number that picks the form), %2$s how many a theWord Bible has. -->
+    <plurals name="import_theword_cut_short">
+        <item quantity="one">This file has %1$s line where a theWord Bible has %2$s: it\'s cut short, or isn\'t one.</item>
+        <item quantity="other">This file has %1$s lines where a theWord Bible has %2$s: it\'s cut short, or isn\'t one.</item>
+    </plurals>
+
+    <!-- What a Bible brought in is called when its file gives it no name. -->
+    <string name="import_default_name">My Bible</string>
+    <!-- Its short name when none can be made from its name. In capitals, 6 letters at most. -->
+    <string name="import_default_short_name">MINE</string>
+
+    <!-- The screen where a Bible brought in from a file is given its name: the screen's title, and the heading above
+         the box for the name. -->
+    <string name="import_name">Name</string>
+    <!-- The hint in the empty box for the name. -->
+    <string name="import_name_hint">Its name</string>
+    <!-- The heading above the box for the short name (such as KJV). -->
+    <string name="import_short_name">Short name</string>
+    <!-- The hint in the empty box for the short name. -->
+    <string name="import_short_name_hint">Up to 6 letters</string>
+    <string name="import_short_name_note">The short name shows beside the chapter\'s title while you read, as BSB or KJV do.</string>
+</resources>

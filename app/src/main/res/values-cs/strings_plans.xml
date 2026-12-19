@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plans_title">Plány čtení</string>
+    <string name="plans_plan">Plán</string>
+    <string name="plans_more">Další plány</string>
+
+    <string name="plans_bible_in_a_year">Bible za rok</string>
+    <string name="plans_bible_in_a_year_about">Od Genesis po Zjevení popořadě, asi 3 kapitoly denně.</string>
+    <string name="plans_old_and_new_together">Starý a Nový zákon spolu</string>
+    <string name="plans_old_and_new_together_about">Každý den kousek ze Starého i Nového zákona, po celý rok.</string>
+    <string name="plans_new_testament_90_days">Nový zákon za 90 dní</string>
+    <string name="plans_new_testament_90_days_about">Od Matouše po Zjevení, asi 3 kapitoly denně.</string>
+    <string name="plans_gospels_30_days">Evangelia za 30 dní</string>
+    <string name="plans_gospels_30_days_about">Matouš, Marek, Lukáš a Jan, 3 kapitoly denně.</string>
+    <string name="plans_psalms_30_days">Žalmy za 30 dní</string>
+    <string name="plans_psalms_30_days_about">Všech 150 žalmů, 5 denně.</string>
+    <string name="plans_proverbs_month">Přísloví za měsíc</string>
+    <string name="plans_proverbs_month_about">Jedna kapitola moudrosti denně.</string>
+    <string name="plans_pauls_letters_30_days">Pavlovy listy za 30 dní</string>
+    <string name="plans_pauls_letters_30_days_about">Od Listu Římanům po List Filemonovi, asi 3 kapitoly denně.</string>
+    <string name="plans_chronological">Chronologicky</string>
+    <string name="plans_chronological_about">V pořadí, v jakém se věci staly. Plán, podle kterého jde The Bible Recap.</string>
+    <string name="plans_bible_in_2_years">Bible za 2 roky</string>
+    <string name="plans_bible_in_2_years_about">Starý a Nový zákon střídavě, 1 nebo 2 kapitoly denně.</string>
+    <string name="plans_bible_in_3_years">Bible za 3 roky</string>
+    <string name="plans_bible_in_3_years_about">Asi kapitola denně, ze Starého i Nového zákona.</string>
+    <string name="plans_mcheyne">Plán M’Cheyna</string>
+    <string name="plans_mcheyne_about">Z roku 1842, asi 4 kapitoly denně. Nový zákon a Žalmy dvakrát, zbytek jednou.</string>
+    <string name="plans_navigators">Plán Navigators</string>
+    <string name="plans_navigators_about">4 krátká čtení denně z celé Bible. 25 dní v měsíci nechává čas na dohnání.</string>
+
+    <plurals name="plans_days">
+        <item quantity="one">%1$s den</item>
+        <item quantity="few">%1$s dny</item>
+        <item quantity="many">%1$s dne</item>
+        <item quantity="other">%1$s dní</item>
+    </plurals>
+    <plurals name="plans_days_read">
+        <item quantity="one">den\npřečten</item>
+        <item quantity="few">dny\npřečteny</item>
+        <item quantity="many">dne\npřečteno</item>
+        <item quantity="other">dní\npřečteno</item>
+    </plurals>
+
+    <string name="plans_own_pace">Čtěte svým tempem. Na řadě je vždy první den, který ještě nemáte přečtený.</string>
+    <string name="plans_start">Začít</string>
+    <string name="plans_stop">Ukončit</string>
+
+    <string name="plans_day">%1$s. den</string>
+    <string name="plans_day_read">Přečteno</string>
+    <string name="plans_finished">Plán dokončen</string>
+    <plurals name="plans_all_days_read">
+        <item quantity="one">Přečten %1$s den.</item>
+        <item quantity="few">Přečteny všechny %1$s dny.</item>
+        <item quantity="many">Přečteno všech %1$s dne.</item>
+        <item quantity="other">Přečteno všech %1$s dní.</item>
+    </plurals>
+
+    <string name="plans_stop_question">Ukončit plán %1$s?</string>
+    <string name="plans_stop_forgotten">Přečtené dny se zapomenou.</string>
+    <string name="plans_stop_plan">Ukončit plán</string>
+
+    <string name="plans_mark_read">Označit jako přečtené</string>
+    <string name="plans_mark_not_read">Označit jako nepřečtené</string>
+
+    <string name="saved_title">Uložené</string>
+    <string name="saved_highlights">Zvýraznění</string>
+    <string name="saved_bookmarks">Záložky</string>
+    <string name="saved_notes">Poznámky</string>
+    <string name="saved_today">Dnes</string>
+    <string name="saved_yesterday">Včera</string>
+
+    <string name="saved_no_highlights">Zatím žádná zvýraznění</string>
+    <string name="saved_no_bookmarks">Zatím žádné záložky</string>
+    <string name="saved_no_notes">Zatím žádné poznámky</string>
+    <string name="saved_no_highlights_how">Při čtení podržte verš\na zvolte Zvýraznit.</string>
+    <string name="saved_no_bookmarks_how">Při čtení podržte verš\na zvolte Záložka.</string>
+    <string name="saved_no_notes_how">Při čtení podržte verš\na zvolte Poznámka.</string>
+
+    <string name="saved_delete">Smazat</string>
+    <string name="saved_delete_question">Smazat %1$s?</string>
+    <string name="saved_delete_note_question">Smazat tuto poznámku?</string>
+    <string name="saved_bookmark_removed">Záložka odebrána</string>
+    <string name="saved_remove_bookmark">Odebrat záložku</string>
+
+    <string name="saved_note">Poznámka</string>
+    <string name="saved_your_note">Vaše poznámka</string>
+    <string name="saved_note_deleted">Tato poznámka byla smazána.</string>
+</resources>

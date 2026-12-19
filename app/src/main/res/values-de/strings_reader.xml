@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reader_bible">Bibel</string>
+    <string name="reader_getting_ready">Die Bibel wird vorbereitet</string>
+    <string name="reader_getting_ready_once">Das dauert einen Moment, aber nur dieses eine Mal.</string>
+
+    <string name="reader_getting_chapter">%1$s %2$s wird geladen…</string>
+    <string name="reader_couldnt_get_it">Das hat nicht geklappt</string>
+    <string name="reader_that_not_in_translation">Das gibt es in dieser Übersetzung nicht.</string>
+    <string name="reader_couldnt_get_it_sentence">Das Laden hat nicht geklappt.</string>
+
+    <string name="reader_not_in_translation">Nicht enthalten</string>
+    <string name="reader_chapter_not_in">%1$s %2$s ist in %3$s nicht enthalten.</string>
+    <string name="reader_chapter_not_in_it">%1$s %2$s ist darin nicht enthalten.</string>
+
+    <string name="reader_choose_book_chapter">Buch und Kapitel wählen</string>
+    <string name="reader_listen">Anhören</string>
+    <string name="reader_stop_listening">Anhören beenden</string>
+    <string name="reader_text_size_font">Textgröße und Schrift</string>
+
+    <plurals name="reader_verses_chosen">
+        <item quantity="one">%1$s Vers</item>
+        <item quantity="other">%1$s Verse</item>
+    </plurals>
+
+    <string name="reader_remove_highlight">Löschen</string>
+    <string name="reader_highlight">Markieren</string>
+    <string name="reader_bookmark">Merken</string>
+    <string name="reader_unmark">Entfernen</string>
+    <string name="reader_note">Notiz</string>
+    <string name="reader_copy">Kopieren</string>
+    <string name="reader_share">Teilen</string>
+    <string name="reader_share_title">Teilen</string>
+
+    <string name="reader_bookmark_removed">Lesezeichen entfernt</string>
+    <string name="reader_copied">%1$s kopiert</string>
+    <string name="reader_no_audio_for_book">Kein Audio für dieses Buch</string>
+    <string name="reader_no_recording_hearing_bsb">Für %1$s gibt es keine Aufnahme, deshalb hören Sie die BSB.</string>
+    <string name="reader_link_not_added">%1$s ist nicht hinzugefügt, deshalb lesen Sie %2$s.</string>
+    <string name="reader_link_no_book">%1$s enthält %2$s nicht, deshalb lesen Sie %3$s.</string>
+
+    <string name="reader_page_of">Seite %1$s von %2$s</string>
+    <string name="reader_to_chapter_before">‹ %1$s %2$s</string>
+    <string name="reader_to_chapter_after">%1$s %2$s ›</string>
+    <string name="reader_chapter_after">Nächstes Kapitel</string>
+    <string name="reader_chapter_before">Vorheriges Kapitel</string>
+
+    <string name="reader_play">Abspielen</string>
+    <string name="reader_pause">Pausieren</string>
+    <string name="reader_loading_reading">Aufnahme wird geladen…</string>
+    <string name="reader_reading_verse">Liest Vers %1$s</string>
+    <string name="reader_reading_chapter_verse">Liest %1$s %2$s,%3$s</string>
+    <string name="reader_reading_chapter">Liest %1$s %2$s</string>
+    <string name="reader_follow">Folgen</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tab_home">Start</string>
+    <string name="ui_tab_bible">Bibel</string>
+    <string name="ui_tab_plans">Pläne</string>
+    <string name="ui_tab_saved">Gemerkt</string>
+
+    <string name="ui_stop_choosing">Auswahl beenden</string>
+
+    <string name="ui_switch_on">An</string>
+    <string name="ui_switch_off">Aus</string>
+
+    <string name="ui_undo">Rückgängig</string>
+
+    <string name="ui_pen_drawing_for_today">Eine Federzeichnung für heute</string>
+
+    <string name="ui_credits_made_with_love">Mit Liebe gemacht für das Mudita Kompakt</string>
+    <string name="ui_credits_by_david_altizer">von David Altizer</string>
+    <string name="ui_credits_verse">„Suchet, so werdet ihr finden,\nklopfet an,\nso wird euch aufgetan.“</string>
+    <string name="ui_credits_verse_reference">Lukas 11,9</string>
+
+    <string name="home_good_morning">Guten Morgen</string>
+    <string name="home_good_afternoon">Guten Tag</string>
+    <string name="home_good_evening">Guten Abend</string>
+
+    <string name="home_getting_bible_ready">Die Bibel wird vorbereitet…</string>
+
+    <string name="home_share">Teilen</string>
+
+    <string name="home_listening">Liest vor</string>
+    <string name="home_paused">Pausiert</string>
+    <string name="home_morning_reading">Morgenandacht</string>
+    <string name="home_evening_reading">Abendandacht</string>
+    <string name="home_start_a_plan">Plan starten</string>
+
+    <string name="home_morning">Morgens</string>
+    <string name="home_evening">Abends</string>
+    <string name="home_no_reading_today">Für heute gibt es keine Andacht.</string>
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <string name="home_daily_light_source">Verse ausgewählt in Daily Light on the Daily Path (1875)</string>
+    <string name="home_spurgeon_in_english">Spurgeon auf Englisch</string>
+    <string name="home_read_in_your_language">Um diese Verse in Ihrer Sprache zu lesen:</string>
+</resources>

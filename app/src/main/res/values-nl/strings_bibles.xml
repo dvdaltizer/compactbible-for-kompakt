@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bibles_contents_whole_with_apocrypha">Hele Bijbel met apocriefen</string>
+    <string name="bibles_contents_whole">Hele Bijbel</string>
+    <string name="bibles_contents_new_testament">Nieuwe Testament</string>
+    <string name="bibles_contents_old_testament_septuagint">Oude Testament (Septuaginta)</string>
+    <string name="bibles_contents_old_testament">Oude Testament</string>
+    <string name="bibles_contents_new_and_parts_of_old">Nieuwe Testament en delen van het Oude</string>
+    <string name="bibles_contents_parts">Delen van de Bijbel</string>
+
+    <string name="bibles_downloading">Downloaden</string>
+    <string name="bibles_preparing">Klaarzetten</string>
+
+    <string name="bibles_couldnt_save">Opslaan is niet gelukt.</string>
+    <string name="bibles_couldnt_add">Toevoegen is niet gelukt.</string>
+    <string name="bibles_no_books_found">Er zijn geen boeken in gevonden.</string>
+    <string name="bibles_ebible_answered">eBible.org antwoordde met %1$s.</string>
+    <string name="bibles_ebible_too_slow">eBible.org reageerde te traag. Probeer het opnieuw.</string>
+    <string name="bibles_connection_dropped">De verbinding viel weg. Probeer het opnieuw.</string>
+    <string name="bibles_couldnt_fetch">Ophalen is niet gelukt.</string>
+
+    <string name="bibles_own_file">Je eigen bestand</string>
+    <string name="bibles_own_file_named">Je eigen bestand (%1$s)</string>
+
+    <string name="import_your_own_bible">Je eigen Bijbel</string>
+    <string name="import_optional_note">Optioneel. Heb je een Bijbel als bestand, dan kan CompactBible die lezen. Het bestand blijft op deze telefoon en wordt nergens naartoe gestuurd.</string>
+    <string name="import_choose_file">Bestand kiezen</string>
+    <string name="import_brought_in">Toegevoegd</string>
+    <string name="import_files_it_reads">Bestanden die de app leest</string>
+    <string name="import_kinds_note">Bijbelbestanden die voor Bijbel-apps zijn gemaakt: USFM (een zip met boeken), OSIS, Zefania, MyBible, MySword, e-Sword en theWord.</string>
+    <string name="import_not_ebooks_note">Geen e-books (EPUB, Kindle, PDF). In een e-book staat niet waar elk vers begint. Markeringen, zoeken en leesplannen kunnen dan hun plek niet vinden.</string>
+    <string name="import_getting_file_heading">Een bestand op de telefoon zetten</string>
+    <string name="import_getting_file_note">Sluit de telefoon met de kabel aan op een computer en kopieer het bestand ernaartoe, bijvoorbeeld naar Download. Kies het daarna hier.</string>
+    <string name="import_yours_to_add">Wat je mag toevoegen</string>
+    <string name="import_yours_to_add_note">Voeg alleen een Bijbel toe die je mag gebruiken. CompactBible kan dat niet voor je controleren.</string>
+    <string name="import_reading_file">Het bestand wordt gelezen…</string>
+
+    <string name="import_added_title">%1$s toegevoegd</string>
+    <string name="import_added_message">%1$s: %2$s. Hij staat bij je vertalingen.</string>
+    <string name="import_read_it">Lezen</string>
+    <string name="import_couldnt_add_title">Toevoegen is niet gelukt</string>
+
+    <string name="import_no_file_chooser">Deze telefoon heeft geen bestandskiezer.</string>
+    <string name="import_couldnt_open_file">Het bestand kon niet worden geopend.</string>
+    <string name="import_too_big">Dit bestand is te groot om een Bijbel te zijn.</string>
+    <string name="import_couldnt_read">Lezen is niet gelukt.</string>
+    <string name="import_couldnt_open_this_file">Dit bestand kon niet worden geopend.</string>
+    <string name="import_theword_locked">Dit theWord-bestand is door de uitgever vergrendeld. Alleen theWord kan het openen.</string>
+    <string name="import_needs_kjv">Dit soort bestand volgt de versnummers van de King James Version. Voeg de KJV toe bij Vertalingen en kies het bestand daarna opnieuw.</string>
+    <string name="import_no_books_in_file">In dit bestand zijn geen Bijbelboeken gevonden.</string>
+    <string name="import_damaged">Dit bestand is beschadigd of is niet het soort bestand dat de naam aangeeft. Het kon niet tot het einde worden gelezen.</string>
+    <string name="import_database_unknown">Deze database is geen Bijbel die CompactBible kent. De app leest Bijbels van MyBible, MySword en e-Sword.</string>
+    <string name="import_kinds">USFM, OSIS, Zefania, MyBible, MySword, e-Sword en theWord</string>
+    <string name="import_is_ebook">Dit is een e-book. In een e-book staat niet waar elk vers begint, dus het kan hier niet als Bijbel worden gelezen. Bijbelbestanden voor Bijbel-apps kunnen dat wel: %1$s.</string>
+    <string name="import_cant_read_kind">CompactBible kan dit soort bestand niet lezen. De app leest %1$s.</string>
+    <string name="import_zip_no_bible">In deze zip zit geen Bijbel die CompactBible kan lezen. De app leest %1$s.</string>
+    <plurals name="import_theword_cut_short">
+        <item quantity="one">Dit bestand heeft %1$s regel, terwijl een theWord-Bijbel er %2$s heeft. Het is afgebroken of het is er geen.</item>
+        <item quantity="other">Dit bestand heeft %1$s regels, terwijl een theWord-Bijbel er %2$s heeft. Het is afgebroken of het is er geen.</item>
+    </plurals>
+
+    <string name="import_default_name">Mijn Bijbel</string>
+    <string name="import_default_short_name">MIJN</string>
+
+    <string name="import_name">Naam</string>
+    <string name="import_name_hint">De naam</string>
+    <string name="import_short_name">Korte naam</string>
+    <string name="import_short_name_hint">Maximaal 6 letters</string>
+    <string name="import_short_name_note">De korte naam staat tijdens het lezen naast de titel van het hoofdstuk, net als BSB of KJV.</string>
+</resources>

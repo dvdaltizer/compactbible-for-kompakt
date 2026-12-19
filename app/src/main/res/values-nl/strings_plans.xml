@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plans_title">Leesplannen</string>
+    <string name="plans_plan">Plan</string>
+    <string name="plans_more">Meer plannen</string>
+
+    <string name="plans_bible_in_a_year">Bijbel in een jaar</string>
+    <string name="plans_bible_in_a_year_about">Genesis tot Openbaring op volgorde, ongeveer 3 hoofdstukken per dag.</string>
+    <string name="plans_old_and_new_together">OT en NT samen</string>
+    <string name="plans_old_and_new_together_about">Een jaar lang elke dag een stukje uit beide Testamenten.</string>
+    <string name="plans_new_testament_90_days">NT in 90 dagen</string>
+    <string name="plans_new_testament_90_days_about">Mattheüs tot Openbaring, ongeveer 3 hoofdstukken per dag.</string>
+    <string name="plans_gospels_30_days">Evangeliën in 30 dagen</string>
+    <string name="plans_gospels_30_days_about">Mattheüs, Markus, Lukas en Johannes, 3 hoofdstukken per dag.</string>
+    <string name="plans_psalms_30_days">Psalmen in 30 dagen</string>
+    <string name="plans_psalms_30_days_about">Alle 150 psalmen, 5 per dag.</string>
+    <string name="plans_proverbs_month">Spreuken in een maand</string>
+    <string name="plans_proverbs_month_about">Elke dag één hoofdstuk wijsheid.</string>
+    <string name="plans_pauls_letters_30_days">Paulus’ brieven in 30 dagen</string>
+    <string name="plans_pauls_letters_30_days_about">Romeinen tot Filemon, ongeveer 3 hoofdstukken per dag.</string>
+    <string name="plans_chronological">Chronologisch</string>
+    <string name="plans_chronological_about">In de volgorde waarin alles gebeurde. Het plan dat The Bible Recap volgt.</string>
+    <string name="plans_bible_in_2_years">Bijbel in 2 jaar</string>
+    <string name="plans_bible_in_2_years_about">Beide Testamenten om en om, 1 of 2 hoofdstukken per dag.</string>
+    <string name="plans_bible_in_3_years">Bijbel in 3 jaar</string>
+    <string name="plans_bible_in_3_years_about">Ongeveer een hoofdstuk per dag, uit beide Testamenten.</string>
+    <string name="plans_mcheyne">Plan van M’Cheyne</string>
+    <string name="plans_mcheyne_about">Uit 1842, ongeveer 4 hoofdstukken per dag. Het Nieuwe Testament en de Psalmen twee keer, de rest één keer.</string>
+    <string name="plans_navigators">Navigators-plan</string>
+    <string name="plans_navigators_about">4 korte lezingen per dag uit de hele Bijbel. Met 25 dagen per maand blijft er tijd over om in te halen.</string>
+
+    <plurals name="plans_days">
+        <item quantity="one">%1$s dag</item>
+        <item quantity="other">%1$s dagen</item>
+    </plurals>
+    <plurals name="plans_days_read">
+        <item quantity="one">dag\ngelezen</item>
+        <item quantity="other">dagen\ngelezen</item>
+    </plurals>
+
+    <string name="plans_own_pace">Lees in je eigen tempo. De volgende dag is altijd de eerste die je nog niet hebt gelezen.</string>
+    <string name="plans_start">Beginnen</string>
+    <string name="plans_stop">Stoppen</string>
+
+    <string name="plans_day">Dag %1$s</string>
+    <string name="plans_day_read">Gelezen</string>
+    <string name="plans_finished">Plan afgerond</string>
+    <plurals name="plans_all_days_read">
+        <item quantity="one">Alle %1$s dagen gelezen.</item>
+        <item quantity="other">Alle %1$s dagen gelezen.</item>
+    </plurals>
+
+    <string name="plans_stop_question">Stoppen met %1$s?</string>
+    <string name="plans_stop_forgotten">Wat je hebt gelezen, wordt vergeten.</string>
+    <string name="plans_stop_plan">Plan stoppen</string>
+
+    <string name="plans_mark_read">Markeren als gelezen</string>
+    <string name="plans_mark_not_read">Markeren als ongelezen</string>
+
+    <string name="saved_title">Bewaard</string>
+    <string name="saved_highlights">Markeringen</string>
+    <string name="saved_bookmarks">Bladwijzers</string>
+    <string name="saved_notes">Notities</string>
+    <string name="saved_today">Vandaag</string>
+    <string name="saved_yesterday">Gisteren</string>
+
+    <string name="saved_no_highlights">Nog geen markeringen</string>
+    <string name="saved_no_bookmarks">Nog geen bladwijzers</string>
+    <string name="saved_no_notes">Nog geen notities</string>
+    <string name="saved_no_highlights_how">Houd bij het lezen een vers ingedrukt\nen tik dan op Markeren.</string>
+    <string name="saved_no_bookmarks_how">Houd bij het lezen een vers ingedrukt\nen tik dan op Bladwijzer.</string>
+    <string name="saved_no_notes_how">Houd bij het lezen een vers ingedrukt\nen tik dan op Notitie.</string>
+
+    <string name="saved_delete">Wissen</string>
+    <string name="saved_delete_question">%1$s wissen?</string>
+    <string name="saved_delete_note_question">Deze notitie wissen?</string>
+    <string name="saved_bookmark_removed">Bladwijzer verwijderd</string>
+    <string name="saved_remove_bookmark">Bladwijzer verwijderen</string>
+
+    <string name="saved_note">Notitie</string>
+    <string name="saved_your_note">Je notitie</string>
+    <string name="saved_note_deleted">Deze notitie is gewist.</string>
+</resources>

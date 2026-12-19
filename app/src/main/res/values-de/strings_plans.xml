@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plans_title">Lesepläne</string>
+    <string name="plans_plan">Leseplan</string>
+    <string name="plans_more">Weitere Pläne</string>
+
+    <string name="plans_bible_in_a_year">Bibel in einem Jahr</string>
+    <string name="plans_bible_in_a_year_about">Genesis bis Offenbarung der Reihe nach, etwa 3 Kapitel am Tag.</string>
+    <string name="plans_old_and_new_together">Altes und Neues zusammen</string>
+    <string name="plans_old_and_new_together_about">Ein Jahr lang jeden Tag etwas aus beiden Testamenten.</string>
+    <string name="plans_new_testament_90_days">Neues Testament in 90 Tagen</string>
+    <string name="plans_new_testament_90_days_about">Matthäus bis Offenbarung, etwa 3 Kapitel am Tag.</string>
+    <string name="plans_gospels_30_days">Evangelien in 30 Tagen</string>
+    <string name="plans_gospels_30_days_about">Matthäus, Markus, Lukas und Johannes, 3 Kapitel am Tag.</string>
+    <string name="plans_psalms_30_days">Psalmen in 30 Tagen</string>
+    <string name="plans_psalms_30_days_about">Alle 150 Psalmen, 5 am Tag.</string>
+    <string name="plans_proverbs_month">Sprüche in einem Monat</string>
+    <string name="plans_proverbs_month_about">Jeden Tag ein Kapitel Weisheit.</string>
+    <string name="plans_pauls_letters_30_days">Paulusbriefe in 30 Tagen</string>
+    <string name="plans_pauls_letters_30_days_about">Römer bis Philemon, etwa 3 Kapitel am Tag.</string>
+    <string name="plans_chronological">Chronologisch</string>
+    <string name="plans_chronological_about">In der Reihenfolge der Ereignisse. Der Plan, dem The Bible Recap folgt.</string>
+    <string name="plans_bible_in_2_years">Bibel in 2 Jahren</string>
+    <string name="plans_bible_in_2_years_about">Beide Testamente im Wechsel, 1 oder 2 Kapitel am Tag.</string>
+    <string name="plans_bible_in_3_years">Bibel in 3 Jahren</string>
+    <string name="plans_bible_in_3_years_about">Etwa ein Kapitel am Tag, aus beiden Testamenten.</string>
+    <string name="plans_mcheyne">M’Cheynes Plan</string>
+    <string name="plans_mcheyne_about">Von 1842, etwa 4 Kapitel am Tag. Das Neue Testament und die Psalmen zweimal, alles andere einmal.</string>
+    <string name="plans_navigators">Navigators-Plan</string>
+    <string name="plans_navigators_about">4 kurze Lesungen am Tag aus der ganzen Bibel. Bei 25 Tagen im Monat bleibt Zeit zum Nachholen.</string>
+
+    <plurals name="plans_days">
+        <item quantity="one">%1$s Tag</item>
+        <item quantity="other">%1$s Tage</item>
+    </plurals>
+    <plurals name="plans_days_read">
+        <item quantity="one">Tag\ngelesen</item>
+        <item quantity="other">Tage\ngelesen</item>
+    </plurals>
+
+    <string name="plans_own_pace">Lesen Sie in Ihrem eigenen Tempo. Als Nächstes kommt immer der erste Tag, den Sie noch nicht gelesen haben.</string>
+    <string name="plans_start">Starten</string>
+    <string name="plans_stop">Stopp</string>
+
+    <string name="plans_day">Tag %1$s</string>
+    <string name="plans_day_read">Gelesen</string>
+    <string name="plans_finished">Plan abgeschlossen</string>
+    <plurals name="plans_all_days_read">
+        <item quantity="one">%1$s Tag gelesen.</item>
+        <item quantity="other">Alle %1$s Tage gelesen.</item>
+    </plurals>
+
+    <string name="plans_stop_question">„%1$s“ beenden?</string>
+    <string name="plans_stop_forgotten">Was Sie bisher gelesen haben, wird vergessen.</string>
+    <string name="plans_stop_plan">Plan beenden</string>
+
+    <string name="plans_mark_read">Als gelesen markieren</string>
+    <string name="plans_mark_not_read">Als ungelesen markieren</string>
+
+    <string name="saved_title">Gemerkt</string>
+    <string name="saved_highlights">Markierungen</string>
+    <string name="saved_bookmarks">Lesezeichen</string>
+    <string name="saved_notes">Notizen</string>
+    <string name="saved_today">Heute</string>
+    <string name="saved_yesterday">Gestern</string>
+
+    <string name="saved_no_highlights">Noch keine Markierungen</string>
+    <string name="saved_no_bookmarks">Noch keine Lesezeichen</string>
+    <string name="saved_no_notes">Noch keine Notizen</string>
+    <string name="saved_no_highlights_how">Halten Sie im Text einen Vers\ngedrückt, dann Markieren.</string>
+    <string name="saved_no_bookmarks_how">Halten Sie im Text einen Vers\ngedrückt, dann Merken.</string>
+    <string name="saved_no_notes_how">Halten Sie im Text einen Vers\ngedrückt, dann Notiz.</string>
+
+    <string name="saved_delete">Löschen</string>
+    <string name="saved_delete_question">%1$s löschen?</string>
+    <string name="saved_delete_note_question">Diese Notiz löschen?</string>
+    <string name="saved_bookmark_removed">Lesezeichen entfernt</string>
+    <string name="saved_remove_bookmark">Lesezeichen entfernen</string>
+
+    <string name="saved_note">Notiz</string>
+    <string name="saved_your_note">Ihre Notiz</string>
+    <string name="saved_note_deleted">Diese Notiz wurde gelöscht.</string>
+</resources>

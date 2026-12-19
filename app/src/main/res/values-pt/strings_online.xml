@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="online_code_confirmed">Código confirmado</string>
+    <string name="online_cannot_check_code">Não foi possível verificar o código.</string>
+    <string name="online_getting_a_code">Como obter um código</string>
+    <string name="online_copyright">Copyright</string>
+
+    <string name="online_esv_checking">A verificar o código com a Crossway…</string>
+    <string name="online_esv_code_hint">O teu código da ESV</string>
+    <string name="online_esv_intro">Opcional. A ESV pode ser lida online de graça, com o teu próprio código gratuito da Crossway.</string>
+    <string name="online_esv_step_1">1. Num computador, vai a api.esv.org/account/create-application. Abre-se a página Sign In. Escolhe Create an account, cria uma conta gratuita e depois abre outra vez esse endereço.</string>
+    <string name="online_esv_step_2">2. O formulário é para a tua própria leitura. Dá-lhe o nome CompactBible, escolhe Personal study e descreve-o como a tua leitura pessoal da Bíblia no teu Kompakt.</string>
+    <string name="online_esv_step_3">3. Responde Yes à pergunta sobre as diretrizes (guidelines) e No à pergunta sobre inteligência artificial (AI). O CompactBible não a usa.</string>
+    <string name="online_esv_step_4">4. Escreve na caixa em cima o código que te dão (chamam-lhe API key) e depois toca em Guardar.</string>
+    <string name="online_esv_kept_title">Guardado no telemóvel</string>
+    <string name="online_esv_kept_text">No máximo 500 versículos de cada vez, como a Crossway pede: os últimos capítulos que leste, durante duas semanas. O código fica neste telemóvel.</string>
+    <string name="online_esv_remove">Remover a ESV</string>
+    <string name="online_esv_add">Adicionar a ESV</string>
+    <string name="online_esv_added_text">A ESV foi adicionada às tuas traduções.</string>
+    <string name="online_esv_read">Ler a ESV</string>
+    <string name="online_esv_remove_question">Remover a ESV?</string>
+
+    <string name="online_more_bibles">Mais Bíblias</string>
+    <string name="online_api_checking">A verificar o código com a API.Bible…</string>
+    <string name="online_api_code_hint">O teu código da API.Bible</string>
+    <string name="online_api_intro">Opcional. Bíblias como a CSB, a NIV, a NKJV e a NLT podem ser lidas online de graça, com o teu próprio código gratuito da API.Bible.</string>
+    <string name="online_api_form_note">O formulário da API.Bible foi escrito para quem faz aplicações. Estas respostas são para um só leitor: tu.</string>
+    <string name="online_api_step_1">1. Num computador, vai a api.bible/sign-up. Em Starter Plan, $0, clica em Get Started Now.</string>
+    <string name="online_api_step_2">2. App Name: CompactBible. Ads or revenue: No. End Users: 0-1K.</string>
+    <string name="online_api_step_3">3. Escolhe o teu país. Clica em + ao lado de até três Bíblias, como a CSB, a NIV ou a NLT, e depois em Continue.</string>
+    <string name="online_api_step_4">4. Create Your Account: o teu nome, Individual, o teu email e uma palavra-passe. Clica em Create Account.</string>
+    <string name="online_api_step_5">5. Completa as páginas seguintes. Se alguma pedir um endereço web, uma DBL key ou um logo, deixa em branco.</string>
+    <string name="online_api_step_6">6. Entra na tua conta em api.bible. A tua API key está no canto superior direito do teu painel (dashboard). Escreve-a na caixa em cima e depois toca em Guardar.</string>
+    <string name="online_api_free_plan_title">O plano gratuito</string>
+    <string name="online_api_free_plan_text">Três Bíblias e 5000 pedidos por mês. Abrir um capítulo ou fazer uma pesquisa conta como um pedido.</string>
+    <string name="online_api_offline_title">Offline</string>
+    <string name="online_api_offline_text">Depois de adicionada, uma Bíblia pode ser guardada no telemóvel para ler sem internet. Abre-a aqui, ou mantém o dedo sobre ela em Traduções.</string>
+    <string name="online_api_privacy_title">Privacidade</string>
+    <string name="online_api_privacy_text">Nada é comunicado sobre o que lês. O código fica neste telemóvel.</string>
+    <string name="online_your_bibles">As tuas Bíblias</string>
+    <string name="online_others_on_account">Outras na tua conta</string>
+    <string name="online_adding">A adicionar…</string>
+    <string name="online_api_none_english">Esta conta ainda não tem Bíblias em inglês. Escolhe algumas em api.bible.</string>
+    <string name="online_adding_named">A adicionar %1$s…</string>
+    <string name="online_adding_numbered">A adicionar %1$s (%2$s de %3$s)…</string>
+    <string name="online_cannot_add">Não foi possível adicionar %1$s. %2$s</string>
+    <plurals name="online_names_added">
+        <item quantity="one">%1$s adicionada</item>
+        <item quantity="many">%1$s adicionadas</item>
+        <item quantity="other">%1$s adicionadas</item>
+    </plurals>
+    <string name="online_api_no_bibles_yet">A tua conta ainda não tem Bíblias. Escolhe até três em api.bible e depois toca outra vez em Guardar.</string>
+    <string name="online_api_all_added">As tuas Bíblias já estão adicionadas.</string>
+    <plurals name="online_names_already_added">
+        <item quantity="one">%1$s já está adicionada.</item>
+        <item quantity="many">%1$s já estão adicionadas.</item>
+        <item quantity="other">%1$s já estão adicionadas.</item>
+    </plurals>
+    <plurals name="online_api_offer">
+        <item quantity="one">A tua conta tem a %1$s. Queres adicioná-la às tuas traduções?</item>
+        <item quantity="many">A tua conta tem %1$s. Queres adicioná-las às tuas traduções?</item>
+        <item quantity="other">A tua conta tem %1$s. Queres adicioná-las às tuas traduções?</item>
+    </plurals>
+    <string name="online_api_add_one">Adicionar a %1$s</string>
+    <plurals name="online_api_add_all">
+        <item quantity="one">Adicionar %1$s</item>
+        <item quantity="many">Adicionar as %1$s</item>
+        <item quantity="other">Adicionar as %1$s</item>
+    </plurals>
+    <string name="online_choose_myself">Eu escolho</string>
+    <string name="online_one_added_title">%1$s adicionada</string>
+    <plurals name="online_bibles_added_title">
+        <item quantity="one">%1$s Bíblia adicionada</item>
+        <item quantity="many">%1$s Bíblias adicionadas</item>
+        <item quantity="other">%1$s Bíblias adicionadas</item>
+    </plurals>
+    <plurals name="online_names_now_in_translations">
+        <item quantity="one">%1$s está agora nas tuas traduções.</item>
+        <item quantity="many">%1$s estão agora nas tuas traduções.</item>
+        <item quantity="other">%1$s estão agora nas tuas traduções.</item>
+    </plurals>
+    <string name="online_read_named">Ler a %1$s</string>
+
+    <string name="online_list_two">%1$s e %2$s</string>
+    <string name="online_list_last">%1$s e %2$s</string>
+
+    <string name="online_kept_new_testament">Novo Testamento</string>
+    <string name="online_kept_whole_bible">Toda a Bíblia</string>
+
+    <string name="online_publisher_api_bible">API.Bible, da American Bible Society</string>
+
+    <string name="online_esv_needs_code">A ESV precisa do teu código gratuito. Adiciona-o em Definições, Tradução.</string>
+    <string name="online_api_needs_code">Esta Bíblia precisa do teu código gratuito da API.Bible. Adiciona-o em Definições, Tradução.</string>
+    <string name="online_esv_code_refused">A Crossway não aceitou o código da ESV. Verifica-o em Definições, Tradução.</string>
+    <string name="online_api_code_refused">A API.Bible não aceitou o código. Verifica-o em Definições, Tradução.</string>
+    <string name="online_api_said_no">A API.Bible disse que não. Verifica o teu código em Definições, Tradução, e se esta Bíblia ainda está na tua conta da API.Bible.</string>
+    <string name="online_not_in_translation">Isso não está nesta tradução.</string>
+    <string name="online_not_in_esv">Isso não está na ESV.</string>
+    <string name="online_not_in_named">Isso não está na %1$s.</string>
+    <string name="online_limit_reached">Por agora, o serviço não permite mais pedidos. Tenta mais tarde.</string>
+    <string name="online_no_book_list">Não foi possível ler a lista de livros dessa Bíblia.</string>
+    <string name="online_no_answer">%1$s não respondeu. Tenta de novo.</string>
+    <string name="online_cannot_reach">Não foi possível contactar %1$s. Verifica a ligação.</string>
+    <string name="online_no_recording">%1$s não enviou a gravação.</string>
+    <string name="online_service_trouble">%1$s está com problemas. Tenta mais tarde.</string>
+    <string name="online_service_answered">%1$s respondeu %2$s.</string>
+</resources>

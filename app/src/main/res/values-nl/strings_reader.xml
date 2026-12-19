@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reader_bible">Bijbel</string>
+    <string name="reader_getting_ready">De Bijbel wordt klaargezet</string>
+    <string name="reader_getting_ready_once">Dit duurt even en hoeft maar één keer.</string>
+
+    <string name="reader_getting_chapter">%1$s %2$s ophalen…</string>
+    <string name="reader_couldnt_get_it">Ophalen is niet gelukt</string>
+    <string name="reader_that_not_in_translation">Dat staat niet in deze vertaling.</string>
+    <string name="reader_couldnt_get_it_sentence">Ophalen is niet gelukt.</string>
+
+    <string name="reader_not_in_translation">Niet in deze vertaling</string>
+    <string name="reader_chapter_not_in">%1$s %2$s staat niet in %3$s.</string>
+    <string name="reader_chapter_not_in_it">%1$s %2$s staat er niet in.</string>
+
+    <string name="reader_choose_book_chapter">Boek en hoofdstuk kiezen</string>
+    <string name="reader_listen">Luisteren</string>
+    <string name="reader_stop_listening">Stoppen met luisteren</string>
+    <string name="reader_text_size_font">Tekstgrootte en lettertype</string>
+
+    <plurals name="reader_verses_chosen">
+        <item quantity="one">%1$s vers</item>
+        <item quantity="other">%1$s verzen</item>
+    </plurals>
+
+    <string name="reader_remove_highlight">Wissen</string>
+    <string name="reader_highlight">Markeren</string>
+    <string name="reader_bookmark">Bladwijzer</string>
+    <string name="reader_unmark">Weghalen</string>
+    <string name="reader_note">Notitie</string>
+    <string name="reader_copy">Kopiëren</string>
+    <string name="reader_share">Delen</string>
+    <string name="reader_share_title">Delen</string>
+
+    <string name="reader_bookmark_removed">Bladwijzer verwijderd</string>
+    <string name="reader_copied">%1$s gekopieerd</string>
+    <string name="reader_no_audio_for_book">Geen audio voor dit boek</string>
+    <string name="reader_no_recording_hearing_bsb">De %1$s heeft geen opname. Je hoort de BSB (in het Engels).</string>
+    <string name="reader_link_not_added">De %1$s is niet toegevoegd. Je leest de %2$s.</string>
+    <string name="reader_link_no_book">De %1$s heeft geen %2$s. Je leest de %3$s.</string>
+
+    <string name="reader_page_of">Pagina %1$s van %2$s</string>
+    <string name="reader_to_chapter_before">‹ %1$s %2$s</string>
+    <string name="reader_to_chapter_after">%1$s %2$s ›</string>
+    <string name="reader_chapter_after">Volgend hoofdstuk</string>
+    <string name="reader_chapter_before">Vorig hoofdstuk</string>
+
+    <string name="reader_play">Afspelen</string>
+    <string name="reader_pause">Pauzeren</string>
+    <string name="reader_loading_reading">Opname laden…</string>
+    <string name="reader_reading_verse">Leest vers %1$s</string>
+    <string name="reader_reading_chapter_verse">Leest %1$s %2$s:%3$s</string>
+    <string name="reader_reading_chapter">Leest %1$s %2$s</string>
+    <string name="reader_follow">Volgen</string>
+</resources>

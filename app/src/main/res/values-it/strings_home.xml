@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tab_home">Home</string>
+    <string name="ui_tab_bible">Bibbia</string>
+    <string name="ui_tab_plans">Piani</string>
+    <string name="ui_tab_saved">Salvati</string>
+
+    <string name="ui_stop_choosing">Termina la selezione</string>
+
+    <string name="ui_switch_on">Attivato</string>
+    <string name="ui_switch_off">Disattivato</string>
+
+    <string name="ui_undo">Annulla</string>
+
+    <string name="ui_pen_drawing_for_today">Un disegno a penna per oggi</string>
+
+    <string name="ui_credits_made_with_love">Fatto con amore per il Mudita Kompakt</string>
+    <string name="ui_credits_by_david_altizer">da David Altizer</string>
+    <string name="ui_credits_verse">«Cercate e troverete;\npicchiate,\ne vi sarà aperto.»</string>
+    <string name="ui_credits_verse_reference">Luca 11:9</string>
+
+    <string name="home_good_morning">Buongiorno</string>
+    <string name="home_good_afternoon">Buon pomeriggio</string>
+    <string name="home_good_evening">Buonasera</string>
+
+    <string name="home_getting_bible_ready">Preparazione della Bibbia…</string>
+
+    <string name="home_share">Condividi</string>
+
+    <string name="home_listening">In ascolto</string>
+    <string name="home_paused">In pausa</string>
+    <string name="home_morning_reading">Lettura mattino</string>
+    <string name="home_evening_reading">Lettura sera</string>
+    <string name="home_start_a_plan">Inizia un piano</string>
+
+    <string name="home_morning">Mattino</string>
+    <string name="home_evening">Sera</string>
+    <string name="home_no_reading_today">Nessuna lettura per oggi.</string>
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <string name="home_daily_light_source">Versetti scelti in Daily Light on the Daily Path (1875)</string>
+    <string name="home_spurgeon_in_english">Spurgeon in inglese</string>
+    <string name="home_read_in_your_language">Per leggere questi versetti nella tua lingua:</string>
+</resources>

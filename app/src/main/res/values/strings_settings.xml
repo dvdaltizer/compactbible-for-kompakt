@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Settings and the screens under it: Text, Side keys, Translations (with Languages and a translation's details),
+  Help, About and Sources. See strings_common.xml for how %1$s, %2$s work.
+  Names kept as they are in every language: CompactBible, the short names of translations (BSB, ESV, CSB, NIV, NLT),
+  API.Bible, Crossway, eBible.org, MyBible, e-Sword, USFM, and the fonts (Lato, Literata, Atkinson Hyperlegible).
+-->
+<resources>
+    <!-- ==== Settings ==== -->
+
+    <!-- A row in Settings: it opens the list of translations. Also the title of a translation's details when it can't be found. -->
+    <string name="settings_translation">Translation</string>
+    <!-- A row in Settings, and the title of the screen it opens: the font, size and line spacing of the Bible's text. -->
+    <string name="settings_text">Text</string>
+    <!-- A row in Settings with a switch. -->
+    <string name="settings_dark_mode">Dark mode</string>
+    <!-- A row in Settings, and the title of the screen it opens. The side keys are the phone's two volume keys. -->
+    <string name="settings_side_keys">Side keys</string>
+
+    <!-- John 1:1, shown in a box as a sample of the chosen font, size and spacing. Use the verse as a well-known Bible in your language has it. -->
+    <string name="settings_text_sample">In the beginning was the Word, and the Word was with God, and the Word was God.</string>
+    <!-- The size of the text. A row with a number and two small keys beside it. -->
+    <string name="settings_text_size">Size</string>
+    <!-- Read aloud by a screen reader for the two keys beside Size: smaller text, larger text. -->
+    <string name="settings_text_smaller">Smaller</string>
+    <string name="settings_text_larger">Larger</string>
+    <!-- A row with a switch: what Jesus says is printed in bold. -->
+    <string name="settings_jesus_bold">Words of Jesus in bold</string>
+    <!-- A heading over the list of fonts. -->
+    <string name="settings_font">Font</string>
+    <!-- A heading over the four choices that follow: how far apart the lines of text are. -->
+    <string name="settings_line_spacing">Line spacing</string>
+    <!-- Line spacing, from the closest to the widest. -->
+    <string name="settings_spacing_compact">Compact</string>
+    <string name="settings_spacing_normal">Normal</string>
+    <string name="settings_spacing_relaxed">Relaxed</string>
+    <string name="settings_spacing_wide">Wide</string>
+
+    <string name="settings_side_keys_note">While reading, the side keys turn the page. While listening, they set the volume.</string>
+    <!-- Three choices. Down, Up: the lower and the upper side key. Next: the next page. -->
+    <string name="settings_side_keys_down_next">Down is next</string>
+    <string name="settings_side_keys_up_next">Up is next</string>
+    <!-- The side keys don't turn pages. -->
+    <string name="settings_side_keys_off">Off</string>
+
+    <!-- ==== Translations ==== -->
+
+    <!-- The title of the list of Bible translations. Help names it. -->
+    <string name="translations_title">Translations</string>
+    <!-- At the top of the list. The speaker is a small picture beside some rows. -->
+    <string name="translations_note">All free to use. Add only the ones you want. Hold one for its details. The speaker marks those read aloud in their own words; the others are read aloud in the BSB.</string>
+    <!-- Something went wrong with one translation. %1$s: its short name (KJV). %2$s: a whole sentence saying what happened. -->
+    <string name="translations_problem_with">%1$s: %2$s</string>
+    <!-- "It" is a translation. -->
+    <string name="translations_download_failed">Couldn\'t download it.</string>
+    <!-- A heading over the translations already on the phone. -->
+    <string name="translations_ready_to_read">Ready to read</string>
+    <!-- Under a translation's name, after its short name (CSB · Kept offline). It's read over the internet and a copy is kept on the phone. -->
+    <string name="translations_kept_offline">Kept offline</string>
+    <!-- Under a translation's name, after its short name (CSB · Online). It's read over the internet. -->
+    <string name="translations_online">Online</string>
+    <!-- Read aloud by a screen reader: what holding a row does. -->
+    <string name="translations_about_this">About this translation</string>
+    <!-- A heading over translations that need a step from the reader before they can be read. -->
+    <string name="translations_add_if_you_want">Add if you want</string>
+    <!-- Under "English Standard Version", after its short name (ESV · Online, your free code). The code is one the reader asks its publisher for. -->
+    <string name="translations_online_your_code">Online, your free code</string>
+    <!-- A row: short names of translations, then "and more". -->
+    <string name="translations_api_bible_more">CSB, NIV, NLT and more</string>
+    <!-- Under that row. -->
+    <string name="translations_api_bible_your_code">Online, your free API.Bible code</string>
+    <!-- A row: the reader brings in a Bible from a file. Help names it. -->
+    <string name="translations_own_file">A Bible file of your own</string>
+    <!-- Under that row: the names of file formats, then "and more". -->
+    <string name="translations_own_file_formats">MyBible, e-Sword, USFM and more</string>
+    <!-- A heading over English translations that can be downloaded. -->
+    <string name="translations_free_to_download">Free to download</string>
+    <!-- A row: translations in languages other than English. A number shows beside it. -->
+    <string name="translations_other_languages">Other languages</string>
+    <!-- The title of the list of languages. -->
+    <string name="translations_languages">Languages</string>
+
+    <!-- A translation's details: a small bold label over each fact. -->
+    <string name="translations_name">Name</string>
+    <!-- Over "Whole Bible", "New Testament" and the like. -->
+    <string name="translations_contains">Contains</string>
+    <string name="translations_licence">Licence</string>
+    <!-- Over the name of the service a translation is read from. -->
+    <string name="translations_read_online_from">Read online from</string>
+    <!-- Over what's said about reading a translation with no connection. -->
+    <string name="translations_offline">Offline</string>
+    <string name="translations_offline_all_here">All of it is on this phone. It needs no connection.</string>
+    <string name="translations_offline_esv">Crossway lets a phone keep 500 verses of the ESV at most, so it can\'t be kept whole. The chapters you read last stay on this phone for two weeks.</string>
+    <!-- While a copy is being fetched. %1$s: chapters fetched so far. %2$s: chapters in all. -->
+    <string name="translations_offline_fetching_nt">Fetching the New Testament: %1$s of %2$s chapters. Keep the app open.</string>
+    <string name="translations_offline_fetching_whole">Fetching the whole Bible: %1$s of %2$s chapters. Keep the app open.</string>
+    <string name="translations_offline_can_keep">Read online. It can be kept on this phone to read with no connection: API.Bible allows that while the app checks with it at least every 30 days.</string>
+    <!-- Fetching stopped. %1$s: chapters on the phone. %2$s: chapters in all. %3$s: a whole sentence saying what went wrong. -->
+    <string name="translations_offline_problem">%1$s of %2$s chapters are on this phone. %3$s</string>
+    <!-- All of what was asked for is on the phone. "The next": the next connection. -->
+    <string name="translations_offline_kept_nt">The New Testament is on this phone. It\'s checked with API.Bible every two weeks when there\'s a connection. After 30 days without one, it waits for the next. Search still needs a connection.</string>
+    <string name="translations_offline_kept_whole">The whole Bible is on this phone. It\'s checked with API.Bible every two weeks when there\'s a connection. After 30 days without one, it waits for the next. Search still needs a connection.</string>
+    <!-- Only part of what was asked for is on the phone. %1$s: chapters on the phone. %2$s: chapters in all. -->
+    <string name="translations_offline_part_nt">%1$s of %2$s chapters of the New Testament are on this phone.</string>
+    <string name="translations_offline_part_whole">%1$s of %2$s chapters of the whole Bible are on this phone.</string>
+    <!-- A button: stop fetching. -->
+    <string name="translations_offline_stop">Stop</string>
+    <!-- Buttons: keep a copy on the phone to read with no connection. Help names the second. -->
+    <string name="translations_keep_nt">Keep the New Testament</string>
+    <string name="translations_keep_whole">Keep the whole Bible</string>
+    <!-- A button: go on fetching where it stopped. -->
+    <string name="translations_offline_carry_on">Carry on</string>
+    <!-- A button. -->
+    <string name="translations_remove_offline_copy">Remove the offline copy</string>
+    <!-- Labels over a translation's own copyright words: from a file the reader brought in, or from its publisher. -->
+    <string name="translations_from_the_file">From the file</string>
+    <string name="translations_from_the_publisher">From the publisher</string>
+    <!-- A button: give a Bible brought in from a file another name. -->
+    <string name="translations_change_name">Change its name</string>
+    <!-- A button: take a translation off the phone. -->
+    <string name="translations_remove_from_phone">Remove from phone</string>
+
+    <!-- A sheet that asks before fetching: its title, its line, its button. -->
+    <string name="translations_keep_whole_ask">Keep the whole Bible?</string>
+    <string name="translations_keep_nt_ask">Keep the New Testament?</string>
+    <!-- %1$s: how many chapters will be fetched, already written out as a number (1,189). -->
+    <string name="translations_keep_ask_line">%1$s chapters, one request each, of the 5,000 a month on API.Bible\'s free plan. It takes a while: keep the app open.</string>
+    <string name="translations_keep_it">Keep it</string>
+    <!-- A sheet that asks before the offline copy is removed. %1$s: the translation's short name (CSB). -->
+    <string name="translations_remove_offline_copy_ask">Remove the offline copy?</string>
+    <string name="translations_remove_offline_copy_line">%1$s stays in your translations, read online.</string>
+    <!-- The title of a sheet that asks before a translation is removed. %1$s: its short name (KJV). -->
+    <string name="translations_remove_ask">Remove %1$s?</string>
+
+    <!-- ==== Help ==== -->
+
+    <!-- A row in Settings, and the title of the screen it opens. -->
+    <string name="help_title">Help</string>
+    <!--
+      Each topic is a short bold title over a sentence or two. Where a sentence names a button, a row or a screen
+      (Translations, Keep the whole Bible, A Bible file of your own, Topics, Highlight, Bookmark, Note, Follow, Home,
+      Books, Back, Settings > Text), use the words that button, row or screen has in your language.
+    -->
+    <string name="help_turn_pages_title">Turn pages</string>
+    <string name="help_turn_pages_body">Swipe or press a side key to turn the page.</string>
+    <string name="help_next_chapter_title">Next chapter</string>
+    <string name="help_next_chapter_body">Turn past the last page, or use the buttons at the end of the chapter.</string>
+    <string name="help_full_screen_title">Full screen</string>
+    <string name="help_full_screen_body">Tap the page to hide the menus. Tap again to bring them back.</string>
+    <string name="help_books_chapters_title">Books and chapters</string>
+    <string name="help_books_chapters_body">Tap the title at the top to pick a book and chapter.</string>
+    <string name="help_change_translation_title">Change translation</string>
+    <string name="help_change_translation_body">Tap the translation name beside the title to switch.</string>
+    <string name="help_read_offline_title">Read offline</string>
+    <string name="help_read_offline_body">Every free translation downloads in full to your phone. To save an API.Bible translation offline too, press and hold it in Translations, then tap Keep the whole Bible.</string>
+    <string name="help_import_title">Import your own Bible</string>
+    <!-- The path at the end is Settings, then its Translation row, then the row "A Bible file of your own". -->
+    <string name="help_import_body">Add your own Bible file (MyBible, e-Sword, USFM, and similar formats, not ebooks) in Settings &gt; Translation &gt; A Bible file of your own.</string>
+    <string name="help_search_title">Search</string>
+    <string name="help_search_body">Tap the search icon on Home or Books.</string>
+    <string name="help_search_topic_title">Search by topic</string>
+    <!-- The three examples are things a reader might type. Topics is a button inside Search. -->
+    <string name="help_search_topic_body">Type what you\'re facing, like \"depression\", \"feeling lonely\", or \"verses about worry\". Passages readers picked for that topic appear first, or tap Topics inside Search to browse ideas.</string>
+    <string name="help_jump_verse_title">Jump to a verse</string>
+    <!-- The example is a reference a reader might type: a book's name, chapter 3, verse 16. -->
+    <string name="help_jump_verse_body">Press and hold a chapter number, or search a reference like \"John 3:16\".</string>
+    <string name="help_select_verses_title">Select verses</string>
+    <!-- ✕ is the mark on the button that closes the selection: keep it as it is. -->
+    <string name="help_select_verses_body">Press and hold a verse, then tap others to select more. Tap ✕ or Back to clear your selection.</string>
+    <string name="help_footnotes_title">Footnotes</string>
+    <string name="help_footnotes_body">Tap any small footnote letter in the text to read it.</string>
+    <string name="help_highlight_title">Highlight</string>
+    <string name="help_highlight_body">Select a verse, then tap Highlight. It marks the verse in gray.</string>
+    <string name="help_bookmark_title">Bookmark</string>
+    <string name="help_bookmark_body">Select a verse, then tap Bookmark. Shows a ribbon in the margin. Tap the ribbon to remove it.</string>
+    <!-- A note the reader writes on a verse. -->
+    <string name="help_note_title">Note</string>
+    <string name="help_note_body">Select a verse, then tap Note and type it. Shows a dot in the margin. Tap the dot to read it.</string>
+    <!-- Listening to the Bible read aloud. -->
+    <string name="help_listen_title">Listen</string>
+    <string name="help_listen_body">Tap the speaker icon to start or stop audio. Audio reads the BSB while tracking each verse on screen, and returns to your chosen translation when you stop. ESV plays in its own audio.</string>
+    <string name="help_while_listening_title">While listening</string>
+    <!-- Follow is a button at the bottom of the page. -->
+    <string name="help_while_listening_body">Pages turn automatically as it reads. If you flip to another page, it stays put until you tap Follow at the bottom. Changing chapters moves the audio with you. Tap the bottom bar for speed, sleep timer, and verse-by-verse controls.</string>
+    <string name="help_words_of_jesus_title">Words of Jesus</string>
+    <!-- The path at the end is Settings, then its Text row. -->
+    <string name="help_words_of_jesus_body">Shown in bold by default. Turn this off in Settings &gt; Text.</string>
+    <string name="help_share_title">Share</string>
+    <!-- The example is a reference with a translation's short name after it: keep BSB. -->
+    <string name="help_share_body">Shares the selected verses along with their reference (for example, Luke 11:1-4 BSB).</string>
+    <string name="help_search_tips_title">Search tips</string>
+    <string name="help_search_tips_body">Search finds verses with all of your words. Put a phrase \"in quotes\" to match it exactly.</string>
+
+    <!-- ==== About ==== -->
+
+    <!-- A row in Settings, and the title of the screen it opens. -->
+    <string name="about_title">About</string>
+    <!-- Under the app's name. %1$s: the version's number (1.0.12). -->
+    <string name="about_version">Version %1$s</string>
+    <!-- A row that opens Sources. -->
+    <string name="about_sources_licences">Sources and licences</string>
+    <!-- About: the label over who made the app (the name itself is the same in every language). -->
+    <string name="about_made_by">Made by</string>
+    <!-- About: the label over the address to write to with questions. -->
+    <string name="about_questions">Questions</string>
+    <!-- About: the rows that open the privacy policy, the terms of use and the open-source licences in full. -->
+    <string name="doc_privacy">Privacy policy</string>
+    <string name="doc_terms">Terms of use</string>
+    <string name="doc_licences">Open-source licences</string>
+    <!-- The titles of those three screens. Each has to fit the header, so some languages use a shorter word. -->
+    <string name="doc_privacy_title">Privacy policy</string>
+    <string name="doc_terms_title">Terms of use</string>
+    <string name="doc_licences_title">Open-source licences</string>
+    <!-- The first line of those documents when the phone is in another language: they are in English only. -->
+    <string name="doc_in_english">This document is in English.</string>
+
+    <!-- ==== Buy me a coffee ==== -->
+
+    <!-- A row in Settings and in About, and the title of the screen it opens: the author's tip page. Keep it short and friendly, as a row's label. -->
+    <string name="coffee_title">Buy me a coffee</string>
+    <!-- The first lines of that screen, as the website says it. "Me" is the author, who makes the app alone. Warm and plain, never pushy. -->
+    <string name="coffee_body">CompactBible is free, with no ads or tracking. If it\'s worth something to you, you can buy me a coffee.</string>
+    <!-- Under a square code (a QR code) for a phone's camera. Keep the web address as it is. -->
+    <string name="coffee_scan">Scan the code with another phone, or go to slowpixels.com/coffee.</string>
+    <!-- Read aloud by a screen reader for the square code. Keep the web address as it is. -->
+    <string name="coffee_code">A code that opens slowpixels.com/coffee</string>
+
+    <!-- ==== Sources ==== -->
+
+    <!-- The title of the screen: where the app's texts, recordings and fonts come from. Each is a small bold label over a sentence or two. -->
+    <string name="sources_title">Sources</string>
+    <string name="sources_bible_texts_title">Bible texts</string>
+    <string name="sources_bible_texts_body">Public domain and Creative Commons translations from eBible.org. Hold a translation for its licence.</string>
+    <string name="sources_words_of_jesus_title">Words of Jesus</string>
+    <!-- The marks say which words are Jesus' own. The World English Bible is a translation: keep its name. -->
+    <string name="sources_words_of_jesus_body">From the World English Bible\'s marks where a translation has none of its own, so a few may be slightly off.</string>
+    <string name="sources_audio_title">Audio</string>
+    <!-- Berean Standard Bible is a translation and Bob Hays its reader: keep both names. -->
+    <string name="sources_audio_body">Berean Standard Bible read by Bob Hays, public domain, from openbible.com. Verse times measured from the recordings themselves.</string>
+    <string name="sources_topics_title">Topics</string>
+    <string name="sources_topics_body">Search by topic uses the OpenBible.info topical Bible (openbible.info/topics, CC BY 4.0): passages ranked by people\'s votes. It\'s on the phone; nothing is sent. Read each one in its chapter.</string>
+    <string name="sources_devotional_title">Devotional</string>
+    <!-- Morning and Evening is the book's English title. -->
+    <string name="sources_devotional_body">Morning and Evening by C. H. Spurgeon (1865), public domain, from CCEL. Elsewhere than in English, the day’s verses chosen in Daily Light on the Daily Path (Samuel Bagster, 1875), public domain.</string>
+    <!-- Under the title of the reading plans (plans_title). Blue Letter Bible and The Bible Recap are names and stay as they are. -->
+    <string name="sources_plans_body">The chronological plan is Blue Letter Bible’s, the one The Bible Recap follows. M’Cheyne’s is his calendar of 1842, public domain. Where M’Cheyne splits a chapter, it’s read whole on one day.</string>
+    <string name="sources_online_title">Optional online Bibles</string>
+    <string name="sources_online_body">If you add them: the ESV from Crossway and others from API.Bible, each with your own free code. Only as much is kept on the phone as each publisher allows (no more than 500 verses of the ESV; a Bible from API.Bible only while it\'s checked with them every 30 days), and nothing is reported about what you read.</string>
+    <!-- Under "NET Bible". "It" is that translation. %1$s: its publisher's copyright notice, which stays in English. -->
+    <string name="sources_net_bible_if_added">If you add it: %1$s</string>
+    <string name="sources_fonts_title">Fonts</string>
+    <string name="sources_fonts_body">Lato, Literata and Atkinson Hyperlegible, under the SIL Open Font License.</string>
+    <string name="sources_design_title">Design</string>
+    <!-- The name of a design system and of its licence. -->
+    <string name="sources_design_body">Mudita Mindful Design (MMD), Apache License 2.0.</string>
+    <string name="sources_privacy_title">Privacy</string>
+    <string name="sources_privacy_body">No accounts, ads or tracking. Highlights and notes stay on this phone. Downloads come from eBible.org and openbible.com. No AI.</string>
+</resources>

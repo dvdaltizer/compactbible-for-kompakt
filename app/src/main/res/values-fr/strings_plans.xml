@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plans_title">Plans de lecture</string>
+    <string name="plans_plan">Plan</string>
+    <string name="plans_more">Autres plans</string>
+
+    <string name="plans_bible_in_a_year">Bible en un an</string>
+    <string name="plans_bible_in_a_year_about">De la Genèse à l’Apocalypse dans l’ordre, environ 3 chapitres par jour.</string>
+    <string name="plans_old_and_new_together">Ancien et Nouveau ensemble</string>
+    <string name="plans_old_and_new_together_about">Un peu de chaque Testament chaque jour pendant un an.</string>
+    <string name="plans_new_testament_90_days">Nouveau Testament en 90 jours</string>
+    <string name="plans_new_testament_90_days_about">De Matthieu à l’Apocalypse, environ 3 chapitres par jour.</string>
+    <string name="plans_gospels_30_days">Évangiles en 30 jours</string>
+    <string name="plans_gospels_30_days_about">Matthieu, Marc, Luc et Jean, 3 chapitres par jour.</string>
+    <string name="plans_psalms_30_days">Psaumes en 30 jours</string>
+    <string name="plans_psalms_30_days_about">Les 150 Psaumes, 5 par jour.</string>
+    <string name="plans_proverbs_month">Proverbes en un mois</string>
+    <string name="plans_proverbs_month_about">Un chapitre de sagesse par jour.</string>
+    <string name="plans_pauls_letters_30_days">Lettres de Paul en 30 jours</string>
+    <string name="plans_pauls_letters_30_days_about">De Romains à Philémon, environ 3 chapitres par jour.</string>
+    <string name="plans_chronological">Chronologique</string>
+    <string name="plans_chronological_about">Dans l’ordre des événements. Le plan que suit The Bible Recap.</string>
+    <string name="plans_bible_in_2_years">Bible en 2 ans</string>
+    <string name="plans_bible_in_2_years_about">Les deux Testaments en alternance, 1 ou 2 chapitres par jour.</string>
+    <string name="plans_bible_in_3_years">Bible en 3 ans</string>
+    <string name="plans_bible_in_3_years_about">Environ un chapitre par jour, dans les deux Testaments.</string>
+    <string name="plans_mcheyne">Plan de M’Cheyne</string>
+    <string name="plans_mcheyne_about">De 1842, environ 4 chapitres par jour. Le Nouveau Testament et les Psaumes deux fois, le reste une fois.</string>
+    <string name="plans_navigators">Plan des Navigators</string>
+    <string name="plans_navigators_about">4 courtes lectures par jour dans toute la Bible. Avec 25 jours par mois, il reste du temps pour rattraper.</string>
+
+    <plurals name="plans_days">
+        <item quantity="one">%1$s jour</item>
+        <item quantity="many">%1$s jours</item>
+        <item quantity="other">%1$s jours</item>
+    </plurals>
+    <plurals name="plans_days_read">
+        <item quantity="one">jour\nlu</item>
+        <item quantity="many">jours\nlus</item>
+        <item quantity="other">jours\nlus</item>
+    </plurals>
+
+    <string name="plans_own_pace">Avancez à votre rythme. Le jour suivant est toujours le premier qui n’est pas encore lu.</string>
+    <string name="plans_start">Commencer</string>
+    <string name="plans_stop">Arrêter</string>
+
+    <string name="plans_day">Jour %1$s</string>
+    <string name="plans_day_read">Lu</string>
+    <string name="plans_finished">Plan terminé</string>
+    <plurals name="plans_all_days_read">
+        <item quantity="one">%1$s jour lu.</item>
+        <item quantity="many">Les %1$s jours sont lus.</item>
+        <item quantity="other">Les %1$s jours sont lus.</item>
+    </plurals>
+
+    <string name="plans_stop_question">Arrêter « %1$s » ?</string>
+    <string name="plans_stop_forgotten">Ce que vous avez lu sera oublié.</string>
+    <string name="plans_stop_plan">Arrêter le plan</string>
+
+    <string name="plans_mark_read">Marquer comme lu</string>
+    <string name="plans_mark_not_read">Marquer comme non lu</string>
+
+    <string name="saved_title">Favoris</string>
+    <string name="saved_highlights">Surlignages</string>
+    <string name="saved_bookmarks">Signets</string>
+    <string name="saved_notes">Notes</string>
+    <string name="saved_today">Aujourd’hui</string>
+    <string name="saved_yesterday">Hier</string>
+
+    <string name="saved_no_highlights">Pas encore de surlignage</string>
+    <string name="saved_no_bookmarks">Pas encore de signet</string>
+    <string name="saved_no_notes">Pas encore de note</string>
+    <string name="saved_no_highlights_how">En lisant, appuyez longuement\nsur un verset, puis Surligner.</string>
+    <string name="saved_no_bookmarks_how">En lisant, appuyez longuement\nsur un verset, puis Signet.</string>
+    <string name="saved_no_notes_how">En lisant, appuyez longuement\nsur un verset, puis Note.</string>
+
+    <string name="saved_delete">Supprimer</string>
+    <string name="saved_delete_question">Supprimer %1$s ?</string>
+    <string name="saved_delete_note_question">Supprimer cette note ?</string>
+    <string name="saved_bookmark_removed">Signet retiré</string>
+    <string name="saved_remove_bookmark">Retirer le signet</string>
+
+    <string name="saved_note">Note</string>
+    <string name="saved_your_note">Votre note</string>
+    <string name="saved_note_deleted">Cette note a été supprimée.</string>
+</resources>

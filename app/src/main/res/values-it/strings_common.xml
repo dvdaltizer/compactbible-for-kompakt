@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Italian: informal "tu" in sentences, buttons in the imperative (Elimina, Apri), as in Mudita's own software. -->
+<resources>
+    <string name="app_label">Bibbia</string>
+
+    <string name="common_cancel">Annulla</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Fine</string>
+    <string name="common_save">Salva</string>
+    <string name="common_remove">Rimuovi</string>
+    <string name="common_back">Indietro</string>
+    <string name="common_search">Cerca</string>
+    <string name="common_settings">Impostazioni</string>
+
+    <string name="common_add">Aggiungi</string>
+    <string name="common_added">Aggiunta</string>
+    <string name="common_get">Scarica</string>
+    <string name="common_reading">In uso</string>
+
+    <string name="common_try_again">Riprova</string>
+    <string name="common_previous_page">Pagina precedente</string>
+    <string name="common_next_page">Pagina successiva</string>
+    <string name="common_no_internet">Non c’è internet.</string>
+    <string name="common_highlights_stay">Le tue evidenziazioni e note restano.</string>
+</resources>

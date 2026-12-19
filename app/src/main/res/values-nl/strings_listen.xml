@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_from_crossway">Van Crossway</string>
+    <string name="listen_read_by_bob_hays">Voorgelezen door Bob Hays</string>
+
+    <string name="listen_artist_bsb">Berean Standard Bible, voorgelezen door Bob Hays</string>
+    <string name="listen_artist_esv">English Standard Version, van Crossway</string>
+
+    <string name="listen_chapter_before">Vorig hoofdstuk</string>
+    <string name="listen_chapter_after">Volgend hoofdstuk</string>
+
+    <string name="listen_loading">Opname laden…</string>
+    <string name="listen_verse_of">Vers %1$s van %2$s</string>
+    <string name="listen_reading">Leest voor</string>
+    <string name="listen_paused">Gepauzeerd</string>
+    <string name="listen_error_tap_play">%1$s Tik op afspelen om het opnieuw te proberen.</string>
+    <string name="listen_verse_bar_description">Vers %1$s van %2$s. Tik op de balk om naar een vers te gaan.</string>
+
+    <string name="listen_verse_before">Vorig vers</string>
+    <string name="listen_verse_after">Volgend vers</string>
+    <string name="listen_back_15_seconds">15 seconden terug</string>
+    <string name="listen_ahead_15_seconds">15 seconden vooruit</string>
+    <string name="listen_play">Afspelen</string>
+    <string name="listen_pause">Pauzeren</string>
+
+    <string name="listen_audio">Audio</string>
+    <string name="listen_sleep">Slaap</string>
+    <string name="listen_sleep_on">Aan</string>
+    <string name="listen_sleep_end_of_chapter_short">Einde hfst.</string>
+    <string name="listen_read_along">Meelezen</string>
+    <string name="listen_stop">Stoppen</string>
+    <string name="listen_stop_listening">Stoppen met luisteren</string>
+
+    <string name="listen_speed_normal">Normaal</string>
+    <string name="listen_speed">Snelheid</string>
+    <string name="listen_slower">Langzamer</string>
+    <string name="listen_faster">Sneller</string>
+    <string name="listen_smart_speed">Slimme snelheid</string>
+    <string name="listen_shorter_silences">Kortere stiltes</string>
+    <string name="listen_smart_speed_on">Aan</string>
+    <string name="listen_smart_speed_off">Uit</string>
+
+    <string name="listen_headphones">Koptelefoon</string>
+    <string name="listen_headphones_connected">Verbonden</string>
+    <string name="listen_headphones_not_connected">Niet verbonden</string>
+    <string name="listen_headphones_none_paired">Geen gekoppeld</string>
+    <plurals name="listen_headphones_paired">
+        <item quantity="one">%1$s gekoppeld</item>
+        <item quantity="other">%1$s gekoppeld</item>
+    </plurals>
+    <string name="listen_headphones_manage">Beheren</string>
+    <string name="listen_headphones_pair">Koppelen</string>
+    <string name="listen_headphones_connect">Verbinden</string>
+    <string name="listen_headphones_manage_description">Koptelefoon beheren</string>
+    <string name="listen_headphones_pair_description">Koptelefoon koppelen</string>
+    <string name="listen_headphones_connect_description">Koptelefoon verbinden</string>
+
+    <string name="listen_sleep_timer">Slaaptimer</string>
+    <plurals name="listen_sleep_in_minutes">
+        <item quantity="one">Over %1$s minuut</item>
+        <item quantity="other">Over %1$s minuten</item>
+    </plurals>
+    <string name="listen_sleep_in_1_hour">Over 1 uur</string>
+    <string name="listen_sleep_end_of_chapter">Aan het einde van dit hoofdstuk</string>
+    <string name="listen_sleep_turn_off">Timer uitzetten</string>
+
+    <string name="listen_error_reach_crossway">Crossway is niet bereikbaar. Is er internet? Probeer het later.</string>
+    <string name="listen_error_reach_openbible">openbible.com is niet bereikbaar. Is er internet? Probeer het later.</string>
+    <string name="listen_error_chapter">Dit hoofdstuk speelt niet af. Probeer het later opnieuw.</string>
+    <string name="listen_error_could_not_play">Afspelen is niet gelukt.</string>
+</resources>

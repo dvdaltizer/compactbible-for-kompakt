@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bibles_contents_whole_with_apocrypha">Ganze Bibel mit Apokryphen</string>
+    <string name="bibles_contents_whole">Ganze Bibel</string>
+    <string name="bibles_contents_new_testament">Neues Testament</string>
+    <string name="bibles_contents_old_testament_septuagint">Altes Testament (Septuaginta)</string>
+    <string name="bibles_contents_old_testament">Altes Testament</string>
+    <string name="bibles_contents_new_and_parts_of_old">Neues Testament und Teile des Alten</string>
+    <string name="bibles_contents_parts">Teile der Bibel</string>
+
+    <string name="bibles_downloading">Lädt…</string>
+    <string name="bibles_preparing">Bereitet vor…</string>
+
+    <string name="bibles_couldnt_save">Das Speichern hat nicht geklappt.</string>
+    <string name="bibles_couldnt_add">Das Hinzufügen hat nicht geklappt.</string>
+    <string name="bibles_no_books_found">Darin wurden keine Bücher gefunden.</string>
+    <string name="bibles_ebible_answered">eBible.org hat mit %1$s geantwortet.</string>
+    <string name="bibles_ebible_too_slow">eBible.org hat zu lange nicht geantwortet. Versuchen Sie es noch einmal.</string>
+    <string name="bibles_connection_dropped">Die Verbindung ist abgebrochen. Versuchen Sie es noch einmal.</string>
+    <string name="bibles_couldnt_fetch">Das Laden hat nicht geklappt.</string>
+
+    <string name="bibles_own_file">Eigene Datei</string>
+    <string name="bibles_own_file_named">Eigene Datei (%1$s)</string>
+
+    <string name="import_your_own_bible">Eigene Bibel</string>
+    <string name="import_optional_note">Nur wenn Sie möchten. Haben Sie eine Bibel als Datei, kann CompactBible sie lesen. Sie bleibt auf diesem Telefon und wird nirgendwohin gesendet.</string>
+    <string name="import_choose_file">Datei wählen</string>
+    <string name="import_brought_in">Hinzugefügt</string>
+    <string name="import_files_it_reads">Lesbare Dateien</string>
+    <string name="import_kinds_note">Bibeldateien, die für Bibel-Apps gemacht sind: USFM (ein Zip mit den Büchern), OSIS, Zefania, MyBible, MySword, e-Sword und theWord.</string>
+    <string name="import_not_ebooks_note">Keine E-Books (EPUB, Kindle, PDF). Ein E-Book kennzeichnet nicht, wo ein Vers beginnt. Markierungen, Suche und Lesepläne könnten darin ihre Stelle nicht finden.</string>
+    <string name="import_getting_file_heading">Datei aufs Telefon bringen</string>
+    <string name="import_getting_file_note">Schließen Sie das Telefon mit seinem Kabel an einen Computer an und kopieren Sie die Datei hinüber, zum Beispiel in den Ordner Download. Wählen Sie sie dann hier aus.</string>
+    <string name="import_yours_to_add">Was Sie hinzufügen dürfen</string>
+    <string name="import_yours_to_add_note">Fügen Sie nur eine Bibel hinzu, die Sie nutzen dürfen. CompactBible kann das nicht für Sie prüfen.</string>
+    <string name="import_reading_file">Datei wird gelesen…</string>
+
+    <string name="import_added_title">%1$s hinzugefügt</string>
+    <string name="import_added_message">%1$s: %2$s. Sie finden sie bei Ihren Übersetzungen.</string>
+    <string name="import_read_it">Jetzt lesen</string>
+    <string name="import_couldnt_add_title">Nicht hinzugefügt</string>
+
+    <string name="import_no_file_chooser">Auf diesem Telefon gibt es keine Dateiauswahl.</string>
+    <string name="import_couldnt_open_file">Die Datei ließ sich nicht öffnen.</string>
+    <string name="import_too_big">Diese Datei ist zu groß für eine Bibel.</string>
+    <string name="import_couldnt_read">Die Datei ließ sich nicht lesen.</string>
+    <string name="import_couldnt_open_this_file">Diese Datei ließ sich nicht öffnen.</string>
+    <string name="import_theword_locked">Diese theWord-Datei hat ihr Herausgeber gesperrt. Nur theWord kann sie öffnen.</string>
+    <string name="import_needs_kjv">Diese Art von Datei richtet sich nach der Verszählung der King James Version. Fügen Sie die KJV unter Übersetzungen hinzu und wählen Sie die Datei dann noch einmal.</string>
+    <string name="import_no_books_in_file">In dieser Datei wurden keine Bücher der Bibel gefunden.</string>
+    <string name="import_damaged">Diese Datei ist beschädigt oder nicht von der Art, die ihr Name angibt. Sie ließ sich nicht bis zum Ende lesen.</string>
+    <string name="import_database_unknown">Diese Datenbank ist keine Bibel, die CompactBible kennt. Die App liest Bibeln von MyBible, MySword und e-Sword.</string>
+    <string name="import_kinds">USFM, OSIS, Zefania, MyBible, MySword, e-Sword und theWord</string>
+    <string name="import_is_ebook">Das ist ein E-Book. Ein E-Book kennzeichnet nicht, wo ein Vers beginnt, und lässt sich hier deshalb nicht als Bibel lesen. Mit Bibeldateien für Bibel-Apps geht das: %1$s.</string>
+    <string name="import_cant_read_kind">CompactBible kann diese Art von Datei nicht lesen. Die App liest %1$s.</string>
+    <string name="import_zip_no_bible">In diesem Zip ist keine Bibel, die CompactBible lesen kann. Die App liest %1$s.</string>
+    <plurals name="import_theword_cut_short">
+        <item quantity="one">Diese Datei hat %1$s Zeile, eine theWord-Bibel hat %2$s. Sie ist unvollständig oder keine theWord-Bibel.</item>
+        <item quantity="other">Diese Datei hat %1$s Zeilen, eine theWord-Bibel hat %2$s. Sie ist unvollständig oder keine theWord-Bibel.</item>
+    </plurals>
+
+    <string name="import_default_name">Meine Bibel</string>
+    <string name="import_default_short_name">MEINE</string>
+
+    <string name="import_name">Name</string>
+    <string name="import_name_hint">Name der Bibel</string>
+    <string name="import_short_name">Kürzel</string>
+    <string name="import_short_name_hint">Bis zu 6 Buchstaben</string>
+    <string name="import_short_name_note">Das Kürzel steht beim Lesen neben dem Titel des Kapitels, so wie BSB oder KJV.</string>
+</resources>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="find_books">Boeken</string>
+
+    <string name="find_old_testament">OT</string>
+    <string name="find_new_testament">NT</string>
+    <string name="find_apocrypha">Apocriefen</string>
+    <string name="find_old_testament_short">OT</string>
+    <string name="find_new_testament_short">NT</string>
+
+    <string name="find_chapters">Hoofdstukken</string>
+    <string name="find_choose_a_verse">Vers kiezen</string>
+    <string name="find_verses">Verzen</string>
+
+    <string name="find_topic_word_or_verse">Thema, woord of vers</string>
+
+    <string name="find_books_of_the_bible">Bijbelboeken</string>
+    <string name="find_old_and_new_testament">Oude en Nieuwe Testament</string>
+    <string name="find_topics">Thema’s</string>
+    <string name="find_worry_grief_depression_hope">Zorgen, rouw, hoop</string>
+
+    <string name="find_go_to">Ga naar %1$s</string>
+
+    <string name="find_searching">Zoeken…</string>
+    <string name="find_no_verses_found">Geen verzen gevonden</string>
+    <string name="find_couldnt_search">Zoeken is niet gelukt.</string>
+
+    <plurals name="find_verses_found">
+        <item quantity="one">%1$s vers</item>
+        <item quantity="other">%1$s verzen</item>
+    </plurals>
+
+    <plurals name="find_passages_about">
+        <item quantity="one">%1$s passage over %2$s</item>
+        <item quantity="other">%1$s passages over %2$s</item>
+    </plurals>
+
+    <plurals name="find_verses_with_words">
+        <item quantity="one">%1$s vers met deze woorden</item>
+        <item quantity="other">%1$s verzen met deze woorden</item>
+    </plurals>
+
+    <plurals name="find_verses_with_words_first_shown">
+        <item quantity="one">%1$s vers met deze woorden, eerste %2$s getoond</item>
+        <item quantity="other">%1$s verzen met deze woorden, eerste %2$s getoond</item>
+    </plurals>
+
+    <plurals name="find_passages_about_then_verses">
+        <item quantity="one">%1$s passage over %2$s, daarna %3$s</item>
+        <item quantity="other">%1$s passages over %2$s, daarna %3$s</item>
+    </plurals>
+
+    <plurals name="find_passages_about_then_problem">
+        <item quantity="one">%1$s passage over %2$s. %3$s</item>
+        <item quantity="other">%1$s passages over %2$s. %3$s</item>
+    </plurals>
+
+    <string name="topic_addiction">Verslaving</string>
+    <string name="topic_anger">Boosheid</string>
+    <string name="topic_anxiety">Angst</string>
+    <string name="topic_comfort">Troost</string>
+    <string name="topic_contentment">Tevredenheid</string>
+    <string name="topic_courage">Moed</string>
+    <string name="topic_death">Dood</string>
+    <string name="topic_depression">Depressie</string>
+    <string name="topic_doubt">Twijfel</string>
+    <string name="topic_encouragement">Bemoediging</string>
+    <string name="topic_faith">Geloof</string>
+    <string name="topic_family">Gezin</string>
+    <string name="topic_fear">Vrees</string>
+    <string name="topic_forgiveness">Vergeving</string>
+    <string name="topic_friendship">Vriendschap</string>
+    <string name="topic_gratitude">Dankbaarheid</string>
+    <string name="topic_grief">Rouw</string>
+    <string name="topic_guidance">Leiding</string>
+    <string name="topic_guilt">Schuld</string>
+    <string name="topic_healing">Genezing</string>
+    <string name="topic_hope">Hoop</string>
+    <string name="topic_jealousy">Jaloezie</string>
+    <string name="topic_joy">Vreugde</string>
+    <string name="topic_loneliness">Eenzaamheid</string>
+    <string name="topic_love">Liefde</string>
+    <string name="topic_marriage">Huwelijk</string>
+    <string name="topic_money">Geld</string>
+    <string name="topic_parenting">Opvoeding</string>
+    <string name="topic_patience">Geduld</string>
+    <string name="topic_peace">Vrede</string>
+    <string name="topic_prayer">Gebed</string>
+    <string name="topic_purpose">Doel</string>
+    <string name="topic_rest">Rust</string>
+    <string name="topic_shame">Schaamte</string>
+    <string name="topic_sickness">Ziekte</string>
+    <string name="topic_strength">Kracht</string>
+    <string name="topic_stress">Stress</string>
+    <string name="topic_suffering">Lijden</string>
+    <string name="topic_temptation">Verleiding</string>
+    <string name="topic_trust">Vertrouwen</string>
+    <string name="topic_wisdom">Wijsheid</string>
+    <string name="topic_work">Werk</string>
+    <string name="topic_worry">Zorgen</string>
+</resources>

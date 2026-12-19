@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Home and the day's reading (home_), and the words in the parts every screen shares: the tabs along the foot, the
+  header's arrow, switches, the Undo bar, the credits (ui_). See Words.kt.
+-->
+<resources>
+    <!-- The shared parts -->
+
+    <!-- The four tabs along the foot of the screen, each a word under a small picture. A tight fit: four side by
+         side, one line each, in small type. This one is the first screen, with the day's verse. -->
+    <string name="ui_tab_home">Home</string>
+    <!-- The tab where the Bible is read. -->
+    <string name="ui_tab_bible">Bible</string>
+    <!-- The tab of reading plans. -->
+    <string name="ui_tab_plans">Plans</string>
+    <!-- The tab of the reader's highlights, bookmarks and notes. -->
+    <string name="ui_tab_saved">Saved</string>
+
+    <!-- Read aloud by a screen reader for the ✕ at the top left, shown in place of the Back arrow while things are
+         being chosen (verses, or rows to remove): it ends the choosing. Never drawn. -->
+    <string name="ui_stop_choosing">Stop choosing</string>
+
+    <!-- A switch's state, read aloud by a screen reader. Never drawn. -->
+    <string name="ui_switch_on">On</string>
+    <string name="ui_switch_off">Off</string>
+
+    <!-- The button in the bar that shows for a few seconds after something is removed: it puts the thing back.
+         A tight fit: a small button at the end of a line. -->
+    <string name="ui_undo">Undo</string>
+
+    <!-- Read aloud by a screen reader for the small drawing at the top of Home (a sunrise, a boat, sheep on a hill;
+         a different one each day). Never drawn. -->
+    <string name="ui_pen_drawing_for_today">A pen drawing for today</string>
+
+    <!-- The credits at the foot of About, centred. The first two are read as one sentence over two lines:
+         "Made with love for the Mudita Kompakt" in plain type, then "by David Altizer" in bold under it.
+         Mudita Kompakt is the phone's name and David Altizer the maker's: both stay as they are. -->
+    <string name="ui_credits_made_with_love">Made with love for the Mudita Kompakt</string>
+    <string name="ui_credits_by_david_altizer">by David Altizer</string>
+    <!-- Luke 11:9, under the credits, set on three short centred lines: each \n starts a new line, so keep three
+         short lines. Use the words of a well-known Bible in the language, inside that language's quotation marks. -->
+    <string name="ui_credits_verse">“Seek and you will find;\nknock and the door\nwill be opened to you.”</string>
+    <!-- Where the verse above is from, written as the language writes a Bible reference. -->
+    <string name="ui_credits_verse_reference">Luke 11:9</string>
+
+    <!-- Home -->
+
+    <!-- Home's title, by the hour: 5 to 11, 12 to 17, and the rest of the day and night. One line beside two icons;
+         cut short with … if it runs too long. -->
+    <string name="home_good_morning">Good morning</string>
+    <string name="home_good_afternoon">Good afternoon</string>
+    <string name="home_good_evening">Good evening</string>
+
+    <!-- Shown where the day's verse goes while there is no Bible ready to read yet. -->
+    <string name="home_getting_bible_ready">Getting the Bible ready…</string>
+
+    <!-- What holding a finger on a verse does (it hands the verse to another app), read aloud by a screen reader.
+         Never drawn. -->
+    <string name="home_share">Share</string>
+
+    <!-- The buttons along the foot of Home. A tight fit, all of them: two or three share one line, in bold, and a
+         word too long is cut short with …. -->
+    <!-- A chapter is being read aloud; the button opens the player. One of three buttons. -->
+    <string name="home_listening">Listening</string>
+    <!-- The reading aloud is paused; the button opens the player. One of three buttons. -->
+    <string name="home_paused">Paused</string>
+    <!-- Opens the day's reading (the morning's until 4 in the afternoon, then the evening's). One of two buttons,
+         with a small drawing before the words. -->
+    <string name="home_morning_reading">Morning reading</string>
+    <string name="home_evening_reading">Evening reading</string>
+    <!-- Opens the screen of reading plans, when no plan is under way. -->
+    <string name="home_start_a_plan">Start a plan</string>
+
+    <!-- The day's reading -->
+
+    <!-- The morning's reading and the evening's, by one word. Three uses: that reading's title; the small button at
+         the top right that turns to the other one; and Home's button for it when three buttons share the line
+         (the short form of "Morning reading" and "Evening reading" above). A tight fit. -->
+    <string name="home_morning">Morning</string>
+    <string name="home_evening">Evening</string>
+    <!-- In place of the reading, on a date that has none. -->
+    <string name="home_no_reading_today">No reading for today.</string>
+    <!-- Under the day's reading, in small italics: who wrote it, the book's title and its year. The reading itself
+         is in English only, and the book's title can stay as it is. -->
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <!-- The morning or evening reading in the phone's other languages: the day's Bible verses, chosen in an English book of 1875 whose title stays in English. -->
+    <string name="home_daily_light_source">Verses chosen in Daily Light on the Daily Path (1875)</string>
+    <!-- A button under that reading: C. H. Spurgeon's own reading, which is in English only. Keep it short: it's one line on a button. -->
+    <string name="home_spurgeon_in_english">Spurgeon, in English</string>
+    <!-- Over a button with the name of a Bible in the phone's language, when none is on the phone yet. -->
+    <string name="home_read_in_your_language">To read these verses in your language:</string>
+</resources>

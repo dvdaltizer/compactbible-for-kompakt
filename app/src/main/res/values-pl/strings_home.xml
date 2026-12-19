@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tab_home">Start</string>
+    <string name="ui_tab_bible">Biblia</string>
+    <string name="ui_tab_plans">Plany</string>
+    <string name="ui_tab_saved">Zapisane</string>
+
+    <string name="ui_stop_choosing">Zakończ zaznaczanie</string>
+
+    <string name="ui_switch_on">Włączone</string>
+    <string name="ui_switch_off">Wyłączone</string>
+
+    <string name="ui_undo">Cofnij</string>
+
+    <string name="ui_pen_drawing_for_today">Rysunek piórkiem na dziś</string>
+
+    <string name="ui_credits_made_with_love">Z miłością dla Mudita Kompakt stworzył</string>
+    <string name="ui_credits_by_david_altizer">David Altizer</string>
+    <string name="ui_credits_verse">„Szukajcie, a znajdziecie,\npukajcie, a będzie\nwam otworzone.”</string>
+    <string name="ui_credits_verse_reference">Łukasza 11,9 UBG</string>
+
+    <string name="home_good_morning">Dzień dobry</string>
+    <string name="home_good_afternoon">Dzień dobry</string>
+    <string name="home_good_evening">Dobry wieczór</string>
+
+    <string name="home_getting_bible_ready">Przygotowywanie Biblii…</string>
+
+    <string name="home_share">Udostępnij</string>
+
+    <string name="home_listening">Słuchasz</string>
+    <string name="home_paused">Pauza</string>
+    <string name="home_morning_reading">Na poranek</string>
+    <string name="home_evening_reading">Na wieczór</string>
+    <string name="home_start_a_plan">Zacznij plan</string>
+
+    <string name="home_morning">Poranek</string>
+    <string name="home_evening">Wieczór</string>
+    <string name="home_no_reading_today">Na dziś nie ma czytania.</string>
+    <string name="home_reading_source">C. H. Spurgeon, Morning and Evening (1865)</string>
+    <string name="home_daily_light_source">Wersety wybrane w Daily Light on the Daily Path (1875)</string>
+    <string name="home_spurgeon_in_english">Spurgeon po angielsku</string>
+    <string name="home_read_in_your_language">Aby czytać te wersety w swoim języku:</string>
+</resources>

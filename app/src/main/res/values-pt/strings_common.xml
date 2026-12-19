@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Português europeu, tratamento por «tu», botões no infinitivo. -->
+<resources>
+    <string name="app_label">Bíblia</string>
+
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Concluir</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_remove">Remover</string>
+    <string name="common_back">Voltar</string>
+    <string name="common_search">Pesquisar</string>
+    <string name="common_settings">Definições</string>
+
+    <string name="common_add">Adicionar</string>
+    <string name="common_added">Adicionada</string>
+    <string name="common_get">Obter</string>
+    <string name="common_reading">Em uso</string>
+
+    <string name="common_try_again">Tentar de novo</string>
+    <string name="common_previous_page">Página anterior</string>
+    <string name="common_next_page">Página seguinte</string>
+    <string name="common_no_internet">Sem ligação à internet.</string>
+    <string name="common_highlights_stay">Os teus destaques e notas mantêm-se.</string>
+</resources>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bibles_contents_whole_with_apocrypha">Celá Bible s apokryfy</string>
+    <string name="bibles_contents_whole">Celá Bible</string>
+    <string name="bibles_contents_new_testament">Nový zákon</string>
+    <string name="bibles_contents_old_testament_septuagint">Starý zákon (Septuaginta)</string>
+    <string name="bibles_contents_old_testament">Starý zákon</string>
+    <string name="bibles_contents_new_and_parts_of_old">Nový zákon a části Starého</string>
+    <string name="bibles_contents_parts">Části Bible</string>
+
+    <string name="bibles_downloading">Stahování</string>
+    <string name="bibles_preparing">Příprava</string>
+
+    <string name="bibles_couldnt_save">Uložení se nezdařilo.</string>
+    <string name="bibles_couldnt_add">Přidání se nezdařilo.</string>
+    <string name="bibles_no_books_found">Nenašly se v něm žádné knihy.</string>
+    <string name="bibles_ebible_answered">Server eBible.org odpověděl kódem %1$s.</string>
+    <string name="bibles_ebible_too_slow">Server eBible.org odpovídal příliš dlouho. Zkuste to znovu.</string>
+    <string name="bibles_connection_dropped">Spojení se přerušilo. Zkuste to znovu.</string>
+    <string name="bibles_couldnt_fetch">Stažení se nezdařilo.</string>
+
+    <string name="bibles_own_file">Vlastní soubor</string>
+    <string name="bibles_own_file_named">Vlastní soubor (%1$s)</string>
+
+    <string name="import_your_own_bible">Vlastní Bible</string>
+    <string name="import_optional_note">Nepovinné. Máte-li Bibli jako soubor, CompactBible ji umí přečíst. Zůstane v tomto telefonu a nikam se neposílá.</string>
+    <string name="import_choose_file">Vybrat soubor</string>
+    <string name="import_brought_in">Přidané ze souborů</string>
+    <string name="import_files_it_reads">Podporované soubory</string>
+    <string name="import_kinds_note">Soubory s Biblí určené pro biblické aplikace: USFM (zip s knihami), OSIS, Zefania, MyBible, MySword, e-Sword a theWord.</string>
+    <string name="import_not_ebooks_note">E-knihy (EPUB, Kindle, PDF) ne. E-kniha neoznačuje, kde který verš začíná, takže zvýraznění, hledání ani plány by v ní nenašly své místo.</string>
+    <string name="import_getting_file_heading">Jak dostat soubor do telefonu</string>
+    <string name="import_getting_file_note">Připojte telefon kabelem k počítači a soubor do něj zkopírujte, například do složky Download. Pak ho vyberte tady.</string>
+    <string name="import_yours_to_add">Co smíte přidat</string>
+    <string name="import_yours_to_add_note">Přidávejte jen Bibli, kterou máte právo používat. CompactBible to za vás ověřit nemůže.</string>
+    <string name="import_reading_file">Soubor se načítá…</string>
+
+    <string name="import_added_title">Přidáno: %1$s</string>
+    <string name="import_added_message">%1$s: %2$s. Najdete ji mezi svými překlady.</string>
+    <string name="import_read_it">Číst</string>
+    <string name="import_couldnt_add_title">Přidání se nezdařilo</string>
+
+    <string name="import_no_file_chooser">Tento telefon nemá žádnou aplikaci pro výběr souborů.</string>
+    <string name="import_couldnt_open_file">Soubor se nepodařilo otevřít.</string>
+    <string name="import_too_big">Tento soubor je na Bibli příliš velký.</string>
+    <string name="import_couldnt_read">Soubor se nepodařilo přečíst.</string>
+    <string name="import_couldnt_open_this_file">Tento soubor se nepodařilo otevřít.</string>
+    <string name="import_theword_locked">Tento soubor theWord zamkl jeho vydavatel, takže ho otevře jen theWord.</string>
+    <string name="import_needs_kjv">Tento druh souboru se řídí číslováním veršů překladu King James Version. Přidejte KJV na obrazovce Překlady a pak soubor vyberte znovu.</string>
+    <string name="import_no_books_in_file">V tomto souboru se nenašly žádné biblické knihy.</string>
+    <string name="import_damaged">Tento soubor je poškozený, nebo není toho druhu, jaký udává jeho název. Nepodařilo se ho přečíst až do konce.</string>
+    <string name="import_database_unknown">Tato databáze není Bible, jakou CompactBible zná. Umí číst Bible ve formátech MyBible, MySword a e-Sword.</string>
+    <string name="import_kinds">USFM, OSIS, Zefania, MyBible, MySword, e-Sword a theWord</string>
+    <string name="import_is_ebook">Toto je e-kniha. E-kniha neoznačuje, kde který verš začíná, takže ji tu nelze číst jako Bibli. Soubory určené pro biblické aplikace ano: %1$s.</string>
+    <string name="import_cant_read_kind">Tento druh souboru CompactBible číst neumí. Umí číst formáty %1$s.</string>
+    <string name="import_zip_no_bible">V tomto zipu není žádná Bible, kterou CompactBible umí přečíst. Umí číst formáty %1$s.</string>
+    <plurals name="import_theword_cut_short">
+        <item quantity="one">Tento soubor má %1$s řádek, ale Bible ve formátu theWord jich má %2$s. Je neúplný, nebo to není Bible theWord.</item>
+        <item quantity="few">Tento soubor má %1$s řádky, ale Bible ve formátu theWord jich má %2$s. Je neúplný, nebo to není Bible theWord.</item>
+        <item quantity="many">Tento soubor má %1$s řádku, ale Bible ve formátu theWord jich má %2$s. Je neúplný, nebo to není Bible theWord.</item>
+        <item quantity="other">Tento soubor má %1$s řádků, ale Bible ve formátu theWord jich má %2$s. Je neúplný, nebo to není Bible theWord.</item>
+    </plurals>
+
+    <string name="import_default_name">Moje Bible</string>
+    <string name="import_default_short_name">MOJE</string>
+
+    <string name="import_name">Název</string>
+    <string name="import_name_hint">Název Bible</string>
+    <string name="import_short_name">Zkratka</string>
+    <string name="import_short_name_hint">Nejvýše 6 písmen</string>
+    <string name="import_short_name_note">Zkratka se při čtení zobrazuje vedle názvu kapitoly, podobně jako BSB nebo KJV.</string>
+</resources>

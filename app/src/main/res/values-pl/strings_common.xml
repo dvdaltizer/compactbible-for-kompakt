@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Polish: informal singular "ty" (Twój, Ciebie with a capital, as in a letter); buttons in the imperative; questions on sheets in the infinitive ("Usunąć…?"), as in Mudita's own software. -->
+<resources>
+    <string name="app_label">Biblia</string>
+
+    <string name="common_cancel">Anuluj</string>
+    <string name="common_ok">OK</string>
+    <string name="common_done">Gotowe</string>
+    <string name="common_save">Zapisz</string>
+    <string name="common_remove">Usuń</string>
+    <string name="common_back">Wstecz</string>
+    <string name="common_search">Szukaj</string>
+    <string name="common_settings">Ustawienia</string>
+
+    <string name="common_add">Dodaj</string>
+    <string name="common_added">Dodano</string>
+    <string name="common_get">Pobierz</string>
+    <string name="common_reading">Czytasz</string>
+
+    <string name="common_try_again">Spróbuj ponownie</string>
+    <string name="common_previous_page">Poprzednia strona</string>
+    <string name="common_next_page">Następna strona</string>
+    <string name="common_no_internet">Brak połączenia z internetem.</string>
+    <string name="common_highlights_stay">Twoje zakreślenia i notatki zostaną.</string>
+</resources>

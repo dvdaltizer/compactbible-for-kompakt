@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Bible's pages (the reader): its header, the bar of what to do with chosen verses, the buttons to the chapter
+  before and after, the bar shown while the Bible is read aloud, and what is said when a chapter can't be shown.
+  A book's name ("John") comes from the translation being read. BSB is a translation's short name: keep it as it is.
+  See Words.kt.
+-->
+<resources>
+    <!-- While the Bible is made ready, the first time the app is opened: the screen's title, a headline, a line under it. -->
+    <string name="reader_bible">Bible</string>
+    <string name="reader_getting_ready">Getting the Bible ready</string>
+    <string name="reader_getting_ready_once">This takes a moment, once.</string>
+
+    <!-- A translation read over the internet, while a chapter is fetched: a headline. %1$s: the book's name. %2$s: the chapter's number. "Getting John 3…" -->
+    <string name="reader_getting_chapter">Getting %1$s %2$s…</string>
+    <!-- The chapter couldn't be fetched: a headline, with a sentence under it saying why, and a Try again button. -->
+    <string name="reader_couldnt_get_it">Couldn\'t get it</string>
+    <!-- The sentence under that headline when the translation has no such chapter. -->
+    <string name="reader_that_not_in_translation">That isn\'t in this translation.</string>
+    <!-- The sentence under that headline when nothing more is known about what went wrong. -->
+    <string name="reader_couldnt_get_it_sentence">Couldn\'t get it.</string>
+
+    <!-- The translation being read has no such chapter: a headline, then a sentence under it. -->
+    <string name="reader_not_in_translation">Not in this translation</string>
+    <!-- %1$s: the book's name. %2$s: the chapter's number. %3$s: the translation's short name. "Tobit 1 isn't in BSB." -->
+    <string name="reader_chapter_not_in">%1$s %2$s isn\'t in %3$s.</string>
+    <!-- The same when the translation's short name isn't known: "it" is the translation. -->
+    <string name="reader_chapter_not_in_it">%1$s %2$s isn\'t in it.</string>
+
+    <!--
+      The header. Spoken names (accessibility): what a tap on the book and chapter does; the speaker button, which
+      starts the reading aloud and, while it is read, stops it; the button for the text's size and font.
+    -->
+    <string name="reader_choose_book_chapter">Choose a book and chapter</string>
+    <string name="reader_listen">Listen</string>
+    <string name="reader_stop_listening">Stop listening</string>
+    <string name="reader_text_size_font">Text size and font</string>
+
+    <!-- The header's title while verses are chosen: how many. %1$s: the number, 1 or more. -->
+    <plurals name="reader_verses_chosen">
+        <item quantity="one">%1$s verse</item>
+        <item quantity="other">%1$s verses</item>
+    </plurals>
+
+    <!--
+      The bar of what to do with the chosen verses: five labels side by side, each under a small icon in a fifth of
+      the screen's width, on one line. Keep each about as short as "Highlight". (When the chosen verses are already
+      highlighted, Highlight's place says "Remove", from the shared words.)
+    -->
+    <!-- In place of Highlight in the bar under the page when the chosen verses are highlighted already: takes the highlight off. A tight fit, one short word. -->
+    <string name="reader_remove_highlight">Remove</string>
+    <string name="reader_highlight">Highlight</string>
+    <string name="reader_bookmark">Bookmark</string>
+    <!-- In Bookmark's place when a chosen verse is already bookmarked: takes the bookmark off. -->
+    <string name="reader_unmark">Unmark</string>
+    <!-- Writes a note on the chosen verses. -->
+    <string name="reader_note">Note</string>
+    <string name="reader_copy">Copy</string>
+    <string name="reader_share">Share</string>
+    <!-- The title of the phone's own list of apps to share the verses with. -->
+    <string name="reader_share_title">Share</string>
+
+    <!-- Said for a few seconds at the foot of the page, small, on one or two lines. -->
+    <!-- A bookmark was taken off. An Undo button sits beside it. -->
+    <string name="reader_bookmark_removed">Bookmark removed</string>
+    <!-- %1$s: the verses copied, such as "Luke 11:1–4". -->
+    <string name="reader_copied">Copied %1$s</string>
+    <!-- The speaker button was tapped in a book that has no recording. -->
+    <string name="reader_no_audio_for_book">No audio for this book</string>
+    <!-- %1$s: the short name of the translation being read, such as "KJV". BSB is the translation that is read aloud instead. -->
+    <string name="reader_no_recording_hearing_bsb">The %1$s has no recording, so you\'re hearing the BSB.</string>
+    <!-- A chapter opened from another app's link named a translation that isn't added here: %1$s is the name the link gave ("NRSV"), %2$s the reader's own ("BSB"). -->
+    <string name="reader_link_not_added">The %1$s isn’t added, so this is the %2$s.</string>
+    <!-- The same, when that translation is added but hasn't the book: %1$s the translation ("BSB"), %2$s the book ("Tobit"), %3$s the reader's own. -->
+    <string name="reader_link_no_book">The %1$s doesn’t have %2$s, so this is the %3$s.</string>
+
+    <!-- Small, at the foot of each page: where the page is in the chapter. %1$s: this page's number. %2$s: how many pages the chapter has. -->
+    <string name="reader_page_of">Page %1$s of %2$s</string>
+    <!--
+      The two buttons at a chapter's end, side by side, each half the screen wide: to the chapter before, and to the
+      chapter after. %1$s: the book's name. %2$s: the chapter's number. "‹ John 2", "John 4 ›". Keep the arrows.
+    -->
+    <string name="reader_to_chapter_before">‹ %1$s %2$s</string>
+    <string name="reader_to_chapter_after">%1$s %2$s ›</string>
+    <!-- Spoken names (accessibility) of two things to do on a page: go to the chapter after this one, or to the chapter before it. -->
+    <string name="reader_chapter_after">Chapter after</string>
+    <string name="reader_chapter_before">Chapter before</string>
+
+    <!-- The bar at the foot of the page while the Bible is read aloud. -->
+    <!-- Spoken names (accessibility) of its round button. -->
+    <string name="reader_play">Play</string>
+    <string name="reader_pause">Pause</string>
+    <!-- The bar's one line of text, while the recording is fetched. -->
+    <string name="reader_loading_reading">Loading the reading…</string>
+    <!-- The same line when the page shown isn't the place being read: where the reading has got to. -->
+    <!-- In the chapter shown. %1$s: the verse's number. -->
+    <string name="reader_reading_verse">Reading verse %1$s</string>
+    <!-- In another chapter. %1$s: the book's name. %2$s: the chapter's number. %3$s: the verse's number. "Reading John 3:16" -->
+    <string name="reader_reading_chapter_verse">Reading %1$s %2$s:%3$s</string>
+    <!-- The same with no verse. "Reading John 3" -->
+    <string name="reader_reading_chapter">Reading %1$s %2$s</string>
+    <!-- A small button beside that line: takes the page to the verse being read and keeps it there. One short word. -->
+    <string name="reader_follow">Follow</string>
+</resources>
