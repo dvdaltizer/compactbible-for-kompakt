@@ -44,6 +44,9 @@
     <!-- The Navigators, the Christian ministry whose plan it is. Their name stays as it is. -->
     <string name="plans_navigators">Navigators Plan</string>
     <string name="plans_navigators_about">4 short readings a day from across the Bible. 25 days a month leaves time to catch up.</string>
+    <!-- Laid out by the length of the text: each day about the same time to read, cut at section headings. -->
+    <string name="plans_new_testament_300_days">New Testament in 300 Days</string>
+    <string name="plans_new_testament_300_days_about">Matthew to Revelation in passages of even length, about 3 minutes a day.</string>
 
     <!--
       How long a plan is: "365 days". %1$s is the number of days. It stands alone, or before a dot and the line about

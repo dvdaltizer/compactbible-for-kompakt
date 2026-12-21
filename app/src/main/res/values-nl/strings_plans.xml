@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">Uit 1842, ongeveer 4 hoofdstukken per dag. Het Nieuwe Testament en de Psalmen twee keer, de rest één keer.</string>
     <string name="plans_navigators">Navigators-plan</string>
     <string name="plans_navigators_about">4 korte lezingen per dag uit de hele Bijbel. Met 25 dagen per maand blijft er tijd over om in te halen.</string>
+    <string name="plans_new_testament_300_days">NT in 300 dagen</string>
+    <string name="plans_new_testament_300_days_about">Mattheüs tot Openbaring in even lange gedeelten, ongeveer 3 minuten per dag.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s dag</item>

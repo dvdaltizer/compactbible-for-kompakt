@@ -254,7 +254,7 @@ class DataTest {
         val plan = Plan.byId("navigators")!!
         assertEquals(300, plan.days)
         assertTrue(plan.splits)
-        assertTrue(Plan.list.filter { it.id != "navigators" }.none { it.splits })
+        assertTrue(Plan.list.filter { it.id !in setOf("navigators", "nt300") }.none { it.splits })
         // Days off the printed chart: month 1 day 1, month 9 day 1, month 10 day 12, month 11 day 23, month 12 days 12 and 25.
         assertEquals("Matthew 1:1–17, Acts 1:1–11, Psalm 1, Genesis 1–2", plan.line(1))
         assertEquals("Luke 20:27–40, Hebrews 1:1–9, Proverbs 18, Isaiah 1–2", plan.line(201))
@@ -263,9 +263,31 @@ class DataTest {
         assertEquals("John 17:20–26, Revelation 9, Job 33:12–33, Obadiah 1", plan.line(287))
         assertEquals("John 21:15–25, Revelation 22, Job 42, Malachi 1–4", plan.line(300))
         assertTrue((1..300).all { d -> plan.day(d).size == 4 && plan.chapters(d).let { it.size == it.toSet().size } })
-        // Each chapter's parts follow on from each other, and the last runs to the chapter's end.
-        val parts = (1..300).flatMap { plan.passages(it) }.groupBy { it.book to it.chapter }
-        assertEquals(Canon.protestant.flatMap { b -> (1..b.chapters).map { b.code to it } }.toSet(), parts.keys)
+        assertCutWhole(plan, Canon.protestant.map { it.code })
+    }
+
+    /** New Testament in 300 Days: every verse once, in days cut at headings. */
+    @Test fun newTestamentIn300DaysReadsEveryVerseOnce() {
+        val plan = Plan.byId("nt300")!!
+        assertEquals(300, plan.days)
+        assertTrue(plan.splits)
+        assertTrue(plan.day(300).isNotEmpty())
+        assertEquals(emptyList<Reading>(), plan.day(301))
+        assertCutWhole(plan, Canon.protestant.map { it.code }.drop(39))
+        assertEquals("Matthew 1", plan.line(1))
+        assertEquals("Matthew 5:21–48", plan.line(5))
+        assertEquals("Acts 12", plan.line(150))
+        assertEquals("Revelation 22", plan.line(300))
+    }
+
+    /**
+     * [plan] reads every chapter of [codes] and no other, each once; a chapter's parts follow on from each other and the
+     * last runs to the chapter's end; and cut to their verses in the three Bibles the app comes with, they are the whole
+     * chapter and no more.
+     */
+    private fun assertCutWhole(plan: Plan, codes: List<String>) {
+        val parts = (1..plan.days).flatMap { plan.passages(it) }.groupBy { it.book to it.chapter }
+        assertEquals(codes.flatMap { code -> (1..Canon.book(code)!!.chapters).map { code to it } }.toSet(), parts.keys)
         for ((at, ps) in parts) {
             if (!ps.first().part) { assertEquals("$at", 1, ps.size); continue }
             assertEquals("$at", 1, ps.first().first)

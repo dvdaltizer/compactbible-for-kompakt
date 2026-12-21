@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">De 1842, cerca de 4 capítulos por dia. O Novo Testamento e os Salmos duas vezes, o resto uma.</string>
     <string name="plans_navigators">Plano dos Navigators</string>
     <string name="plans_navigators_about">4 leituras curtas por dia de toda a Bíblia. Com 25 dias por mês, sobra tempo para recuperar.</string>
+    <string name="plans_new_testament_300_days">Novo Testamento em 300 dias</string>
+    <string name="plans_new_testament_300_days_about">De Mateus a Apocalipse em passagens de igual extensão, cerca de 3 minutos por dia.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s dia</item>

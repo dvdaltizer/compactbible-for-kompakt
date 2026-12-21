@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">Von 1842, etwa 4 Kapitel am Tag. Das Neue Testament und die Psalmen zweimal, alles andere einmal.</string>
     <string name="plans_navigators">Navigators-Plan</string>
     <string name="plans_navigators_about">4 kurze Lesungen am Tag aus der ganzen Bibel. Bei 25 Tagen im Monat bleibt Zeit zum Nachholen.</string>
+    <string name="plans_new_testament_300_days">Neues Testament in 300 Tagen</string>
+    <string name="plans_new_testament_300_days_about">Matthäus bis Offenbarung in gleich langen Abschnitten, etwa 3 Minuten am Tag.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s Tag</item>
