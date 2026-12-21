@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">Del 1842, circa 4 capitoli al giorno. Il Nuovo Testamento e i Salmi due volte, il resto una.</string>
     <string name="plans_navigators">Piano dei Navigators</string>
     <string name="plans_navigators_about">4 brevi letture al giorno da tutta la Bibbia. Con 25 giorni al mese resta tempo per recuperare.</string>
+    <string name="plans_new_testament_300_days">Nuovo Testamento in 300 giorni</string>
+    <string name="plans_new_testament_300_days_about">Da Matteo all’Apocalisse in brani di uguale lunghezza, circa 3 minuti al giorno.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s giorno</item>

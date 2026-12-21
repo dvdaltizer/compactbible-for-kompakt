@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">Z roku 1842, asi 4 kapitoly denně. Nový zákon a Žalmy dvakrát, zbytek jednou.</string>
     <string name="plans_navigators">Plán Navigators</string>
     <string name="plans_navigators_about">4 krátká čtení denně z celé Bible. 25 dní v měsíci nechává čas na dohnání.</string>
+    <string name="plans_new_testament_300_days">Nový zákon za 300 dní</string>
+    <string name="plans_new_testament_300_days_about">Od Matouše po Zjevení ve stejně dlouhých oddílech, asi 3 minuty denně.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s den</item>

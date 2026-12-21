@@ -51,7 +51,7 @@ class Plan(val id: String, val nameId: Int, val aboutId: Int, val days: Int,
         schedule.flatten().filter { it.first > 0 }.groupBy { it.book to it.from }.mapValues { (_, l) -> l.maxOf { it.last } }
     }
 
-    /** Whether it splits chapters by verse (the Navigators'), so that a day can't be read by whole chapters. */
+    /** Whether it splits chapters by verse (the Navigators', and those cut at headings), so that a day can't be read by whole chapters. */
     val splits: Boolean get() = ends.isNotEmpty()
 
     /** Day [n]'s chapters one by one, in the order they're read: the reader goes through these, and stops at the last. */
@@ -81,6 +81,7 @@ class Plan(val id: String, val nameId: Int, val aboutId: Int, val days: Int,
             Plan("mcheyne", R.string.plans_mcheyne, R.string.plans_mcheyne_about, 365, make = written(PlanDays.MCHEYNE)),
             Plan("navigators", R.string.plans_navigators, R.string.plans_navigators_about, 300, notice = NAVIGATORS_NOTICE, make = written(PlanDays.NAVIGATORS)),
             Plan("nt90", R.string.plans_new_testament_90_days, R.string.plans_new_testament_90_days_about, 90, make = inOrder(90, nt)),
+            Plan("nt300", R.string.plans_new_testament_300_days, R.string.plans_new_testament_300_days_about, 300, make = written(PlanDays.NEW_TESTAMENT_300)),
             Plan("gospels", R.string.plans_gospels_30_days, R.string.plans_gospels_30_days_about, 30, make = inOrder(30, listOf("MAT", "MRK", "LUK", "JHN"))),
             Plan("psalms", R.string.plans_psalms_30_days, R.string.plans_psalms_30_days_about, 30, make = inOrder(30, listOf("PSA"))),
             Plan("proverbs", R.string.plans_proverbs_month, R.string.plans_proverbs_month_about, 31, make = inOrder(31, listOf("PRO"))),

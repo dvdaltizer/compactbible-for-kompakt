@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">De 1842, environ 4 chapitres par jour. Le Nouveau Testament et les Psaumes deux fois, le reste une fois.</string>
     <string name="plans_navigators">Plan des Navigators</string>
     <string name="plans_navigators_about">4 courtes lectures par jour dans toute la Bible. Avec 25 jours par mois, il reste du temps pour rattraper.</string>
+    <string name="plans_new_testament_300_days">Nouveau Testament en 300 jours</string>
+    <string name="plans_new_testament_300_days_about">De Matthieu à l’Apocalypse en passages de même longueur, environ 3 minutes par jour.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s jour</item>

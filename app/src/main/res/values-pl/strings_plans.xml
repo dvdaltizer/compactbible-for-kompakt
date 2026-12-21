@@ -28,6 +28,8 @@
     <string name="plans_mcheyne_about">Z 1842 roku, około 4 rozdziałów dziennie. Nowy Testament i Psalmy dwa razy, reszta raz.</string>
     <string name="plans_navigators">Plan Navigators</string>
     <string name="plans_navigators_about">4 krótkie czytania dziennie z całej Biblii. 25 dni w miesiącu, więc jest czas na nadrobienie.</string>
+    <string name="plans_new_testament_300_days">Nowy Testament w 300 dni</string>
+    <string name="plans_new_testament_300_days_about">Od Mateusza do Apokalipsy w równych fragmentach, około 3 minut dziennie.</string>
 
     <plurals name="plans_days">
         <item quantity="one">%1$s dzień</item>
